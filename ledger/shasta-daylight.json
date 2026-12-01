@@ -1,0 +1,201 @@
+{
+  "post": "shasta-daylight-blog-post.html",
+  "question": "Was the Shasta Daylight dying on its own, or was Southern Pacific helping it into the grave?",
+  "researched": "2026-11-30",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "A University of Oregon student, daughter of a Bakersfield-area farmer, was told by SP's Bakersfield office that the Shasta Daylight was sold out for days; after her father mentioned he was a shipper who could use Santa Fe, she got an immediate reservation and found only three other passengers in her car after boarding at Martinez.",
+      "source": "James A. Melton, \"Is the S.P. Sabotaging Its Passenger Service?\" East Bay Labor Journal (Berkeley, CA), July 2, 1965.",
+      "url": "https://cdnc.ucr.edu/?a=d&d=EBLJ19650702-01.2.57",
+      "tier": 1,
+      "evidence": "\"she was informed that her connecting train, the Shasta Daylight, was sold out for days\" ... \"Miss B. then received an immediate reservation. After getting on the Shasta Daylight at Martinez, Miss B. observed only three other passengers in her car.\"",
+      "conflicts": "Anecdote reported secondhand in a labor newspaper arguing a case against SP; she is identified only as 'Miss B.' Treated in the post as an allegation, not established fact."
+    },
+    {
+      "id": 2,
+      "claim": "Southern Pacific's two new 15-car diesel-powered Shasta Daylight streamliners went into daily service July 10, 1949, on a 15 1/2-hour schedule, cutting three hours from the best previous time on the 718-mile Shasta Route; President A. T. Mercier announced it.",
+      "source": "\"S.P. Cuts 3 Hours Off Portland Trip,\" Mill Valley Record, June 3, 1949.",
+      "url": "https://cdnc.ucr.edu/?a=d&d=MVR19490603.2.118",
+      "tier": 1,
+      "evidence": "\"two new 15 car diesel powered 'Shasta Daylight' streamliners will go into daily service July 10 ... operating on a 15[1/2] hour schedule, President A. T. Mercier ... will cut three hours from the best present train time for the 718 mile Shasta Route trip.\"",
+      "conflicts": "Mileage: 718 miles is San Francisco to Portland; Wikipedia and Jefferson Public Radio give 713 miles (Oakland to Portland), and Wikipedia's infobox gives 712. Running time: JPR says 16 hours."
+    },
+    {
+      "id": 3,
+      "claim": "The pair of trains cost a total of nearly $5,000,000.",
+      "source": "\"S.P. Cuts 3 Hours Off Portland Trip,\" Mill Valley Record, June 3, 1949; \"New SP Shasta Train Starts Run July 10,\" Sausalito News, July 7, 1949.",
+      "url": "https://cdnc.ucr.edu/?a=d&d=SN19490707.2.87",
+      "tier": 1,
+      "evidence": "Mill Valley Record: \"The pair of luxury coach streamliners, costing a total of nearly $5,000,000\"; Sausalito News: \"Costing a total of $5,000,000, the two trains\"",
+      "conflicts": "Sacramento Daily Union, July 10, 1949, p. 4 (https://cdnc.ucr.edu/?a=d&d=SDU19490710.1.4) gives an OCR-garbled 'estimated 1 500000' (likely $1,500,000, possibly per train or misprinted). Post follows the two papers quoting SP's own announcement. SP's 1950 poster and ads called it 'the Million-Dollar Train' (a slogan, not a cost figure)."
+    },
+    {
+      "id": 4,
+      "claim": "Trains left each end at 7:45 a.m. and arrived at 11:15 p.m.",
+      "source": "\"S.P. Cuts 3 Hours Off Portland Trip,\" Mill Valley Record, June 3, 1949; \"Shasta Daylight Is Ready to Roll,\" Desert Sun (Palm Springs), July 8, 1949.",
+      "url": "https://cdnc.ucr.edu/?a=d&d=DS19490708.2.41",
+      "tier": 1,
+      "evidence": "\"The new train leaves each city —Portland and San Francisco — at 7:45 a. m. and arrives at its destination at 11:15 p. m.\"",
+      "conflicts": null
+    },
+    {
+      "id": 5,
+      "claim": "SP advertised extra-large nonfogging 'picture' windows for views of the Sacramento River canyon and the 'Cascade-Willamette wonderland'; Fred Watson, general passenger agent, described the train.",
+      "source": "\"New SP Shasta Train Starts Run July 10,\" Sausalito News, July 7, 1949.",
+      "url": "https://cdnc.ucr.edu/?a=d&d=SN19490707.2.87",
+      "tier": 1,
+      "evidence": "\"extra-large nonfogging 'picture' windows for clear views of the spectacular scenery of the Sacramento river canyon region and Cascade-Willamette wonderland of southern Oregon\"; \"according to Fred Watson, general passenger agent\"",
+      "conflicts": null
+    },
+    {
+      "id": 6,
+      "claim": "Miss Oakland of 1949 took part in christening ceremonies for a car named 'The Oakland' on July 8, 1949.",
+      "source": "Photo caption, Oakland Tribune, July 9, 1949, p. 7.",
+      "url": "https://cdnc.ucr.edu/?a=d&d=OT19490709.1.7",
+      "tier": 1,
+      "evidence": "\"'Miss Oakland of 1949' waves a 'let's go' signal from 'The Oakland,' a car on one of Southern Pacific's new 'Shasta Daylight' streamliners. She took part in christening ceremonies which were followed by a civic luncheon here yesterday.\"",
+      "conflicts": "Her name is OCR-garbled ('Barbara BUhel'); post does not name her."
+    },
+    {
+      "id": 7,
+      "claim": "Charles McGann, SP passenger agent in Palm Springs, said the Shasta Daylight paired with the Coast Daylight let travelers see the West Coast by daylight from Los Angeles to Portland for under $20 one way for the 1,200-mile trip.",
+      "source": "\"Shasta Daylight Is Ready to Roll,\" Desert Sun (Palm Springs), July 8, 1949.",
+      "url": "https://cdnc.ucr.edu/?a=d&d=DS19490708.2.41",
+      "tier": 1,
+      "evidence": "\"it will afford a chance to see the west coast by day-light from Los Angeles to Portland at a rail fare one way cost of less than $20 for the 1200mile trip,\" he said.",
+      "conflicts": null
+    },
+    {
+      "id": 8,
+      "claim": "SP's c. 1950 poster called it 'The million dollar train with the million dollar view'; LOC lists it as published without copyright notice, no known restrictions.",
+      "source": "Southern Pacific Company, \"The New Shasta Daylight, Portland - San Francisco\" (poster, [1950]), Library of Congress Prints and Photographs Division, LC-DIG-ppmsca-30675.",
+      "url": "https://www.loc.gov/pictures/item/2010651149/",
+      "tier": 1,
+      "evidence": "Notes: \"The million dollar train with the million dollar view.\" Rights Advisory: \"No known restrictions on publication. Published without copyright notice.\"",
+      "conflicts": null
+    },
+    {
+      "id": 9,
+      "claim": "SP said the train ran close to capacity from 1949 to 1956 but patronage had slipped to 21 percent of capacity; summer 1965 out-of-pocket loss was $435,900. (21 percent of capacity = roughly four-fifths empty).",
+      "source": "UPI, \"'Ride The Bus' Motto On Shasta Daylight Charged To SP,\" Red Bluff Daily News, October 26, 1965, p. 6.",
+      "url": "https://cdnc.ucr.edu/?a=d&d=RBDN19651026.1.6",
+      "tier": 1,
+      "evidence": "\"operated at an out-of-pocket loss of $435,900 during the 1965 summer season It said that it operated at close to capacity from 1949— when It was started— to 1956 but that patronage has now slipped to 21 per cent of capacity\"",
+      "conflicts": null
+    },
+    {
+      "id": 10,
+      "claim": "SP analyst John V. Lundeen testified before ICC examiner Thaddeus G. Benton that SP lost $872,000 out of pocket on the train in 1963, $945,000 in 1961 and $913,000 in 1962, and that summer-only service would cut losses by $402,000 a year.",
+      "source": "\"ICC Hears of S.P. Losses on Shasta Run,\" Oakland Tribune, March 11, 1964, p. 10.",
+      "url": "https://cdnc.ucr.edu/?a=d&d=OT19640311.1.10",
+      "tier": 1,
+      "evidence": "\"lost $872,000 'out of pocket' on the operation of the Shasta Daylight last year ... John V. Lundeen, transportation analyst for S.P., said losses for 1961 and 1962 were even higher - $945,000 and $913,000 ... before ICC examiner Thaddeus G. Benton ... would reduce losses by $402,000 annually.\"",
+      "conflicts": null
+    },
+    {
+      "id": 11,
+      "claim": "Before 1964 the train ran daily in summer and at Christmas and three times a week the rest of the year.",
+      "source": "\"S.P. to End Daylight Train Run,\" Oakland Tribune, May 20, 1964, p. 38.",
+      "url": "https://cdnc.ucr.edu/?a=d&d=OT19640520.1.38",
+      "tier": 1,
+      "evidence": "\"The Shasta Daylight has been operating on a daily basis during the summer and at Christmas time and three times a week during the other months.\"",
+      "conflicts": "Wikipedia dates the tri-weekly request to the late 1950s (citing Signor and Beebe, no page); not used for a date in the post."
+    },
+    {
+      "id": 12,
+      "claim": "On May 19, 1964, the ICC granted SP permission to run the train only from June 10 to the first Tuesday after Labor Day, over opposition from the California and Oregon PUCs, chambers of commerce and labor groups; the ICC said it was satisfied SP had done its best to make a go of it.",
+      "source": "\"S.P. to End Daylight Train Run,\" Oakland Tribune, May 20, 1964, p. 38.",
+      "url": "https://cdnc.ucr.edu/?a=d&d=OT19640520.1.38",
+      "tier": 1,
+      "evidence": "\"The Interstate Commerce Commission in Washington, D.C yesterday granted the curtailment permit. Under the ICC order, the train will continue to operate between June 10 and the first Tuesday after Labor Day\"; \"Utilities commissioners charged the railroad discouraged potential passenger business with poor service and lack of advertising. The ICC ruling held it was satisfied that SP has done its best to make a go of the operation.\"",
+      "conflicts": "The 'done its best' wording is the Oakland Tribune's paraphrase of the ruling, not the ICC's text; post attributes it to the Tribune without quotation marks. TODO for book: locate the ICC finance docket decision (May 19, 1964)."
+    },
+    {
+      "id": 13,
+      "claim": "A Portland paper called the September 8, 1964 departure the Shasta Daylight's 'final run'.",
+      "source": "Portland Reporter, September 8, 1964, as transcribed from Oregon Historical Society microfilm by user 'jdb', \"Shasta Daylight's Last Run,\" TrainOrders.com forum, December 13, 2003.",
+      "url": "https://www.trainorders.com/discussion/read.php?11,658776",
+      "tier": 3,
+      "evidence": "\"The Southern Pacific's deluxe passenger train, the Shasta Daylight is scheduled to leave Union depot on its final run\"",
+      "conflicts": "Original clipping not seen; forum transcription only. Date fits the ICC order exactly (Labor Day 1964 = Sept 7; first Tuesday after = Sept 8), so the 'final run' was the end of year-round service, not the train. Post presents this as a reported claim. TODO for book: pull the Portland Reporter microfilm at OHS."
+    },
+    {
+      "id": 14,
+      "claim": "A Shasta Daylight steward heard the Portland ticket agent tell a man the train was full and send him to the night train, the Cascade; when the steward asked why, the agent said 'Those are my orders!'",
+      "source": "James A. Melton, \"Is the S.P. Sabotaging Its Passenger Service?\" East Bay Labor Journal, July 2, 1965.",
+      "url": "https://cdnc.ucr.edu/?a=d&d=EBLJ19650702-01.2.57",
+      "tier": 1,
+      "evidence": "\"He heard the agent tell a man that no seats were available on the Shasta, but that he could go south that evening on the Cascade. The steward knew that the passenger load on the Shasta was pitifully small ... The ticket agent said, 'Those are my orders!'\"",
+      "conflicts": "Reported as 'railroad grapevine' stories, unattributed. Post labels them as such."
+    },
+    {
+      "id": 15,
+      "claim": "Redding lawyers told the train was sold out boarded anyway and counted 47 empty seats.",
+      "source": "James A. Melton, \"Is the S.P. Sabotaging Its Passenger Service?\" East Bay Labor Journal, July 2, 1965.",
+      "url": "https://cdnc.ucr.edu/?a=d&d=EBLJ19650702-01.2.57",
+      "tier": 1,
+      "evidence": "\"The agent in Redding told them the train was sold out. They went aboard, anyway, and counted 47 empty seats\"",
+      "conflicts": "Grapevine anecdote; the article does not name the train, only a Portland-bound train from Redding. Post does not tie it to the Shasta Daylight by name."
+    },
+    {
+      "id": 16,
+      "claim": "At an October 1965 ICC hearing in Portland, Oregon state senator Edward Fadeley (D-Eugene) said SP's motto seemed to be 'ride the bus and leave the freight business to us' and that he saw no advertising when the train resumed in June.",
+      "source": "UPI, \"'Ride The Bus' Motto On Shasta Daylight Charged To SP,\" Red Bluff Daily News, October 26, 1965, p. 6.",
+      "url": "https://cdnc.ucr.edu/?a=d&d=RBDN19651026.1.6",
+      "tier": 1,
+      "evidence": "\"Southern Pacific railroad's motto seems to be 'ride the bus and leave the freight business to us' The statement came from Sen Edward Fadeley D-Eugene\"; \"He said he noticed no advertising when the train resumed Its schedule In June\"",
+      "conflicts": null
+    },
+    {
+      "id": 17,
+      "claim": "The ICC ordered SP to run the train in summer 1966; it ran daily June 10 through Labor Day; in January 1967 SP told Oregon PUC commissioner Jonel Hill 'We have no plans to operate these trains in the future', citing a 1966 average daily loss of $3,300, and a spokesman said 'We've fulfilled our obligation under the order'.",
+      "source": "UPI, \"Shasta Daylight Won't Run This Summer, Railroad Announces,\" Red Bluff Daily News, February 1, 1967, p. 14.",
+      "url": "https://cdnc.ucr.edu/?a=d&d=RBDN19670201.1.14",
+      "tier": 1,
+      "evidence": "\"'We have no plans to operate these trains In the future' ... operation of the trains In 1966 resulted In an average daily loss of $3,300 The trains run daily from Oakland and Portland June 10 through Labor Day The firm was under orders by the Interstate Commerce Commission to operate last summer 'We've fulfilled our obligation under the order'\"",
+      "conflicts": "End date: Wikipedia text says final runs Labor Day 1966 while its infobox says last service 1967; American-Rails says discontinued 1966; TrainOrders posters give September 6, 1966. The 1964 ICC order (claim 12) ran service to the first Tuesday after Labor Day, which in 1966 was September 6. Post: last runs end of summer 1966; SP's walk-away announced January 1967."
+    },
+    {
+      "id": 18,
+      "claim": "In 1966 UC Davis rail activists said a Montana train carrying sixteen people a day was saved because 200 people protested at hearings, while the Shasta Daylight was discontinued because only thirty people appeared.",
+      "source": "\"Demonstration Planned to Save the Ag Zephyr,\" California Aggie (UC Davis), October 4, 1966.",
+      "url": "https://cdnc.ucr.edu/?a=d&d=UCD19661004.2.13",
+      "tier": 1,
+      "evidence": "\"a Montana train carrying only sixteen people daily which was ordered kept because 200 people protested at the hearings, while the Shasta Daylight was discontinued because only thirty people appeared at the hearings.\"",
+      "conflicts": "Advocates' characterization; hearing attendance not independently confirmed. Post attributes it to them."
+    },
+    {
+      "id": 19,
+      "claim": "Glenn Lee, 29, a UC Davis graduate student, co-wrote a 94-page Davis Railroad Club report (1967) arguing SP discouraged passenger service, with a detailed survey of the Shasta Daylight.",
+      "source": "Oakland Tribune, August 23, 1967, p. 71.",
+      "url": "https://cdnc.ucr.edu/?a=d&d=OT19670823.1.71",
+      "tier": 1,
+      "evidence": "\"This typewritten, mimeographed survey issued by the Davis Railroad Club claims Southern Pacific has discouraged passenger service ... The 94-page report ... Glenn Lee, 29, a graduate student in political science and geography, and one of the report authors\"; \"The club's report contains a detailed survey of the Shasta Daylight\"",
+      "conflicts": null
+    },
+    {
+      "id": 20,
+      "claim": "Chair car SP 2395 was built by Pullman-Standard in 1949 for the Shasta Daylight, delivered in June 1949, and is listed on the Friends of SP 4449 equipment roster, awaiting arrival at the Oregon Rail Heritage Center (ORHC).",
+      "source": "Friends of SP 4449, \"Roster,\" 4449.com (accessed November 30, 2026).",
+      "url": "https://4449.com/roster.html",
+      "tier": 2,
+      "evidence": "Roster entry: \"SP #2395 - Chair Car Built in 1949 by Pullman Standard in Lot #6805 ... for the SHASTA DAYLIGHT. It was ordered in June 1946 and delivered in June 1949.\" ... \"The friends of the 4449 look forward to the cars arrival at ORHC in the near future to assess its needs.\"",
+      "conflicts": "Earlier draft named parlor-observation 2955; the roster does not tie 2955 to the Shasta Daylight (only Wikipedia's consist table does, Tier 3), so it was cut. Owner's own page, not independent. Roster does not state outright that the Friends own 2395 (other entries do), and later history (Amtrak 7511, Sierra Western #511, repaint) means original interior/windows not confirmed. Post says only 'on the roster' and 'awaiting arrival'."
+    }
+  ],
+  "leads_not_used": [
+    {
+      "item": "Quote 'the solitary inhabitant is likely to carry a gun in the crook of his arm' (in the topic tracker).",
+      "status": "Traced to Wikipedia, which attributes it to Lucius Beebe, The Central Pacific and Southern Pacific Railroads (Howell-North, 1963), with no page number. Could not see the book; Internet Archive full-text search found nothing. Cut from the post. TODO for book: check Beebe 1963 in print."
+    },
+    {
+      "item": "Wikipedia/IJPR claim it was SP's first diesel-powered Daylight and only long-distance one.",
+      "status": "Tier 3 only; not used."
+    }
+  ],
+  "verification": {
+    "round_1": "2026-11-30: independent checker opened every source. 19/20 ledger claims PASS; claim 20 (car 2955) FAIL, plus post-level fixes (ICC paraphrase in quotes, '1966 order covered 1966' overstatement, allegations stated as fact, minor wording). All fixed.",
+    "round_2": "2026-11-30: checker re-verified. All round-1 issues resolved. Two residual FAILs: 2395 paragraph overstated (windows, ownership, location) and 'read a federal order as narrowly as it could' stated interpretation as fact. Both fixed using checker's suggested wording (cuts/softening only, no new claims)."
+  }
+}

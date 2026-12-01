@@ -138,7 +138,7 @@ When a dining car superintendent discovered Yakima Valley farmers were feeding 2
 
 **Source:** [Wikipedia](https://wikipedia.org)
 
-### 23. [ ] "The Sweetheart of the Northwest: Southern Pacific's Shasta Daylight"
+### 23. [x] "The Sweetheart of the Northwest: Southern Pacific's Shasta Daylight"
 The Pacific Northwest's most scenic daytime train—713 miles from Oakland to Portland in 15 hours—passed Mount Shasta, Crater Lake, and wilderness where "the solitary inhabitant is likely to carry a gun in the crook of his arm."
 
 ### 24. [ ] "Catching the Mail on the Fly: How Railway Post Offices Connected Remote Communities"

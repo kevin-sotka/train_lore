@@ -314,6 +314,17 @@ slug: `empire-builder-americas-enduring-train`
   > lantern on a post in the foreground. Tabletop miniature look, shallow depth of field,
   > slightly oversaturated, visible scenery texture. 3:2 landscape.
 
+## Tale No. 23 — The Million-Dollar View: Who Killed the Shasta Daylight? (1949)
+slug: `shasta-daylight`
+
+- [ ] **hero** → `shasta-daylight-hero.png` (png)
+  > Model-railroad diorama of Southern Pacific's Shasta Daylight, 1949. A miniature streamlined
+  > diesel passenger train in red-orange and black Daylight colors with big picture windows,
+  > curving along a rocky river canyon under a snow-capped volcanic peak, pines on the slopes,
+  > tiny painted passengers at the windows and a lone figure waving from a trackside depot.
+  > Tabletop miniature look, shallow depth of field, slightly oversaturated, visible scenery
+  > texture. 3:2 landscape. Caption must say it is an illustration, not a period photo.
+
 <!-- TEMPLATE for the weekly job to copy below this line:
 
 ## Tale No. <N> — <Title> (<year>)
