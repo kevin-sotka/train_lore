@@ -139,7 +139,9 @@
       "headline": "The Switchback Era: When Trains Traveled 13 Miles to Move 3",
       "dek": "Before the tunnel, the Great Northern climbed Stevens Pass on eight switchbacks, backing over the summit at four percent.",
       "date": "2026-07-12",
-      "thumb": "images/the-switchback-era-hero.png"
+      "thumb": "images/the-switchback-era-hero.png",
+      "voice_id": "a5zfmqTslZJBP0jutmVY",
+      "audio": "audio/the-switchback-era.mp3"
     },
     {
       "topic_num": 5,
@@ -147,7 +149,9 @@
       "headline": "Conquering the Cascades: The Eight-Mile Tunnel That Answered Wellington",
       "dek": "Bored 7.8 miles through granite in three years, the 1929 Cascade Tunnel took Great Northern's trains down off the killing slopes for good.",
       "date": "2026-06-28",
-      "thumb": "images/conquering-the-cascade-tunnel-hero.png"
+      "thumb": "images/conquering-the-cascade-tunnel-hero.png",
+      "voice_id": "H2CgnIux8C0XLWQ97uPA",
+      "audio": "audio/conquering-the-cascade-tunnel.mp3"
     },
     {
       "topic_num": 4,
@@ -155,7 +159,9 @@
       "headline": "Massacre at Deep Creek: The Slaughter the Canyon Hid for a Century",
       "dek": "In 1887, at least 31 Chinese gold miners were murdered in Hells Canyon. No one was ever convicted.",
       "date": "2026-06-23",
-      "thumb": "images/deep-creek-massacre-hero.png"
+      "thumb": "images/deep-creek-massacre-hero.png",
+      "voice_id": "LNV6ahDtkAOqwn1X3R7a",
+      "audio": "audio/deep-creek-massacre.mp3"
     },
     {
       "topic_num": 2,
@@ -163,7 +169,9 @@
       "headline": "Three Days Apart: The Twin Railroad Avalanches of 1910",
       "dek": "Seventy-two hours after Wellington, the Selkirks took 58 more men \u2014 the deadliest week the high iron ever knew.",
       "date": "2026-06-16",
-      "thumb": "images/rogers-pass-twin-avalanche-hero.png"
+      "thumb": "images/rogers-pass-twin-avalanche-hero.png",
+      "voice_id": "bJ6Nel1LlZx0UKyZhsk0",
+      "audio": "audio/rogers-pass-twin-avalanche.mp3"
     },
     {
       "topic_num": 1,
@@ -171,7 +179,9 @@
       "headline": "White Death at Wellington",
       "dek": "March 1, 1910 \u2014 an avalanche swept two Great Northern trains into a canyon, killing 96. The deadliest avalanche in U.S. history.",
       "date": "2026-02-20",
-      "thumb": "images/wellington-avalanche-hero.png"
+      "thumb": "images/wellington-avalanche-hero.png",
+      "voice_id": "Rr2hEGqGe4GdbJo9ta2k",
+      "audio": "audio/wellington-avalanche.mp3"
     },
     {
       "topic_num": 3,
@@ -179,7 +189,9 @@
       "headline": "The Deschutes Canyon Railroad War",
       "dek": "Dynamite, sharpshooters, and hand-to-hand combat as two railroad titans warred up Oregon's Deschutes Canyon.",
       "date": "2026-02-18",
-      "thumb": "images/deschutes-canyon-railroad-war-hero.png"
+      "thumb": "images/deschutes-canyon-railroad-war-hero.png",
+      "voice_id": "HJkTIwTKRE1PiQuSYBRV",
+      "audio": "audio/deschutes-canyon-railroad-war.mp3"
     },
     {
       "topic_num": 9,
@@ -187,7 +199,9 @@
       "headline": "The Night He Walked Alone: John F. Stevens' Discovery of Marias Pass",
       "dek": "Alone in a Montana blizzard, John F. Stevens found the pass that completed a transcontinental dream.",
       "date": "2026-02-16",
-      "thumb": "images/john-stevens-marias-pass-hero.png"
+      "thumb": "images/john-stevens-marias-pass-hero.png",
+      "voice_id": "a5zfmqTslZJBP0jutmVY",
+      "audio": "audio/john-stevens-marias-pass.mp3"
     },
     {
       "topic_num": 7,
@@ -195,7 +209,9 @@
       "headline": "Stampede Pass: The $1,000 Race Through the Mountain",
       "dek": "Two crews bored a mountain from opposite sides, racing for a $1,000 prize and the future of Puget Sound.",
       "date": "2026-02-14",
-      "thumb": "images/stampede-pass-hero.png"
+      "thumb": "images/stampede-pass-hero.png",
+      "voice_id": "H2CgnIux8C0XLWQ97uPA",
+      "audio": "audio/stampede-pass.mp3"
     },
     {
       "topic_num": 22,
@@ -203,7 +219,9 @@
       "headline": "The Great Big Baked Potato",
       "dek": "How the Northern Pacific turned an Idaho spud into the most famous meal on American rails.",
       "date": "2026-02-12",
-      "thumb": "images/great-big-baked-potato-hero.png"
+      "thumb": "images/great-big-baked-potato-hero.png",
+      "voice_id": "LNV6ahDtkAOqwn1X3R7a",
+      "audio": "audio/great-big-baked-potato.mp3"
     }
   ]
 }
