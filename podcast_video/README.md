@@ -1,0 +1,77 @@
+# Train Lore video podcast
+
+Animated slideshow videos for each narrated tale, for YouTube, Spotify video podcasts, and anywhere else that takes video.
+Proof of concept: **Tale No. 22, The Great Big Baked Potato** (8:28 narration + 12 s end card).
+
+## How it works
+
+```
+transcribe.py      narration mp3  -> words.json (word timings, faster-whisper small.en)
+build_timeline.py  spec.json + words.json + the story page -> build/timeline.json, captions.srt, chapters.txt
+stage/             one HTML page that draws any moment of the video: seek(seconds)
+render.py          headless Chromium draws every frame, ffmpeg encodes, narration is muxed in
+```
+
+Scenes in `episodes/<slug>/spec.json` are pinned to **phrases from the tale**, not timestamps
+(`"at": "Then he went bigger."`). Adding intro music or an intro/outro narration later only means
+re-transcribing the new mp3 and rebuilding. Nothing gets retimed by hand. Captions use the story page's
+spelling (whisper heard "Bake Potato", "Root of", "penance"); the transcript only supplies timing.
+
+```bash
+PY=/path/to/venv/bin/python     # venv with faster-whisper + playwright (+ `playwright install chromium`)
+$PY transcribe.py ../audio/great-big-baked-potato.mp3 episodes/great-big-baked-potato/words.json
+python3 build_timeline.py great-big-baked-potato
+$PY render.py great-big-baked-potato --stills 30,120,280     # spot-check frames
+$PY render.py great-big-baked-potato                         # full video -> episodes/<slug>/out/
+```
+
+To preview in a browser: serve `train_lore/` (e.g. `python3 -m http.server`) and open
+`/podcast_video/stage/index.html?ep=great-big-baked-potato&t=270` (one moment) or `&play=1` (plays with audio).
+
+Output: 1920x1080, 24 fps, H.264 CRF 18 + AAC 192k, faststart MP4. That fits Spotify's video specs
+(MP4, 16:9, 1080p+, 24/25/30 fps) and YouTube's recommended upload settings.
+
+## What we borrowed, and from whom
+
+| Seen in | What they do | What we took |
+|---|---|---|
+| Ken Burns / rostrum documentaries; *Race to the Clouds* opening | Slow pans and zooms on stills; one team rarely changes scale more than 5 to 8% per shot | Every photo drifts 6 to 12% over its whole time on screen. Nothing snaps. |
+| *Fall of Civilizations* (podcast turned YouTube series) | Long narration over archival art, maps, and title cards | Chapter title cards at each section heading, plus an animated route map |
+| *Epic History TV*, *Historia Civilis* | Maps, period photos, newspaper scans, subtle zooms; facts drawn as graphics | Animated explainers when a photo can't carry it: the baking spike, the 400-minute tie, the tonnage bar chart |
+| *Biographics* (video first, then podcast) | Same episode works with eyes closed or open | Narration stays king; visuals illustrate and never require watching |
+| YouTube's podcast guidance | Chapters for long episodes; upload an SRT instead of relying on auto-captions | `chapters.txt` (paste into the description) and `captions.srt` (upload as the caption track) come out of every build |
+| Social audiograms / captioned clips | Big burned-in captions, current word highlighted | Burned-in captions with the spoken word in brass, so Spotify viewers (no caption upload there) can follow too |
+
+Train Lore touches of our own:
+- **Track-shaped progress bar.** A locomotive runs along a rail line; each chapter is a station.
+- **The lantern bug.** The show's brass lantern icon glows with the narrator's voice.
+- Site palette and type: black, warm white, brass, Times serif, letterspaced caps.
+- Old postcards are shown as objects (framed, shadowed, over a blurred copy of themselves), not stretched to fill the frame. Most are only 500 to 1400 px wide.
+- Hand-built illustrations are labeled "Illustration" on screen so nobody mistakes them for archival photos.
+
+## Scene types (stage/stage.js)
+
+`title`, `photo`, `chapter`, `quote` (words light up as they're spoken), `stat`, `lower` (name lower-third),
+`stamp`, `slogan`, `map` (NP main line, zooms into Washington), `skewer`, `datecard`, `race`, `merch`
+(items appear as they're named), `coin`, `rooftop` (the 40-foot winking potato, with a city bus for scale),
+`versus`, `tons`, `eras`, `finale` (rising steam), `endcard`. Most are reusable for other tales; `map` takes
+its route from code today and should move to spec when a second tale needs it.
+
+## Images for this episode
+
+All period images are public domain (Wikimedia Commons), except: the 1913 sheet music (University of Colorado
+Music Library, via Rails to Trails Conservancy) and the North Coast Limited menu card (via Bozeman Daily Chronicle),
+both supplied by Kevin and credited on the end card. `hero.png` is the site's own hero image.
+
+Two images Wikimedia rate-limited before they downloaded. The spec already points at them and falls back
+to other art until they exist. Drop them into `episodes/great-big-baked-potato/assets/` with these names:
+- `potlatch-float-1912.jpg`: <https://commons.wikimedia.org/wiki/File:Seattle_Potlatch_Parade_showing_float,_1912_(SEATTLE_454).jpg>
+- `toppenish-depot-1911.jpg`: <https://commons.wikimedia.org/wiki/File:NPToppenishWAdepot1911.jpg>
+
+Then add their credit lines back to `spec.json` "credits" and re-render.
+
+## Uploading
+
+- **YouTube:** upload the MP4, paste `build/chapters.txt` into the description, and upload `build/captions.srt` as English captions. The last 12 s is an end card with room on the right for end-screen elements.
+- **Spotify:** in Spotify for Creators, add the MP4 as the episode's video. The burned-in captions cover accessibility there.
+- **Buzzsprout:** audio-only feed stays as is. Video goes to YouTube/Spotify directly.
