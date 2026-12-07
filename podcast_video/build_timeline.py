@@ -12,8 +12,10 @@ Outputs (episodes/<slug>/build/):
   captions.srt    upload to YouTube as the caption track
   chapters.txt    paste into the YouTube description (clickable chapters)
 
-Because scenes are anchored to phrases, re-recording the narration or adding an
-intro just means re-running transcribe.py and this script. Nothing is retimed by hand.
+Because scenes are anchored to phrases, re-recording the narration just means re-running
+transcribe.py and this script. Nothing is retimed by hand. If build/mix.json exists (from
+mix_episode.py), the video follows the full episode mix instead: the tale's timings shift by the
+intro's length, and the narrator intro, sources and outro get captions and anchors too.
 
 Usage:  python3 build_timeline.py great-big-baked-potato
 """
@@ -167,16 +169,46 @@ def fmt_ts(t, srt=True):
     return f"{h}:{m:02d}:{int(s):02d}" if h else f"{m}:{int(s):02d}"
 
 
+def piece_tokens(tag, text, words_path, offset):
+    """Tokens for a narrator clip (intro, sources, outro), timed by its own transcript, shifted onto the episode."""
+    if not os.path.exists(words_path):
+        raise SystemExit(f"Missing {words_path}: run transcribe.py on that clip first")
+    toks = [{"w": w, "n": norm(w), "b": -1, "tag": tag} for w in text.split()]
+    toks[-1]["end_block"] = True
+    toks, _ = align(toks, json.load(open(words_path)))
+    for t in toks:
+        t["s"] += offset; t["e"] += offset
+    return toks
+
+
 def main(slug):
     ep = os.path.join(HERE, "episodes", slug)
     spec = json.load(open(os.path.join(ep, "spec.json")))
     segs = json.load(open(os.path.join(ep, "words.json")))
-    audio = os.path.join(ROOT, spec.get("audio", f"audio/{slug}.mp3"))
+    mix_path = os.path.join(ep, "build", "mix.json")
+    mix = json.load(open(mix_path)) if os.path.exists(mix_path) else None
+    if mix:  # full episode: theme music + narrator intro/outro around the tale (mix_episode.py)
+        audio_rel = os.path.relpath(os.path.join(ep, "out", f"{slug}-podcast.mp3"), ROOT)
+    else:
+        audio_rel = spec.get("audio", f"audio/{slug}.mp3")
+    audio = os.path.join(ROOT, audio_rel)
     duration = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                                      "-of", "csv=p=0", audio], capture_output=True, text=True).stdout)
     fps = spec.get("fps", 24)
     blocks = article_blocks(slug)
-    toks, unmatched = align(tokenize(blocks), segs)
+    story, unmatched = align(tokenize(blocks), segs)
+
+    if mix:
+        common = json.load(open(os.path.join(HERE, "common", "narration.json")))
+        P = mix["pieces"]
+        for t in story:
+            t["s"] += mix["story_offset"]; t["e"] += mix["story_offset"]
+        toks = (piece_tokens("intro", common["intro"], os.path.join(HERE, "common", "intro.words.json"), P["intro"]["file_start"])
+                + story
+                + piece_tokens("sources", spec["sources_text"], os.path.join(ep, "narration", "sources-outro.words.json"), P["sources"]["file_start"])
+                + piece_tokens("outro", common["outro"], os.path.join(HERE, "common", "outro.words.json"), P["outro"]["file_start"]))
+    else:
+        toks = story
     captions = make_captions(toks)
     anc = Anchors(toks)
 
@@ -192,22 +224,29 @@ def main(slug):
             b["at"] = round(a["at"] + a["min"], 3)
     for a, b in zip(bg, bg[1:]):
         a.setdefault("until", b["at"])
-    tail = spec.get("end_card_seconds", 12)
+    tail = 0 if mix else spec.get("end_card_seconds", 12)  # the mixed episode ends on its own music fade
     total = duration + tail
     bg[-1].setdefault("until", total)
 
-    chapters = [{"title": "Introduction", "at": 0.0}]
-    for t in toks:
-        if t["tag"] == "h2" and (not chapters or chapters[-1].get("b") != t["b"]):
-            chapters.append({"title": blocks[t["b"]][1], "at": round(t["s"], 3), "b": t["b"]})
+    chapters = [{"title": "Welcome to Train Lore" if mix else "Introduction", "at": 0.0}]
+    if mix:
+        chapters.append({"title": "Introduction", "at": round(story[0]["s"], 3)})
+    num = 0
+    for t in story:
+        if t["tag"] == "h2" and chapters[-1].get("b") != t["b"]:
+            num += 1
+            chapters.append({"title": blocks[t["b"]][1], "at": round(t["s"], 3), "b": t["b"], "num": num})
     for c in chapters:
         c.pop("b", None)
-    chapters.append({"title": "Credits & next tale", "at": round(duration, 3)})
+    if mix:
+        chapters.append({"title": "Sources & credits", "at": round(mix["pieces"]["sources"]["start"], 3)})
+    else:
+        chapters.append({"title": "Credits & next tale", "at": round(duration, 3)})
 
     out = os.path.join(ep, "build")
     os.makedirs(out, exist_ok=True)
     timeline = {
-        "slug": slug, "fps": fps, "width": 1920, "height": 1080,
+        "slug": slug, "fps": fps, "width": 1920, "height": 1080, "audio": audio_rel,
         "audio_duration": duration, "duration": total,
         "show": spec["show"], "episode": spec["episode"], "credits": spec.get("credits", []),
         "chapters": chapters, "captions": captions, "scenes": scenes,
@@ -220,8 +259,8 @@ def main(slug):
     with open(os.path.join(out, "chapters.txt"), "w") as f:
         for c in chapters:
             f.write(f"{fmt_ts(c['at'], srt=False)} {c['title']}\n")
-    print(f"{len(toks)} words, {unmatched} non-exact alignment spans, {len(captions)} captions, "
-          f"{len(scenes)} scenes, {total:.1f}s at {fps}fps")
+    print(f"{len(toks)} words, {unmatched} non-exact alignment spans in the tale, {len(captions)} captions, "
+          f"{len(scenes)} scenes, {total:.1f}s at {fps}fps" + (" (full mix)" if mix else ""))
     print(open(os.path.join(out, "chapters.txt")).read())
 
 

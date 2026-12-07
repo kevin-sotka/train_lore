@@ -1,7 +1,7 @@
 # Train Lore video podcast
 
 Animated slideshow videos for each narrated tale, for YouTube, Spotify video podcasts, and anywhere else that takes video.
-Proof of concept: **Tale No. 22, The Great Big Baked Potato** (8:28 narration + 12 s end card).
+Proof of concept: **Tale No. 22, The Great Big Baked Potato**, 9:49 full episode (theme, narrator intro, the tale, sources, outro).
 
 ## How it works
 
@@ -20,6 +20,8 @@ spelling (whisper heard "Bake Potato", "Root of", "penance"); the transcript onl
 ```bash
 PY=/path/to/venv/bin/python     # venv with faster-whisper + playwright (+ `playwright install chromium`)
 $PY transcribe.py ../audio/great-big-baked-potato.mp3 episodes/great-big-baked-potato/words.json
+$PY transcribe.py episodes/great-big-baked-potato/narration/sources-outro.mp3 episodes/great-big-baked-potato/narration/sources-outro.words.json
+$PY mix_episode.py great-big-baked-potato                    # full episode mp3 + build/mix.json (see below)
 python3 build_timeline.py great-big-baked-potato
 $PY render.py great-big-baked-potato --stills 30,120,280     # spot-check frames
 $PY render.py great-big-baked-potato                         # full video -> episodes/<slug>/out/
@@ -30,6 +32,19 @@ To preview in a browser: serve `train_lore/` (e.g. `python3 -m http.server`) and
 
 Output: 1920x1080, 24 fps, H.264 CRF 18 + AAC 192k, faststart MP4. That fits Spotify's video specs
 (MP4, 16:9, 1080p+, 24/25/30 fps) and YouTube's recommended upload settings.
+
+## Full episode audio (music + intro/outro)
+
+`mix_episode.py <slug>` builds the podcast mp3 from the theme and narrator clips in `audio/common_audio/`,
+the tale (`audio/<slug>.mp3`), and the episode's sources read-out (`episodes/<slug>/narration/sources-outro.mp3`:
+the common "Today's sources include..." clip plus the episode's top two or three sources, voice
+`LNV6ahDtkAOqwn1X3R7a` on ElevenLabs). It writes `out/<slug>-podcast.mp3` (-16 LUFS, 128k stereo) and
+`build/mix.json` (where each piece landed; `story_offset` shifts the tale's word timings for the video).
+
+Music: full for 11 s, quick duck to 40%, intro narration, quick swell, 6 s alone, slow 13 s fade with the tale
+starting 3 s in. Back in at 40% under the tale's last two sentences, sources, swell/hold/duck, final outro,
+swell, 6 s fade to silence. The outro music is backtimed so the theme's real ending lands on that fade.
+Every timing is a knob at the top of the script.
 
 ## What we borrowed, and from whom
 
@@ -54,7 +69,8 @@ Train Lore touches of our own:
 `title`, `photo`, `chapter`, `quote` (words light up as they're spoken), `stat`, `lower` (name lower-third),
 `stamp`, `slogan`, `map` (NP main line, zooms into Washington), `skewer`, `datecard`, `race`, `merch`
 (items appear as they're named), `coin`, `rooftop` (the 40-foot winking potato, with a city bus for scale),
-`versus`, `tons`, `eras`, `finale` (rising steam), `endcard`. Most are reusable for other tales; `map` takes
+`versus`, `tons`, `eras`, `finale` (rising steam), `showopen` (lantern + show name under the theme), `sources` (each source
+appears as it's read), `endcard`. Most are reusable for other tales; `map` takes
 its route from code today and should move to spec when a second tale needs it.
 
 ## Images for this episode
@@ -63,15 +79,10 @@ All period images are public domain (Wikimedia Commons), except: the 1913 sheet 
 Music Library, via Rails to Trails Conservancy) and the North Coast Limited menu card (via Bozeman Daily Chronicle),
 both supplied by Kevin and credited on the end card. `hero.png` is the site's own hero image.
 
-Two images Wikimedia rate-limited before they downloaded. The spec already points at them and falls back
-to other art until they exist. Drop them into `episodes/great-big-baked-potato/assets/` with these names:
-- `potlatch-float-1912.jpg`: <https://commons.wikimedia.org/wiki/File:Seattle_Potlatch_Parade_showing_float,_1912_(SEATTLE_454).jpg>
-- `toppenish-depot-1911.jpg`: <https://commons.wikimedia.org/wiki/File:NPToppenishWAdepot1911.jpg>
-
-Then add their credit lines back to `spec.json` "credits" and re-render.
+The Potlatch parade float (1912) and Toppenish depot (1911) images were added by hand after Wikimedia rate-limited the download.
 
 ## Uploading
 
-- **YouTube:** upload the MP4, paste `build/chapters.txt` into the description, and upload `build/captions.srt` as English captions. The last 12 s is an end card with room on the right for end-screen elements.
+- **YouTube:** upload the MP4, paste `build/chapters.txt` into the description, and upload `build/captions.srt` as English captions. The end card runs under the final outro (about 25 s), long enough for end-screen elements.
 - **Spotify:** in Spotify for Creators, add the MP4 as the episode's video. The burned-in captions cover accessibility there.
-- **Buzzsprout:** audio-only feed stays as is. Video goes to YouTube/Spotify directly.
+- **Buzzsprout / audio feed:** upload `out/<slug>-podcast.mp3`, the same mix the video uses.

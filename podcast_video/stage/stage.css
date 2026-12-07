@@ -147,3 +147,24 @@ svg text { font-family: var(--serif); }
 .endcard .listen { font-size: 26px; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-dim); line-height: 1.8; }
 .endcard .listen b { color: var(--brass); font-weight: normal; }
 .endcard .credits { position: absolute; left: 130px; bottom: 70px; width: 1660px; font-size: 17px; line-height: 1.6; color: rgba(244,241,234,.55); columns: 2; column-gap: 60px; }
+
+/* show open */
+.showopen .cover { filter: brightness(.42) blur(2px) saturate(.8); }
+.showopen .fill { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 42%, rgba(5,4,3,.25) 0%, rgba(5,4,3,.85) 75%); }
+.showopen .inner { position: absolute; left: 0; right: 0; top: 96px; text-align: center; }
+.showopen .lamp { position: relative; width: 250px; height: 250px; margin: 0 auto; }
+.showopen .lamp img { position: relative; z-index: 1; width: 250px; height: 250px; border-radius: 34px; box-shadow: 0 18px 50px rgba(0,0,0,.7); }
+.showopen .halo { position: absolute; left: 50%; top: 50%; width: 560px; height: 560px; margin: -280px 0 0 -280px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(227,196,112,.55) 0%, rgba(194,161,77,.18) 38%, transparent 68%); }
+.showopen .name { font-size: 132px; line-height: 1; margin-top: 48px; text-transform: uppercase; text-shadow: 0 6px 30px #000; }
+.showopen .rule { width: 520px; margin: 30px auto 26px; }
+.showopen .tag { font-size: 40px; font-style: italic; color: var(--ink-dim); text-shadow: 0 2px 12px #000; }
+
+/* sources */
+.sources .inner { position: absolute; left: 190px; right: 190px; top: 175px; }
+.sources .rule { width: 420px; margin: 24px 0 40px; transform-origin: 0 50%; }
+.sources .src { padding: 14px 0 16px 30px; margin-bottom: 22px; border-left: 4px solid var(--brass);
+  background: linear-gradient(90deg, rgba(194,161,77,.12), transparent 70%); }
+.sources .t { font-size: 58px; font-style: italic; line-height: 1.12; }
+.sources .by { font-size: 22px; letter-spacing: .16em; text-transform: uppercase; color: var(--brass); margin-top: 8px; }
+.sources .more { font-size: 24px; letter-spacing: .1em; color: var(--ink-dim); margin-top: 26px; }

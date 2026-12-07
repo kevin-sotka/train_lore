@@ -48,4 +48,4 @@ Change `[ ]` to `[x]` once an episode is posted. If a week slips, move every lat
 
 ## Before the next episode
 
-- [ ] Intro music (optional idea)
+- [x] Intro music: theme, narrator intro and outro are in `audio/common_audio/`; `podcast_video/mix_episode.py` builds each full episode (see the train-lore-podcast-producer skill)

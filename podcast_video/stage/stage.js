@@ -592,6 +592,51 @@ const TYPES = {
     },
   },
 
+  /* The show's own opening: lantern, name, tagline. Plays under the theme and the narrator intro. */
+  showopen: {
+    build(s) {
+      return el(`<div class="scene showopen"><div class="cover" style="background-image:url('${asset(s.src)}')"></div>
+        <div class="fill"></div>
+        <div class="inner"><div class="lamp"><div class="halo"></div><img src="lantern-512.png" alt=""></div>
+          <div class="name">${esc(TL.show)}</div><div class="rule"></div>
+          <div class="tag">${esc(s.tagline || '')}</div></div></div>`);
+    },
+    update(s, t, lt, node) {
+      const c = $(node, '.cover'); c.style.transformOrigin = '60% 65%'; c.style.transform = `scale(${lerp(1.02, 1.14, lt / 32)})`;
+      const lp = eOut(lt / 2.2), lamp = $(node, '.lamp');
+      lamp.style.opacity = lp; lamp.style.transform = `translateY(${(1 - lp) * 30}px) scale(${lerp(0.9, 1, lp)})`;
+      const f = Math.round(t * FPS), L = TL.loudness;
+      const lv = (L[f] ?? 0) * 0.5 + (L[f - 2] ?? 0) * 0.3 + (L[f - 4] ?? 0) * 0.2;
+      const h = $(node, '.halo'); h.style.opacity = (0.25 + 0.75 * lv) * lp; h.style.transform = `scale(${0.85 + 0.35 * lv})`;
+      const np = ramp(lt, 1.2, 1.6), nm = $(node, '.name');
+      nm.style.opacity = np; nm.style.letterSpacing = `${lerp(0.55, 0.3, eOut((lt - 1.2) / 3))}em`;
+      $(node, '.rule').style.transform = `scaleX(${eOut((lt - 2.2) / 1.2)})`;
+      const tp = ramp(lt, 3.4, 1.0), tg = $(node, '.tag'); tg.style.opacity = tp; tg.style.transform = `translateY(${(1 - tp) * 16}px)`;
+    },
+    fadeIn: 1.2,
+  },
+
+  /* Sources read-out: each source card appears as the narrator names it. */
+  sources: {
+    build(s) {
+      return el(`<div class="scene sources"><div class="paper"></div>
+        <div class="cover" style="background-image:url('${asset(s.src)}');opacity:.12;filter:grayscale(.5) blur(3px)"></div>
+        <div class="inner"><div class="eyebrow">Today&rsquo;s sources</div><div class="rule"></div>
+          ${s.items.map(i => `<div class="src"><div class="t">${esc(i.t)}</div><div class="by">${esc(i.by)}</div></div>`).join('')}
+          ${s.more ? `<div class="more">${esc(s.more)}</div>` : ''}</div></div>`);
+    },
+    update(s, t, lt, node) {
+      $(node, '.cover').style.transform = `scale(${lerp(1.04, 1.12, lt / 20)})`;
+      $(node, '.eyebrow').style.opacity = ramp(lt, 0.1, 0.6);
+      $(node, '.rule').style.transform = `scaleX(${eOut((lt - 0.3) / 1.0)})`;
+      $$(node, '.src').forEach((d, i) => {
+        const p = ramp(t, s.items[i].at - 0.15, 0.5);
+        d.style.opacity = p; d.style.transform = `translateX(${(1 - p) * 50}px)`;
+      });
+      const m = $(node, '.more'); if (m) m.style.opacity = ramp(t, s.items[s.items.length - 1].at + 2.5, 0.8) * 0.85;
+    },
+  },
+
   endcard: {
     nocap: true,
     build(s) {
@@ -644,9 +689,12 @@ function setup() {
     grain: document.getElementById('grain').getContext('2d'),
   };
   chrome.grainImg = chrome.grain.createImageData(480, 270);
+  const firstShow = TL.scenes.find(s => s.type !== 'showopen' && s.layer !== 'over');
+  if (TL.scenes[0].type === 'showopen' && firstShow) CHROME_IN = firstShow.at + 0.8;
 }
 
 let lastCue = -1;
+let CHROME_IN = 0.8;
 function seek(t) {
   const frame = Math.round(t * FPS);
   let topBg = null;
@@ -686,15 +734,15 @@ function seek(t) {
   // chapter tag, rail, lantern
   const ch = TL.chapters;
   let k = 0; for (let i = 0; i < ch.length; i++) if (t >= ch[i].at) k = i;
-  const showTag = k > 0 && k < ch.length - 1 && t > ch[k].at + 4;
-  chrome.tag.innerHTML = showTag ? `<b>${ROMAN[k]}</b>${esc(ch[k].title)}` : '';
+  const showTag = !!ch[k].num && t > ch[k].at + 4;
+  chrome.tag.innerHTML = showTag ? `<b>${ROMAN[ch[k].num]}</b>${esc(ch[k].title)}` : '';
   chrome.tag.style.opacity = showTag ? ramp(t, ch[k].at + 4, 0.6) : 0;
   const prog = clamp(t / AUDIO_DUR);
   chrome.done.style.width = `${prog * 100}%`;
   chrome.engine.style.left = `${prog * 100}%`;
   chrome.stations.forEach((d, i) => d.classList.toggle('passed', t >= ch[i + 1].at));
   const end = TL.scenes[TL.scenes.length - 1];
-  const chromeOp = Math.min(ramp(t, 0.8, 0.8), 1 - ramp(t, end.at, 0.8));
+  const chromeOp = Math.min(ramp(t, CHROME_IN, 0.8), 1 - ramp(t, end.at, 0.8));
   chrome.bug.style.opacity = chromeOp; chrome.rail.style.opacity = Math.max(chromeOp, t > 1 ? 0.6 : 0);
   const L = TL.loudness;
   const lv = (L[frame] ?? 0) * 0.6 + (L[frame - 1] ?? 0) * 0.25 + (L[frame - 2] ?? 0) * 0.15;
@@ -729,7 +777,7 @@ async function boot() {
   window.TIMELINE = { fps: FPS, duration: DUR, frames: Math.ceil(DUR * FPS) };
   seek(+(Q.get('t') || 0));
   if (Q.get('play')) {
-    const a = new Audio(`../../audio/${SLUG}.mp3`); a.currentTime = +(Q.get('t') || 0); a.play();
+    const a = new Audio(`../../${TL.audio || `audio/${SLUG}.mp3`}`); a.currentTime = +(Q.get('t') || 0); a.play();
     const loop = () => { seek(a.currentTime); requestAnimationFrame(loop); }; loop();
   }
 }

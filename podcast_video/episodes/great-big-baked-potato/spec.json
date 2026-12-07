@@ -8,14 +8,22 @@
   },
   "fps": 24,
   "end_card_seconds": 12,
+  "sources_text": "Well, that's about it for this week's rail tale. Today's sources include... Taters and Trains, from the Rails to Trails Conservancy. Potato on Parade, by Paul Dorpat in The Seattle Times. And Key, Lock and Lantern magazine's story of Hazen Titus.",
   "credits": [
     "Period postcards, ink blotter & advertisements: Wikimedia Commons, public domain",
     "\"Great Big Baked Potato\" sheet music, 1913: University of Colorado Music Library, via Rails to Trails Conservancy",
     "North Coast Limited menu card: via Bozeman Daily Chronicle",
-    "Narration & story: Kevin Sotka · meatbagmade.com"
+    "Seattle Potlatch Parade, 1912: Seattle Municipal Archives",
+    "Toppenish depot postcard, 1911: Wikimedia Commons, public domain",
+    "Theme music written and performed by The Deluxe",
+    "A Meatbag Made production · meatbagmade.com"
   ],
   "scenes": [
-    {"type": "title", "at": 0, "src": "hero.png"},
+    {"type": "showopen", "at": 0, "src": "hero.png",
+     "tagline": "True stories from the Pacific Northwest's railroad history"},
+    {"type": "lower", "layer": "over", "at": "While the stories are selected", "until": "artificial intelligence.",
+     "name": "Picked by a human meatbag", "role": "Research, writing & voice by AI"},
+    {"type": "title", "at": "Now for this week's tale", "src": "hero.png"},
 
     {"type": "photo", "at": "In 1908, a Northern Pacific", "src": "dining-car-1912.jpg",
      "credit": "Northern Pacific dining car, c. 1912", "kb": [[1.0, 50, 55], [1.08, 50, 45]]},
@@ -142,6 +150,13 @@
      "name": "Northern Pacific Railway Museum", "role": "Toppenish, Washington · nprymuseum.org"},
     {"type": "finale", "at": "And the next time you split open", "src": "hero.png",
      "line": {"at": "an empire, hiding inside a potato.", "t": "An empire, hiding inside a potato."}},
-    {"type": "endcard", "at": "@end", "src": "hero.png"}
+    {"type": "sources", "at": "Well, that's about it", "src": "ncl-menu-card.png",
+     "items": [
+       {"at": "Taters and Trains", "t": "Taters and Trains", "by": "Rails to Trails Conservancy"},
+       {"at": "Potato on Parade", "t": "Potato on Parade", "by": "Paul Dorpat · The Seattle Times"},
+       {"at": "Key, Lock and Lantern", "t": "Hazen Titus Makes a Silk Purse from a Sow's Feed", "by": "Key, Lock & Lantern magazine"}
+     ],
+     "more": "Full source list with the tale at meatbagmade.com"},
+    {"type": "endcard", "at": "Train Lore is a production", "src": "hero.png"}
   ]
 }

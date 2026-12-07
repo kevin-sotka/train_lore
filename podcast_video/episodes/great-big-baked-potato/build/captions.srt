@@ -1,684 +1,756 @@
 1
-00:00:00,000 --> 00:00:02,260
-The Great Big Baked Potato.
+00:00:12,450 --> 00:00:13,900
+Welcome to Train Lore!
 
 2
-00:00:02,260 --> 00:00:06,860
-How Northern Pacific's North Coast Limited Made Culinary History
+00:00:13,900 --> 00:00:17,410
+Train Lore is a non-fiction podcast featuring true stories
 
 3
-00:00:06,860 --> 00:00:10,700
-In 1908, a Northern Pacific dining car superintendent named
+00:00:17,410 --> 00:00:20,990
+from the Pacific Northwest's fascinating railroad history.
 
 4
-00:00:10,700 --> 00:00:15,160
-Hazen J. Titus had a problem most railroad men would envy:
+00:00:20,990 --> 00:00:23,670
+While the stories are selected by a human meatbag,
 
 5
-00:00:15,160 --> 00:00:17,160
-potatoes too big.
+00:00:23,670 --> 00:00:26,170
+the research, writing, and even this voice you're hearing
 
 6
-00:00:17,160 --> 00:00:19,900
-Farmers in Washington's Yakima Valley were growing Netted
+00:00:26,170 --> 00:00:29,210
+are all performed by artificial intelligence.
 
 7
-00:00:19,900 --> 00:00:23,600
-Gem russets so enormous that nobody would buy them.
+00:00:29,210 --> 00:00:32,370
+Now for this week's tale from the rails.
 
 8
-00:00:23,600 --> 00:00:25,220
-Grocers refused to stock them.
+00:00:42,200 --> 00:00:44,460
+The Great Big Baked Potato.
 
 9
-00:00:25,220 --> 00:00:27,640
-Buyers took one look at those leathery,
+00:00:44,460 --> 00:00:49,060
+How Northern Pacific's North Coast Limited Made Culinary History
 
 10
-00:00:27,640 --> 00:00:31,640
-five-pound monsters and assumed they'd taste like sawdust.
+00:00:49,060 --> 00:00:52,900
+In 1908, a Northern Pacific dining car superintendent named
 
 11
-00:00:31,640 --> 00:00:34,440
-So the farmers did what any sensible person would do with
+00:00:52,900 --> 00:00:57,360
+Hazen J. Titus had a problem most railroad men would envy:
 
 12
-00:00:34,440 --> 00:00:38,540
-produce the market rejected: they fed them to the hogs.
+00:00:57,360 --> 00:00:59,360
+potatoes too big.
 
 13
-00:00:38,540 --> 00:00:41,200
-Titus, who knew a good opportunity when he overheard one on
+00:00:59,360 --> 00:01:02,100
+Farmers in Washington's Yakima Valley were growing Netted
 
 14
-00:00:41,200 --> 00:00:44,340
-a train, had a different idea entirely.
+00:01:02,100 --> 00:01:05,800
+Gem russets so enormous that nobody would buy them.
 
 15
-00:00:44,340 --> 00:00:47,500
-What happened next turned a rejected vegetable into a marketing
+00:01:05,800 --> 00:01:07,420
+Grocers refused to stock them.
 
 16
-00:00:47,500 --> 00:00:51,260
-sensation, spawned a 40-foot electric potato with winking
+00:01:07,420 --> 00:01:09,840
+Buyers took one look at those leathery,
 
 17
-00:00:51,260 --> 00:00:55,240
-eyes on a Seattle rooftop, and made "Great Big Baked Potato"
+00:01:09,840 --> 00:01:13,840
+five-pound monsters and assumed they'd taste like sawdust.
 
 18
-00:00:55,240 --> 00:00:59,300
-the most unlikely slogan in railroad history.
+00:01:13,840 --> 00:01:16,640
+So the farmers did what any sensible person would do with
 
 19
-00:00:59,300 --> 00:01:02,520
-The Eavesdropper on the North Coast Limited
+00:01:16,640 --> 00:01:20,740
+produce the market rejected: they fed them to the hogs.
 
 20
-00:01:02,520 --> 00:01:05,200
-Titus was only a couple of months into his new role running
+00:01:20,740 --> 00:01:23,400
+Titus, who knew a good opportunity when he overheard one on
 
 21
-00:01:05,200 --> 00:01:08,440
-the Northern Pacific's dining car operations when he set out
+00:01:23,400 --> 00:01:26,540
+a train, had a different idea entirely.
 
 22
-00:01:08,440 --> 00:01:11,940
-on a familiarization trip aboard the railroad's flagship passenger
+00:01:26,540 --> 00:01:29,700
+What happened next turned a rejected vegetable into a marketing
 
 23
-00:01:11,940 --> 00:01:14,500
-train, the North Coast Limited.
+00:01:29,700 --> 00:01:33,460
+sensation, spawned a 40-foot electric potato with winking
 
 24
-00:01:14,500 --> 00:01:17,960
-Somewhere along the line, he overheard two Yakima Valley farmers
+00:01:33,460 --> 00:01:37,440
+eyes on a Seattle rooftop, and made "Great Big Baked Potato"
 
 25
-00:01:17,960 --> 00:01:19,700
-grumbling about their potato crop.
+00:01:37,440 --> 00:01:41,500
+the most unlikely slogan in railroad history.
 
 26
-00:01:19,700 --> 00:01:23,020
-The tubers they were growing weighed between two and five
+00:01:41,500 --> 00:01:44,720
+The Eavesdropper on the North Coast Limited
 
 27
-00:01:23,020 --> 00:01:26,060
-pounds each, and at a time when Americans preferred their
+00:01:44,720 --> 00:01:47,400
+Titus was only a couple of months into his new role running
 
 28
-00:01:26,060 --> 00:01:29,580
-potatoes dainty and small, there was simply no market for
+00:01:47,400 --> 00:01:50,640
+the Northern Pacific's dining car operations when he set out
 
 29
-00:01:29,580 --> 00:01:31,940
-spuds the size of a man's shoe.
+00:01:50,640 --> 00:01:54,140
+on a familiarization trip aboard the railroad's flagship passenger
 
 30
-00:01:31,940 --> 00:01:34,920
-Without buyers, the farmers had resigned themselves to selling
+00:01:54,140 --> 00:01:56,700
+train, the North Coast Limited.
 
 31
-00:01:34,920 --> 00:01:38,120
-the whole lot as hog feed for pennies.
+00:01:56,700 --> 00:02:00,160
+Somewhere along the line, he overheard two Yakima Valley farmers
 
 32
-00:01:38,120 --> 00:01:40,260
-Titus jumped into the conversation.
+00:02:00,160 --> 00:02:01,900
+grumbling about their potato crop.
 
 33
-00:01:40,260 --> 00:01:42,860
-By the time the farmers got off the train in Yakima,
+00:02:01,900 --> 00:02:05,220
+The tubers they were growing weighed between two and five
 
 34
-00:01:42,860 --> 00:01:46,060
-he had talked his way into a bushel of their unsellable potatoes
+00:02:05,220 --> 00:02:08,260
+pounds each, and at a time when Americans preferred their
 
 35
-00:01:46,060 --> 00:01:49,060
-and hauled them west to the Northern Pacific's commissary
+00:02:08,260 --> 00:02:11,780
+potatoes dainty and small, there was simply no market for
 
 36
-00:01:49,060 --> 00:01:50,760
-kitchen in Seattle.
+00:02:11,780 --> 00:02:14,140
+spuds the size of a man's shoe.
 
 37
-00:01:50,760 --> 00:01:54,000
-There, he and his cooks set to work figuring out how to tame
+00:02:14,140 --> 00:02:17,120
+Without buyers, the farmers had resigned themselves to selling
 
 38
-00:01:54,000 --> 00:01:57,600
-a potato big enough to anchor a dinner plate on its own.
+00:02:17,120 --> 00:02:20,320
+the whole lot as hog feed for pennies.
 
 39
-00:01:57,600 --> 00:02:00,940
-The spur of the moment purchase of an undesirable crop launched
+00:02:20,320 --> 00:02:22,460
+Titus jumped into the conversation.
 
 40
-00:02:00,940 --> 00:02:04,360
-one of the most successful and unlikely advertising campaigns
+00:02:22,460 --> 00:02:25,060
+By the time the farmers got off the train in Yakima,
 
 41
-00:02:04,360 --> 00:02:07,300
-in American railroad history.
+00:02:25,060 --> 00:02:28,260
+he had talked his way into a bushel of their unsellable potatoes
 
 42
-00:02:07,300 --> 00:02:09,680
-Cracking the Code on the Giant Spud
+00:02:28,260 --> 00:02:31,260
+and hauled them west to the Northern Pacific's commissary
 
 43
-00:02:09,680 --> 00:02:11,620
-The problem was straightforward:
+00:02:31,260 --> 00:02:32,960
+kitchen in Seattle.
 
 44
-00:02:11,620 --> 00:02:14,460
-a potato that big, baked the normal way,
+00:02:32,960 --> 00:02:36,200
+There, he and his cooks set to work figuring out how to tame
 
 45
-00:02:14,460 --> 00:02:18,280
-would burn black on the outside while the center stayed raw.
+00:02:36,200 --> 00:02:39,800
+a potato big enough to anchor a dinner plate on its own.
 
 46
-00:02:18,280 --> 00:02:19,780
-Nobody wants that.
+00:02:39,800 --> 00:02:43,140
+The spur of the moment purchase of an undesirable crop launched
 
 47
-00:02:19,780 --> 00:02:22,440
-Titus and his kitchen team experimented until they landed
+00:02:43,140 --> 00:02:46,560
+one of the most successful and unlikely advertising campaigns
 
 48
-00:02:22,440 --> 00:02:23,840
-on a solution.
+00:02:46,560 --> 00:02:49,500
+in American railroad history.
 
 49
-00:02:23,840 --> 00:02:27,240
-They designed a special baking rack fitted with a metal spike,
+00:02:49,500 --> 00:02:51,880
+Cracking the Code on the Giant Spud
 
 50
-00:02:27,240 --> 00:02:30,240
-like a kebab skewer, that pierced through the center of each
+00:02:51,880 --> 00:02:53,820
+The problem was straightforward:
 
 51
-00:02:30,240 --> 00:02:32,800
-potato and conducted heat inward.
+00:02:53,820 --> 00:02:56,660
+a potato that big, baked the normal way,
 
 52
-00:02:32,800 --> 00:02:35,940
-The ideal weight turned out to be right around two pounds,
+00:02:56,660 --> 00:03:00,480
+would burn black on the outside while the center stayed raw.
 
 53
-00:02:35,940 --> 00:02:38,300
-and the ideal baking time was a slow,
+00:03:00,480 --> 00:03:01,980
+Nobody wants that.
 
 54
-00:02:38,300 --> 00:02:40,040
-patient two hours.
+00:03:01,980 --> 00:03:04,640
+Titus and his kitchen team experimented until they landed
 
 55
-00:02:40,040 --> 00:02:42,900
-When they finally pulled the finished product out of the oven,
+00:03:04,640 --> 00:03:06,040
+on a solution.
 
 56
-00:02:42,900 --> 00:02:44,740
-rolled it gently to loosen the skin,
+00:03:06,040 --> 00:03:09,440
+They designed a special baking rack fitted with a metal spike,
 
 57
-00:02:44,740 --> 00:02:47,960
-split it lengthwise, and dropped a generous pat of butter
+00:03:09,440 --> 00:03:12,440
+like a kebab skewer, that pierced through the center of each
 
 58
-00:02:47,960 --> 00:02:51,200
-on top, the result was a revelation.
+00:03:12,440 --> 00:03:15,000
+potato and conducted heat inward.
 
 59
-00:02:51,200 --> 00:02:56,160
-The flesh was tender, creamy, and absolutely delicious.
+00:03:15,000 --> 00:03:18,140
+The ideal weight turned out to be right around two pounds,
 
 60
-00:02:56,160 --> 00:03:00,380
-On February 9, 1909, the first Great Big Baked Potato was
+00:03:18,140 --> 00:03:20,500
+and the ideal baking time was a slow,
 
 61
-00:03:00,380 --> 00:03:02,640
-served aboard the North Coast Limited.
+00:03:20,500 --> 00:03:22,240
+patient two hours.
 
 62
-00:03:02,640 --> 00:03:07,140
-It cost ten cents, which is about $3.25 today.
+00:03:22,240 --> 00:03:25,100
+When they finally pulled the finished product out of the oven,
 
 63
-00:03:07,140 --> 00:03:09,940
-Passengers ate it with a silver spoon stamped with the Northern
+00:03:25,100 --> 00:03:26,940
+rolled it gently to loosen the skin,
 
 64
-00:03:09,940 --> 00:03:11,200
-Pacific logo.
+00:03:26,940 --> 00:03:30,160
+split it lengthwise, and dropped a generous pat of butter
 
 65
-00:03:11,200 --> 00:03:13,860
-And they loved it.
+00:03:30,160 --> 00:03:33,400
+on top, the result was a revelation.
 
 66
-00:03:13,860 --> 00:03:15,720
-The P.T. Barnum of Tubers
+00:03:33,400 --> 00:03:38,360
+The flesh was tender, creamy, and absolutely delicious.
 
 67
-00:03:15,720 --> 00:03:19,520
-What Titus did next is what separates a good menu item from
+00:03:38,360 --> 00:03:42,580
+On February 9, 1909, the first Great Big Baked Potato was
 
 68
-00:03:19,520 --> 00:03:21,280
-a cultural phenomenon.
+00:03:42,580 --> 00:03:44,840
+served aboard the North Coast Limited.
 
 69
-00:03:21,280 --> 00:03:23,220
-He didn't just serve potatoes.
+00:03:44,840 --> 00:03:49,340
+It cost ten cents, which is about $3.25 today.
 
 70
-00:03:23,220 --> 00:03:25,460
-He built an empire around them.
+00:03:49,340 --> 00:03:52,140
+Passengers ate it with a silver spoon stamped with the Northern
 
 71
-00:03:25,460 --> 00:03:28,780
-Understanding that early 1900s railroads couldn't really compete
+00:03:52,140 --> 00:03:53,400
+Pacific logo.
 
 72
-00:03:28,780 --> 00:03:32,680
-on speed or comfort (every line between Chicago and Minneapolis,
+00:03:53,400 --> 00:03:56,060
+And they loved it.
 
 73
-00:03:32,680 --> 00:03:35,360
-for example, made the trip in the same 400 minutes,
+00:03:56,060 --> 00:03:57,920
+The P.T. Barnum of Tubers
 
 74
-00:03:35,360 --> 00:03:37,560
-using cars built by the same manufacturers),
+00:03:57,920 --> 00:04:01,720
+What Titus did next is what separates a good menu item from
 
 75
-00:03:37,560 --> 00:03:41,500
-Titus leaned hard into food as the thing that would set Northern
+00:04:01,720 --> 00:04:03,480
+a cultural phenomenon.
 
 76
-00:03:41,500 --> 00:03:42,820
-Pacific apart.
+00:04:03,480 --> 00:04:05,420
+He didn't just serve potatoes.
 
 77
-00:03:42,820 --> 00:03:45,580
-And his chosen weapon was a potato.
+00:04:05,420 --> 00:04:07,660
+He built an empire around them.
 
 78
-00:03:45,580 --> 00:03:49,380
-The railroad rebranded itself as "The Route of the Great Big
+00:04:07,660 --> 00:04:10,980
+Understanding that early 1900s railroads couldn't really compete
 
 79
-00:03:49,380 --> 00:03:53,660
-Baked Potato" and kept that slogan for nearly fifty years.
+00:04:10,980 --> 00:04:14,880
+on speed or comfort (every line between Chicago and Minneapolis,
 
 80
-00:03:53,660 --> 00:03:56,920
-Titus created a tidal wave of promotional merchandise:
+00:04:14,880 --> 00:04:17,560
+for example, made the trip in the same 400 minutes,
 
 81
-00:03:56,920 --> 00:03:59,600
-silver-plated spoons, letter openers,
+00:04:17,560 --> 00:04:19,760
+using cars built by the same manufacturers),
 
 82
-00:03:59,600 --> 00:04:02,500
-inkwells, ink blotters, lucky medallions,
+00:04:19,760 --> 00:04:23,700
+Titus leaned hard into food as the thing that would set Northern
 
 83
-00:04:02,500 --> 00:04:05,520
-mechanical pencils, pennants, statuettes,
+00:04:23,700 --> 00:04:25,020
+Pacific apart.
 
 84
-00:04:05,520 --> 00:04:08,460
-aprons, and an avalanche of postcards.
+00:04:25,020 --> 00:04:27,780
+And his chosen weapon was a potato.
 
 85
-00:04:08,460 --> 00:04:11,680
-Every one of them featured the same iconic image of a giant
+00:04:27,780 --> 00:04:31,580
+The railroad rebranded itself as "The Route of the Great Big
 
 86
-00:04:11,680 --> 00:04:15,300
-split potato on a plate, a spoon on the right and a slab of
+00:04:31,580 --> 00:04:35,860
+Baked Potato" and kept that slogan for nearly fifty years.
 
 87
-00:04:15,300 --> 00:04:18,360
-butter on the left, served on Northern Pacific's signature
+00:04:35,860 --> 00:04:39,120
+Titus created a tidal wave of promotional merchandise:
 
 88
-00:04:18,360 --> 00:04:20,080
-Garnet-pattern china.
+00:04:39,120 --> 00:04:41,800
+silver-plated spoons, letter openers,
 
 89
-00:04:20,080 --> 00:04:23,800
-He even founded a "Great Big Baked Potato Booster Club," complete
+00:04:41,800 --> 00:04:44,700
+inkwells, ink blotters, lucky medallions,
 
 90
-00:04:23,800 --> 00:04:25,200
-with membership coins.
+00:04:44,700 --> 00:04:47,720
+mechanical pencils, pennants, statuettes,
 
 91
-00:04:25,200 --> 00:04:27,420
-Then he went bigger.
+00:04:47,720 --> 00:04:50,660
+aprons, and an avalanche of postcards.
 
 92
-00:04:27,420 --> 00:04:28,440
-Literally.
+00:04:50,660 --> 00:04:53,880
+Every one of them featured the same iconic image of a giant
 
 93
-00:04:28,440 --> 00:04:31,060
-When the Northern Pacific built an addition to its Seattle
+00:04:53,880 --> 00:04:57,500
+split potato on a plate, a spoon on the right and a slab of
 
 94
-00:04:31,060 --> 00:04:35,040
-commissary in 1914, Titus topped it with a three-dimensional
+00:04:57,500 --> 00:05:00,560
+butter on the left, served on Northern Pacific's signature
 
 95
-00:04:35,040 --> 00:04:40,640
-potato replica that measured 40 feet long and 18 feet in diameter.
+00:05:00,560 --> 00:05:02,280
+Garnet-pattern china.
 
 96
-00:04:40,640 --> 00:04:43,300
-According to a report in the Railway Age Gazette,
+00:05:02,280 --> 00:05:06,000
+He even founded a "Great Big Baked Potato Booster Club," complete
 
 97
-00:04:43,300 --> 00:04:46,060
-the potato was rigged with electric lights so that its eyes
+00:05:06,000 --> 00:05:07,400
+with membership coins.
 
 98
-00:04:46,060 --> 00:04:49,880
-blinked on and off, and the huge cube of butter on top glowed
+00:05:07,400 --> 00:05:09,620
+Then he went bigger.
 
 99
-00:04:49,880 --> 00:04:51,280
-intermittently.
+00:05:09,620 --> 00:05:10,640
+Literally.
 
 100
-00:04:51,280 --> 00:04:55,200
-Picture that: a winking, glowing potato the size of a city
+00:05:10,640 --> 00:05:13,260
+When the Northern Pacific built an addition to its Seattle
 
 101
-00:04:55,200 --> 00:04:59,100
-bus, perched on a rooftop in downtown Seattle.
+00:05:13,260 --> 00:05:17,240
+commissary in 1914, Titus topped it with a three-dimensional
 
 102
-00:04:59,100 --> 00:05:03,540
-In 1912, a Great Big Baked Potato float steamed its way down
+00:05:17,240 --> 00:05:22,840
+potato replica that measured 40 feet long and 18 feet in diameter.
 
 103
-00:05:03,540 --> 00:05:06,960
-First Avenue during Seattle's Potlatch Days parade.
+00:05:22,840 --> 00:05:25,500
+According to a report in the Railway Age Gazette,
 
 104
-00:05:06,960 --> 00:05:10,060
-The Northern Pacific mounted a 40-foot electric potato on
+00:05:25,500 --> 00:05:28,260
+the potato was rigged with electric lights so that its eyes
 
 105
-00:05:10,060 --> 00:05:11,760
-its Seattle commissary.
+00:05:28,260 --> 00:05:32,080
+blinked on and off, and the huge cube of butter on top glowed
 
 106
-00:05:11,760 --> 00:05:13,100
-Its eyes winked.
+00:05:32,080 --> 00:05:33,480
+intermittently.
 
 107
-00:05:13,100 --> 00:05:14,660
-Its butter glowed.
+00:05:33,480 --> 00:05:37,400
+Picture that: a winking, glowing potato the size of a city
 
 108
-00:05:14,660 --> 00:05:17,440
-Nobody had ever seen anything like it.
+00:05:37,400 --> 00:05:41,300
+bus, perched on a rooftop in downtown Seattle.
 
 109
-00:05:17,440 --> 00:05:19,840
-The railroad even commissioned a song.
+00:05:41,300 --> 00:05:45,740
+In 1912, a Great Big Baked Potato float steamed its way down
 
 110
-00:05:19,840 --> 00:05:22,320
-Written by N.R. Streeter, H. Caldwell,
+00:05:45,740 --> 00:05:49,160
+First Avenue during Seattle's Potlatch Days parade.
 
 111
-00:05:22,320 --> 00:05:25,720
-and Oliver George, "Great Big Baked Potato" was published
+00:05:49,160 --> 00:05:52,260
+The Northern Pacific mounted a 40-foot electric potato on
 
 112
-00:05:25,720 --> 00:05:29,740
-as sheet music in 1913 and featured ten photos of Northern
+00:05:52,260 --> 00:05:53,960
+its Seattle commissary.
 
 113
-00:05:29,740 --> 00:05:32,820
-Pacific dining car specialties on the back cover.
+00:05:53,960 --> 00:05:55,300
+Its eyes winked.
 
 114
-00:05:32,820 --> 00:05:34,960
-Hollywood got involved too.
+00:05:55,300 --> 00:05:56,860
+Its butter glowed.
 
 115
-00:05:34,960 --> 00:05:38,880
-Stage and screen star Lillian Russell appeared in a 1915 promotional
+00:05:56,860 --> 00:05:59,640
+Nobody had ever seen anything like it.
 
 116
-00:05:38,880 --> 00:05:41,720
-postcard posing with the famous potato.
+00:05:59,640 --> 00:06:02,040
+The railroad even commissioned a song.
 
 117
-00:05:41,720 --> 00:05:45,040
-And Dr. Harvey Wiley, former head of the U.S. Food and Drug
+00:06:02,040 --> 00:06:04,520
+Written by N.R. Streeter, H. Caldwell,
 
 118
-00:05:45,040 --> 00:05:48,340
-Administration and then at the Good Housekeeping Institute,
+00:06:04,520 --> 00:06:07,920
+and Oliver George, "Great Big Baked Potato" was published
 
 119
-00:05:48,340 --> 00:05:51,600
-praised Northern Pacific's food program as a model for every
+00:06:07,920 --> 00:06:11,940
+as sheet music in 1913 and featured ten photos of Northern
 
 120
-00:05:51,600 --> 00:05:54,600
-railroad and hotel in America.
+00:06:11,940 --> 00:06:15,020
+Pacific dining car specialties on the back cover.
 
 121
-00:05:55,080 --> 00:05:57,680
-Starting a Food Fight on the Rails
+00:06:15,020 --> 00:06:17,160
+Hollywood got involved too.
 
 122
-00:05:57,780 --> 00:06:00,820
-The Great Big Baked Potato worked so well that it started
+00:06:17,160 --> 00:06:21,080
+Stage and screen star Lillian Russell appeared in a 1915 promotional
 
 123
-00:06:00,820 --> 00:06:03,180
-a dining car arms race.
+00:06:21,080 --> 00:06:23,920
+postcard posing with the famous potato.
 
 124
-00:06:03,180 --> 00:06:06,720
-The Great Northern Railway, Northern Pacific's fiercest competitor,
+00:06:23,920 --> 00:06:27,240
+And Dr. Harvey Wiley, former head of the U.S. Food and Drug
 
 125
-00:06:06,720 --> 00:06:09,260
-countered with the Baked Wenatchee Apple,
+00:06:27,240 --> 00:06:30,540
+Administration and then at the Good Housekeeping Institute,
 
 126
-00:06:09,260 --> 00:06:12,320
-a dessert built around Rome Beauty apples from the Wenatchee
+00:06:30,540 --> 00:06:33,800
+praised Northern Pacific's food program as a model for every
 
 127
-00:06:12,320 --> 00:06:15,200
-Valley that were two and a half times larger than a standard
+00:06:33,800 --> 00:06:36,800
+railroad and hotel in America.
 
 128
-00:06:15,200 --> 00:06:16,400
-McIntosh.
+00:06:37,280 --> 00:06:39,880
+Starting a Food Fight on the Rails
 
 129
-00:06:16,400 --> 00:06:19,000
-The apples were partially peeled, cored,
+00:06:39,980 --> 00:06:43,020
+The Great Big Baked Potato worked so well that it started
 
 130
-00:06:19,000 --> 00:06:21,900
-stuffed with sugar, and baked until they became something
+00:06:43,020 --> 00:06:45,380
+a dining car arms race.
 
 131
-00:06:21,900 --> 00:06:24,020
-close to a candied apple.
+00:06:45,380 --> 00:06:48,920
+The Great Northern Railway, Northern Pacific's fiercest competitor,
 
 132
-00:06:24,020 --> 00:06:26,020
-Great Northern served them at breakfast,
+00:06:48,920 --> 00:06:51,460
+countered with the Baked Wenatchee Apple,
 
 133
-00:06:26,020 --> 00:06:27,740
-lunch, and dinner.
+00:06:51,460 --> 00:06:54,520
+a dessert built around Rome Beauty apples from the Wenatchee
 
 134
-00:06:27,740 --> 00:06:29,940
-But the potatoes always won.
+00:06:54,520 --> 00:06:57,400
+Valley that were two and a half times larger than a standard
 
 135
-00:06:29,940 --> 00:06:33,600
-A Northern Pacific brochure from the late 1930s reported that
+00:06:57,400 --> 00:06:58,600
+McIntosh.
 
 136
-00:06:33,600 --> 00:06:37,480
-each year the railroad consumed 14 tons of coffee,
+00:06:58,600 --> 00:07:01,200
+The apples were partially peeled, cored,
 
 137
-00:06:37,480 --> 00:06:40,720
-27 tons of butter, 50 tons of poultry,
+00:07:01,200 --> 00:07:04,100
+stuffed with sugar, and baked until they became something
 
 138
-00:06:40,720 --> 00:06:44,720
-and a staggering 265 tons of potatoes.
+00:07:04,100 --> 00:07:06,220
+close to a candied apple.
 
 139
-00:06:44,720 --> 00:06:46,380
-By 1916,
+00:07:06,220 --> 00:07:08,220
+Great Northern served them at breakfast,
 
 140
-00:06:46,380 --> 00:06:49,360
-the potatoes had spread beyond the trains entirely.
+00:07:08,220 --> 00:07:09,940
+lunch, and dinner.
 
 141
-00:06:49,360 --> 00:06:52,620
-The Fort Dearborn Hotel in Chicago served them in its dining
+00:07:09,940 --> 00:07:12,140
+But the potatoes always won.
 
 142
-00:06:52,620 --> 00:06:56,680
-room, each dish identified by a Northern Pacific label confirming
+00:07:12,140 --> 00:07:15,800
+A Northern Pacific brochure from the late 1930s reported that
 
 143
-00:06:56,680 --> 00:06:59,740
-the spuds were from the same stock served on the North Coast
+00:07:15,800 --> 00:07:19,680
+each year the railroad consumed 14 tons of coffee,
 
 144
-00:06:59,740 --> 00:07:00,680
-Limited.
+00:07:19,680 --> 00:07:22,920
+27 tons of butter, 50 tons of poultry,
 
 145
-00:07:00,680 --> 00:07:02,660
-A Legacy Served with Butter
+00:07:22,920 --> 00:07:26,920
+and a staggering 265 tons of potatoes.
 
 146
-00:07:02,660 --> 00:07:05,840
-The Northern Pacific eventually merged into Burlington Northern
+00:07:26,920 --> 00:07:28,580
+By 1916,
 
 147
-00:07:05,840 --> 00:07:07,460
-in 1970,
+00:07:28,580 --> 00:07:31,560
+the potatoes had spread beyond the trains entirely.
 
 148
-00:07:07,460 --> 00:07:10,900
-and the Great Big Baked Potato faded from the American dining
+00:07:31,560 --> 00:07:34,820
+The Fort Dearborn Hotel in Chicago served them in its dining
 
 149
-00:07:10,900 --> 00:07:13,920
-landscape along with the linen tablecloths,
+00:07:34,820 --> 00:07:38,880
+room, each dish identified by a Northern Pacific label confirming
 
 150
-00:07:13,920 --> 00:07:17,300
-silver cutlery, and white-jacketed waiters that once defined
+00:07:38,880 --> 00:07:41,940
+the spuds were from the same stock served on the North Coast
 
 151
-00:07:17,300 --> 00:07:18,660
-train travel.
+00:07:41,940 --> 00:07:42,880
+Limited.
 
 152
-00:07:18,660 --> 00:07:22,380
-The 40-foot potato came down from the commissary roof.
+00:07:42,880 --> 00:07:44,860
+A Legacy Served with Butter
 
 153
-00:07:22,380 --> 00:07:26,360
-The Booster Club coins turned into collector's items on eBay.
+00:07:44,860 --> 00:07:48,040
+The Northern Pacific eventually merged into Burlington Northern
 
 154
-00:07:26,360 --> 00:07:29,640
-But Hazen Titus left a mark that's hard to ignore.
+00:07:48,040 --> 00:07:49,660
+in 1970,
 
 155
-00:07:29,640 --> 00:07:32,720
-He took a vegetable that farmers were literally feeding to
+00:07:49,660 --> 00:07:53,100
+and the Great Big Baked Potato faded from the American dining
 
 156
-00:07:32,720 --> 00:07:35,520
-pigs, figured out how to cook it properly,
+00:07:53,100 --> 00:07:56,120
+landscape along with the linen tablecloths,
 
 157
-00:07:35,520 --> 00:07:38,340
-and turned it into one of the most successful food marketing
+00:07:56,120 --> 00:07:59,500
+silver cutlery, and white-jacketed waiters that once defined
 
 158
-00:07:38,340 --> 00:07:40,720
-campaigns of the twentieth century.
+00:07:59,500 --> 00:08:00,860
+train travel.
 
 159
-00:07:40,720 --> 00:07:43,260
-He proved that in the golden age of railroading,
+00:08:00,860 --> 00:08:04,580
+The 40-foot potato came down from the commissary roof.
 
 160
-00:07:43,260 --> 00:07:46,660
-when the trains all looked the same and ran at the same speed,
+00:08:04,580 --> 00:08:08,560
+The Booster Club coins turned into collector's items on eBay.
 
 161
-00:07:46,660 --> 00:07:49,820
-the thing that made people choose your railroad might just
+00:08:08,560 --> 00:08:11,840
+But Hazen Titus left a mark that's hard to ignore.
 
 162
-00:07:49,820 --> 00:07:52,060
-be what you put on their plate.
+00:08:11,840 --> 00:08:14,920
+He took a vegetable that farmers were literally feeding to
 
 163
-00:07:52,060 --> 00:07:55,480
-Today, you can visit the Northern Pacific Railway Museum in
+00:08:14,920 --> 00:08:17,720
+pigs, figured out how to cook it properly,
 
 164
-00:07:55,480 --> 00:07:56,500
-Toppenish,
+00:08:17,720 --> 00:08:20,540
+and turned it into one of the most successful food marketing
 
 165
-00:07:56,500 --> 00:07:59,260
-Washington, where the story of the NP's dining car legacy
+00:08:20,540 --> 00:08:22,920
+campaigns of the twentieth century.
 
 166
-00:07:59,260 --> 00:08:00,600
-lives on.
+00:08:22,920 --> 00:08:25,460
+He proved that in the golden age of railroading,
 
 167
-00:08:00,600 --> 00:08:03,240
-And the next time you split open a baked potato and watch
+00:08:25,460 --> 00:08:28,860
+when the trains all looked the same and ran at the same speed,
 
 168
-00:08:03,240 --> 00:08:06,100
-the steam curl up off that white flesh,
+00:08:28,860 --> 00:08:32,020
+the thing that made people choose your railroad might just
 
 169
-00:08:06,100 --> 00:08:08,820
-you might think about the man who heard two farmers complaining
+00:08:32,020 --> 00:08:34,260
+be what you put on their plate.
 
 170
-00:08:08,820 --> 00:08:12,740
-on a train and saw something nobody else could see:
+00:08:34,260 --> 00:08:37,680
+Today, you can visit the Northern Pacific Railway Museum in
 
 171
-00:08:12,740 --> 00:08:16,700
+00:08:37,680 --> 00:08:38,700
+Toppenish,
+
+172
+00:08:38,700 --> 00:08:41,460
+Washington, where the story of the NP's dining car legacy
+
+173
+00:08:41,460 --> 00:08:42,800
+lives on.
+
+174
+00:08:42,800 --> 00:08:45,440
+And the next time you split open a baked potato and watch
+
+175
+00:08:45,440 --> 00:08:48,300
+the steam curl up off that white flesh,
+
+176
+00:08:48,300 --> 00:08:51,020
+you might think about the man who heard two farmers complaining
+
+177
+00:08:51,020 --> 00:08:54,940
+on a train and saw something nobody else could see:
+
+178
+00:08:54,940 --> 00:08:58,900
 an empire, hiding inside a potato.
+
+179
+00:08:59,050 --> 00:09:02,230
+Well, that's about it for this week's rail tale.
+
+180
+00:09:02,230 --> 00:09:04,050
+Today's sources include...
+
+181
+00:09:04,050 --> 00:09:08,130
+Taters and Trains, from the Rails to Trails Conservancy.
+
+182
+00:09:08,130 --> 00:09:12,230
+Potato on Parade, by Paul Dorpat in The Seattle Times.
+
+183
+00:09:12,230 --> 00:09:16,950
+And Key, Lock and Lantern magazine's story of Hazen Titus.
+
+184
+00:09:23,200 --> 00:09:25,960
+Train Lore is a production of Meatbag Made.
+
+185
+00:09:25,960 --> 00:09:28,880
+Theme music written and performed by The Deluxe.
+
+186
+00:09:28,880 --> 00:09:31,720
+You can find more on this and other projects by Kevin and
+
+187
+00:09:31,720 --> 00:09:34,420
+Odawni at meatbagmade.com.
+
+188
+00:09:34,420 --> 00:09:37,260
+We're unhitching here for today, wishing you green signals
+
+189
+00:09:37,260 --> 00:09:39,540
+until the next episode.
 

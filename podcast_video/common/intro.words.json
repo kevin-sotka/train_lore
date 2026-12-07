@@ -1,0 +1,285 @@
+[
+ {
+  "start": 0.0,
+  "end": 5.64,
+  "text": " Welcome to Trainlore! Trainlore is a non-fiction podcast featuring true stories from the Pacific",
+  "words": [
+   {
+    "w": " Welcome",
+    "s": 0.0,
+    "e": 0.42
+   },
+   {
+    "w": " to",
+    "s": 0.42,
+    "e": 0.68
+   },
+   {
+    "w": " Trainlore!",
+    "s": 0.68,
+    "e": 1.16
+   },
+   {
+    "w": " Trainlore",
+    "s": 1.98,
+    "e": 2.22
+   },
+   {
+    "w": " is",
+    "s": 2.22,
+    "e": 2.36
+   },
+   {
+    "w": " a",
+    "s": 2.36,
+    "e": 2.48
+   },
+   {
+    "w": " non",
+    "s": 2.48,
+    "e": 2.74
+   },
+   {
+    "w": "-fiction",
+    "s": 2.74,
+    "e": 3.06
+   },
+   {
+    "w": " podcast",
+    "s": 3.06,
+    "e": 3.64
+   },
+   {
+    "w": " featuring",
+    "s": 3.64,
+    "e": 4.1
+   },
+   {
+    "w": " true",
+    "s": 4.1,
+    "e": 4.5
+   },
+   {
+    "w": " stories",
+    "s": 4.5,
+    "e": 4.96
+   },
+   {
+    "w": " from",
+    "s": 4.96,
+    "e": 5.2
+   },
+   {
+    "w": " the",
+    "s": 5.2,
+    "e": 5.34
+   },
+   {
+    "w": " Pacific",
+    "s": 5.34,
+    "e": 5.64
+   }
+  ]
+ },
+ {
+  "start": 5.64,
+  "end": 10.8,
+  "text": " Northwest's fascinating railroad history. While the stories are selected by a human meatbag,",
+  "words": [
+   {
+    "w": " Northwest's",
+    "s": 5.64,
+    "e": 6.42
+   },
+   {
+    "w": " fascinating",
+    "s": 6.42,
+    "e": 7.0
+   },
+   {
+    "w": " railroad",
+    "s": 7.0,
+    "e": 7.42
+   },
+   {
+    "w": " history.",
+    "s": 7.42,
+    "e": 7.94
+   },
+   {
+    "w": " While",
+    "s": 8.54,
+    "e": 8.68
+   },
+   {
+    "w": " the",
+    "s": 8.68,
+    "e": 8.84
+   },
+   {
+    "w": " stories",
+    "s": 8.84,
+    "e": 9.12
+   },
+   {
+    "w": " are",
+    "s": 9.12,
+    "e": 9.32
+   },
+   {
+    "w": " selected",
+    "s": 9.32,
+    "e": 9.6
+   },
+   {
+    "w": " by",
+    "s": 9.6,
+    "e": 9.9
+   },
+   {
+    "w": " a",
+    "s": 9.9,
+    "e": 10.04
+   },
+   {
+    "w": " human",
+    "s": 10.04,
+    "e": 10.26
+   },
+   {
+    "w": " meatbag,",
+    "s": 10.26,
+    "e": 10.8
+   }
+  ]
+ },
+ {
+  "start": 11.22,
+  "end": 14.76,
+  "text": " the research, writing, and even this voice you're hearing are all performed",
+  "words": [
+   {
+    "w": " the",
+    "s": 11.22,
+    "e": 11.28
+   },
+   {
+    "w": " research,",
+    "s": 11.28,
+    "e": 11.7
+   },
+   {
+    "w": " writing,",
+    "s": 12.02,
+    "e": 12.26
+   },
+   {
+    "w": " and",
+    "s": 12.54,
+    "e": 12.64
+   },
+   {
+    "w": " even",
+    "s": 12.64,
+    "e": 12.8
+   },
+   {
+    "w": " this",
+    "s": 12.8,
+    "e": 13.0
+   },
+   {
+    "w": " voice",
+    "s": 13.0,
+    "e": 13.24
+   },
+   {
+    "w": " you're",
+    "s": 13.24,
+    "e": 13.48
+   },
+   {
+    "w": " hearing",
+    "s": 13.48,
+    "e": 13.72
+   },
+   {
+    "w": " are",
+    "s": 13.72,
+    "e": 14.08
+   },
+   {
+    "w": " all",
+    "s": 14.08,
+    "e": 14.36
+   },
+   {
+    "w": " performed",
+    "s": 14.36,
+    "e": 14.76
+   }
+  ]
+ },
+ {
+  "start": 14.76,
+  "end": 18.72,
+  "text": " by artificial intelligence. Now for this week's tale from the rails.",
+  "words": [
+   {
+    "w": " by",
+    "s": 14.76,
+    "e": 15.02
+   },
+   {
+    "w": " artificial",
+    "s": 15.02,
+    "e": 15.48
+   },
+   {
+    "w": " intelligence.",
+    "s": 15.48,
+    "e": 16.12
+   },
+   {
+    "w": " Now",
+    "s": 16.76,
+    "e": 16.98
+   },
+   {
+    "w": " for",
+    "s": 16.98,
+    "e": 17.22
+   },
+   {
+    "w": " this",
+    "s": 17.22,
+    "e": 17.46
+   },
+   {
+    "w": " week's",
+    "s": 17.46,
+    "e": 17.92
+   },
+   {
+    "w": " tale",
+    "s": 17.92,
+    "e": 18.06
+   },
+   {
+    "w": " from",
+    "s": 18.06,
+    "e": 18.32
+   },
+   {
+    "w": " the",
+    "s": 18.32,
+    "e": 18.48
+   },
+   {
+    "w": " rails.",
+    "s": 18.48,
+    "e": 18.72
+   }
+  ]
+ }
+]
