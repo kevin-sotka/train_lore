@@ -70,7 +70,11 @@ Train Lore touches of our own:
 `stamp`, `slogan`, `map` (NP main line, zooms into Washington), `skewer`, `datecard`, `race`, `merch`
 (items appear as they're named), `coin`, `rooftop` (the 40-foot winking potato, with a city bus for scale),
 `versus`, `tons`, `eras`, `finale` (rising steam), `showopen` (lantern + show name under the theme), `sources` (each source
-appears as it's read), `endcard`. Most are reusable for other tales; `map` takes
+appears as it's read), `endcard`.
+Added for Tale No. 1 (Wellington): `snowgauge` (snow fills a depth gauge, man and passenger car for scale),
+`slope` (mountain cross-section: lightning, the slab lets go, trains thrown into the valley), `tally` (one dot
+per person, survivors and the dead grouped as named), `stations` (a generic timeline whose stops come from the
+spec). `datecard` now takes an `eyebrow` and an optional `price`. Most are reusable for other tales; `map` takes
 its route from code today and should move to spec when a second tale needs it.
 
 ## Images for this episode

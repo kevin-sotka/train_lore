@@ -123,7 +123,7 @@ body { width: 1920px; height: 1080px; }
 .slogan .small { font-size: 28px; letter-spacing: .12em; color: var(--ink-dim); font-style: italic; }
 
 /* map */
-.map svg, .skewer svg, .rooftop svg, .race svg, .coin svg, .versus svg, .tons svg, .eras svg, .finale svg { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+.map svg, .skewer svg, .rooftop svg, .race svg, .coin svg, .versus svg, .tons svg, .eras svg, .finale svg, .snowgauge svg, .slope svg, .tally svg, .stations svg { position: absolute; inset: 0; width: 1920px; height: 1080px; }
 svg text { font-family: var(--serif); }
 
 /* merch */
@@ -168,3 +168,6 @@ svg text { font-family: var(--serif); }
 .sources .t { font-size: 58px; font-style: italic; line-height: 1.12; }
 .sources .by { font-size: 22px; letter-spacing: .16em; text-transform: uppercase; color: var(--brass); margin-top: 8px; }
 .sources .more { font-size: 24px; letter-spacing: .1em; color: var(--ink-dim); margin-top: 26px; }
+
+/* Wellington explainers */
+.slope .flash { position: absolute; inset: 0; background: #f6f3ff; opacity: 0; z-index: 2; pointer-events: none; }

@@ -1,0 +1,32 @@
+{
+  "duration": 473.65,
+  "story_offset": 42.2,
+  "pieces": {
+    "intro": {
+      "file_start": 12.45,
+      "start": 12.5,
+      "end": 31.5
+    },
+    "story": {
+      "file_start": 42.2,
+      "start": 42.2,
+      "end": 423.15
+    },
+    "sources": {
+      "file_start": 424.3,
+      "start": 424.35,
+      "end": 441.0
+    },
+    "outro": {
+      "file_start": 448.15,
+      "start": 448.2,
+      "end": 463.45
+    }
+  },
+  "music": {
+    "intro_fade_start": 39.2,
+    "outro_bed_in": 401.66,
+    "theme_offset_for_outro": 14.36,
+    "end": 473.15
+  }
+}

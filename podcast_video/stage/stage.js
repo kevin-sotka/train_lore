@@ -345,11 +345,12 @@ const TYPES = {
   datecard: {
     build(s) {
       return el(`<div class="scene datecard">${backdrop(s.src)}
-        <div class="ticket"><div class="eyebrow">North Coast Limited &middot; Dining Car</div><div class="d">${esc(s.date)}</div><div class="l">${esc(s.line)}</div></div>
-        <div class="price"><div class="big">${esc(s.price.big)}</div><div class="small">${esc(s.price.small)}</div></div></div>`);
+        <div class="ticket"><div class="eyebrow">${esc(s.eyebrow || 'North Coast Limited · Dining Car')}</div><div class="d">${esc(s.date)}</div><div class="l">${esc(s.line)}</div></div>
+        ${s.price ? `<div class="price"><div class="big">${esc(s.price.big)}</div><div class="small">${esc(s.price.small)}</div></div>` : ''}</div>`);
     },
     update(s, t, lt, node) {
       const p = eOut(lt / 0.8); $(node, '.ticket').style.transform = `translateY(${(1 - p) * 40}px) rotate(${-1.2 * p}deg)`;
+      if (!s.price) return;
       const pr = $(node, '.price'); const q = ramp(t, s.price.at, 0.6);
       pr.style.opacity = q; pr.style.transform = `scale(${lerp(1.25, 1, eOut((t - s.price.at) / 0.5))})`;
     },
@@ -569,6 +570,269 @@ const TYPES = {
       $(node, '.done1').setAttribute('x2', x); $(node, '.done2').setAttribute('x2', x);
       $(node, '.eng').setAttribute('transform', `translate(${x},530)`);
       $$(node, '.st').forEach(g => g.style.opacity = ramp(yr, +g.dataset.y - 1.5, 1.5));
+    },
+  },
+
+  /* ---- Wellington: snow piling up a depth gauge, a man and a passenger car for scale ---- */
+  snowgauge: {
+    build(s) {
+      const r = rng(7);
+      s._flakes = [...Array(140)].map(() => ({ x: r() * 1920, y: r() * 1080, v: 40 + r() * 90, w: 1.5 + r() * 3.5, d: r() * 6 }));
+      const FT = 52, BASE = 860, GX = 1240;  // 52 px per foot; ground line; gauge x
+      s._g = { FT, BASE, GX };
+      const ticks = [...Array(13)].map((_, i) => `<line x1="${GX - (i % 2 ? 14 : 26)}" y1="${BASE - i * FT}" x2="${GX}" y2="${BASE - i * FT}" stroke="#8f887a" stroke-width="2"/>
+        ${i % 2 === 0 ? `<text x="${GX - 38}" y="${BASE - i * FT + 9}" fill="#8f887a" font-size="26" text-anchor="end">${i} ft</text>` : ''}`).join('');
+      const man = (x) => `<g fill="#0d0c09" stroke="#b9b3a7" stroke-width="3"><circle cx="${x}" cy="${BASE - 5.25 * FT}" r="${0.42 * FT}"/>
+        <path d="M${x - 0.5 * FT},${BASE - 4.7 * FT} h${FT} l${0.1 * FT},${2.2 * FT} h-${0.26 * FT} v${2.5 * FT} h-${0.3 * FT} v-${2.0 * FT} h-${0.08 * FT} v${2.0 * FT} h-${0.3 * FT} v-${2.5 * FT} h-${0.26 * FT} Z"/></g>`;
+      const car = `<g stroke="#b9b3a7" stroke-width="3" fill="#0d0c09"><rect x="330" y="${BASE - 13.5 * FT}" width="${11 * FT}" height="${10.5 * FT}" rx="10"/>
+        ${[...Array(6)].map((_, i) => `<rect x="${370 + i * 86}" y="${BASE - 11.6 * FT}" width="56" height="78" rx="4" fill="#26221a"/>`).join('')}
+        <circle cx="430" cy="${BASE - 1.6 * FT}" r="${1.1 * FT}"/><circle cx="830" cy="${BASE - 1.6 * FT}" r="${1.1 * FT}"/></g>`;
+      return el(`<div class="scene snowgauge"><div class="paper"></div>${svg(`
+        <text class="hd" x="960" y="150" fill="#c2a14d" font-size="26" letter-spacing="9" text-anchor="middle">${esc(s.title || 'WELLINGTON · FEBRUARY 1910')}</text>
+        ${car}${man(1060)}
+        <rect class="snow" x="0" y="${BASE}" width="${GX}" height="0" fill="#e9e6df"/>
+        <rect x="0" y="${BASE}" width="1920" height="220" fill="#0d0c09"/>
+        <line x1="${GX}" y1="${BASE}" x2="${GX}" y2="${BASE - 12.4 * FT}" stroke="#8f887a" stroke-width="3"/>${ticks}
+        <g class="readout"><text class="num" x="${GX + 90}" y="${BASE - 6 * FT}" fill="#e3c470" font-size="190">0</text>
+          <text x="${GX + 96}" y="${BASE - 6 * FT + 64}" fill="#f4f1ea" font-size="40" font-style="italic">feet of snow</text>
+          <text class="sub" x="${GX + 96}" y="${BASE - 6 * FT + 116}" fill="#b9b3a7" font-size="34" font-style="italic">${esc(s.fill.t || 'in a single day')}</text></g>
+        <g class="flakes"></g>`)}<div class="illus">Illustration &middot; to scale</div></div>`);
+    },
+    update(s, t, lt, node) {
+      const { FT, BASE } = s._g;
+      const p = eOut((t - s.fill.at) / (s.fill.dur || 4));
+      const ft = (s.fill.ft || 11) * p;
+      const sn = $(node, '.snow'); sn.setAttribute('y', BASE - ft * FT); sn.setAttribute('height', ft * FT);
+      $(node, '.num').textContent = Math.round(ft);
+      $(node, '.readout').style.opacity = ramp(t, s.fill.at - 0.3, 0.5);
+      $(node, '.sub').style.opacity = ramp(t, s.fill.at + 1.5, 0.8);
+      $(node, '.flakes').innerHTML = s._flakes.map(f => {
+        const y = (f.y + lt * f.v) % 1080, x = f.x + Math.sin(lt * 0.7 + f.d) * 24;
+        return `<circle cx="${x}" cy="${y}" r="${f.w}" fill="#fffaf0" opacity="${0.55 * clamp((BASE - ft * FT - y) / 60)}"/>`;
+      }).join('');
+    },
+  },
+
+  /* ---- Wellington: cross-section of Windy Mountain. Lightning cracks the snowpack; the slab slides,
+     piles up on the Wellington ledge around the trains, then pours over the edge carrying them to the river.
+     Spec anchors: flash (lightning), slab (crack + creep), hit (snow reaches the trains), push (over the edge). ---- */
+  slope: {
+    build(s) {
+      // the mountain's surface, top-left to the river; everything rides along it by arc length
+      const G = [[0, 100], [640, 470], [1010, 470], [1140, 640], [1300, 780], [1920, 830]];
+      const segs = []; let acc = 0;
+      for (let i = 0; i < G.length - 1; i++) {
+        const [x0, y0] = G[i], [x1, y1] = G[i + 1], L = Math.hypot(x1 - x0, y1 - y0);
+        segs.push({ x0, y0, dx: (x1 - x0) / L, dy: (y1 - y0) / L, s0: acc, L }); acc += L;
+      }
+      const TOTAL = acc;
+      const at = (sv) => {  // point on the surface, its angle, and the outward ("up") normal
+        sv = clamp(sv, 0, TOTAL - 0.01);
+        const g = segs.find(q => sv < q.s0 + q.L) || segs[segs.length - 1], u = sv - g.s0;
+        return { x: g.x0 + g.dx * u, y: g.y0 + g.dy * u, a: Math.atan2(g.dy, g.dx) * 180 / Math.PI, nx: g.dy, ny: -g.dx };
+      };
+      const LEDGE0 = segs[1].s0, LEDGE1 = segs[1].s0 + segs[1].L;
+      const CRACK = 300, TOE = 640;                       // the slab that lets go, by arc length
+      s._geo = { at, TOTAL, LEDGE0, LEDGE1, CRACK, TOE };
+
+      const r = rng(23);
+      // snow particles: u = place in the mass (1 = front), v = height in the mass, size, wobble phase
+      s._snow = [...Array(380)].map(() => ({ u: r(), v: Math.pow(r(), 0.8), rad: 6 + r() * 11, ph: r() * 6.28, sh: r(), fg: r() < 0.12 }));
+      // burned snags standing in the slab: they get carried and tumble
+      s._logs = [...Array(9)].map((_, i) => ({ u: (i + 0.5) / 9 + (r() - 0.5) * 0.06, len: 34 + r() * 26, spin: (r() - 0.5) * 900, v: r() * 0.6 }));
+      s._puff = [...Array(16)].map(() => ({ u: r(), v: r(), w: 50 + r() * 90, ph: r() * 6.28 }));
+      s._rain = [...Array(90)].map(() => ({ x: r() * 2200, y: r() * 1080, sp: 900 + r() * 500, l: 18 + r() * 22 }));
+
+      const poly = (a, b, th) => {  // band along the surface from a to b, th px thick
+        const top = [], bot = [];
+        for (let sv = a; sv <= b; sv += 8) { const p = at(sv); top.push(`${(p.x + p.nx * th).toFixed(1)},${(p.y + p.ny * th).toFixed(1)}`); bot.unshift(`${p.x.toFixed(1)},${p.y.toFixed(1)}`); }
+        return `M${top.join(' L')} L${bot.join(' L')} Z`;
+      };
+      s._poly = poly;
+      const surf = 'M' + G.map(p => p.join(',')).join(' L');
+      const strata = [40, 95, 165, 250].map((d, i) => `<path d="${'M' + G.map(([x, y]) => `${x},${y + d}`).join(' L')}" stroke="#2c2820" stroke-width="${3 - i * 0.5}" fill="none" stroke-dasharray="${60 - i * 8} ${18 + i * 6}"/>`).join('');
+      // burned snags on the upper slope (outside the slab; the ones inside are the carried logs)
+      const snags = [...Array(30)].map(() => { let sv = r() * 640; if (sv > CRACK - 20 && sv < TOE) sv = r() * (CRACK - 40); const p = at(sv); const h = 18 + r() * 34;
+        return `<line x1="${p.x}" y1="${p.y - 22}" x2="${p.x + 2}" y2="${p.y - 22 - h}" stroke="#5a554b" stroke-width="3"/>`; }).join('');
+      // conifers on the lower slope and valley
+      const trees = [...Array(26)].map(() => { const sv = LEDGE1 + 40 + r() * (TOTAL - LEDGE1 - 120); const p = at(sv), h = 26 + r() * 30;
+        return `<path d="M${p.x},${p.y - h} L${p.x - h * 0.3},${p.y + 2} L${p.x + h * 0.3},${p.y + 2} Z" fill="#232019" stroke="#4a463c" stroke-width="2"/>`; }).join('');
+      const ties = [...Array(24)].map((_, i) => `<line x1="${650 + i * 15}" y1="466" x2="${650 + i * 15}" y2="474" stroke="#6b665b" stroke-width="2"/>`).join('');
+      const poles = [700, 850, 990].map((x, i) => `<g class="pole" data-x="${x}"><line x1="0" y1="0" x2="0" y2="-74" stroke="#8f887a" stroke-width="4"/><line x1="-14" y1="-64" x2="14" y2="-64" stroke="#8f887a" stroke-width="3"/></g>`).join('');
+      const car = (i) => `<g class="car"><rect x="-42" y="-34" width="84" height="32" rx="4" fill="#0d0c09" stroke-width="3"/>
+        <rect x="-32" y="-28" width="14" height="10" fill="#3a352b"/><rect x="-8" y="-28" width="14" height="10" fill="#3a352b"/><rect x="16" y="-28" width="14" height="10" fill="#3a352b"/>
+        <circle cx="-26" cy="0" r="5" fill="#0d0c09" stroke-width="2"/><circle cx="26" cy="0" r="5" fill="#0d0c09" stroke-width="2"/></g>`;
+      return el(`<div class="scene slope"><div class="paper"></div><div class="flash"></div>${svg(`
+        <defs><filter id="slpblur"><feGaussianBlur stdDeviation="16"/></filter><filter id="cloudblur"><feGaussianBlur stdDeviation="30"/></filter>
+          <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f1c16"/><stop offset="1" stop-color="#100e0b"/></linearGradient></defs>
+        <g filter="url(#cloudblur)" opacity=".55">${[[300, 40, 420], [900, 20, 520], [1500, 50, 460]].map(([x, y, w]) => `<ellipse cx="${x}" cy="${y}" rx="${w}" ry="80" fill="#2a2721"/>`).join('')}</g>
+        <g class="rain"></g>
+        <text x="960" y="150" fill="#c2a14d" font-size="26" letter-spacing="9" text-anchor="middle">${esc(s.title || 'WELLINGTON · MARCH 1, 1910 · 1:42 A.M.')}</text>
+        <path d="${surf} L1920,1080 L0,1080 Z" fill="url(#rock)"/>
+        ${strata}
+        <path d="${surf}" stroke="#8f887a" stroke-width="3" fill="none"/>
+        <path d="M1440,824 Q1600,840 1700,836 T1920,846" stroke="#5d6b73" stroke-width="7" fill="none" opacity=".8"/>
+        ${trees}${snags}
+        <path d="${poly(0, CRACK, 26)}" fill="#e9e6df" opacity=".9"/>
+        <path class="pack-low" d="${poly(TOE, LEDGE0 - 4, 26)}" fill="#e9e6df" opacity=".9"/>
+        <path class="slabpoly" d="${poly(CRACK, TOE, 26)}" fill="#f4f1ea"/>
+        <path class="crack" d="" stroke="#0d0c09" stroke-width="4" fill="none"/>
+        <line x1="640" y1="467" x2="1010" y2="467" stroke="#8f887a" stroke-width="2"/>${ties}
+        <g class="poles">${poles}</g>
+        <g class="snow"></g>
+        <g class="logs">${s._logs.map(() => `<line class="log" x1="0" y1="0" x2="0" y2="0" stroke="#4a463c" stroke-width="5" stroke-linecap="round"/>`).join('')}</g>
+        <g class="t2">${[0, 1, 2].map(car).join('')}</g>
+        <g class="t1">${[0, 1, 2].map(car).join('')}</g>
+        <g class="snowfront"></g>
+        <g class="puff" filter="url(#slpblur)"></g>
+        <path class="bolt" d="M360,-10 L330,70 L370,80 L310,170 L345,176 L268,262" stroke="#fffaf0" stroke-width="7" fill="none" stroke-linejoin="bevel"/>
+        <text x="330" y="580" fill="#b9b3a7" font-size="32" font-style="italic" text-anchor="middle">Windy Mountain</text>
+        <text x="825" y="560" fill="#b9b3a7" font-size="32" font-style="italic" text-anchor="middle">Wellington</text>
+        <text x="1690" y="890" fill="#8fa0a8" font-size="30" font-style="italic" text-anchor="middle">Tye River</text>
+        <g class="drop"><line x1="1250" y1="470" x2="1250" y2="737" stroke="#e3c470" stroke-width="3" stroke-dasharray="10 8"/>
+          <text x="1275" y="560" fill="#e3c470" font-size="56">150 ft</text><text x="1277" y="600" fill="#f4f1ea" font-size="30" font-style="italic">downhill</text></g>
+      `)}<div class="illus">Illustration &middot; not to scale</div></div>`);
+    },
+    update(s, t, lt, node) {
+      const { at, TOTAL, LEDGE0, LEDGE1, CRACK, TOE } = s._geo;
+      const SL = s.slab.at, HIT = s.hit ? s.hit.at : s.push.at - 5, PU = s.push.at;
+      const SLIDE0 = Math.max(SL + 1.2, HIT - 2.4);
+
+      // ---- where the snow mass is: front (arc length), length, how high it piles on the ledge, how fast it moves
+      let front = TOE, len = TOE - CRACK, pile = 0, speed = 0, gone = 0;
+      if (t >= SL) front += 10 * ramp(t, SL + 0.3, 2);                                   // creep after the crack
+      if (t >= SLIDE0) { const p = clamp((t - SLIDE0) / (HIT - SLIDE0)); front = lerp(TOE + 10, LEDGE0 + 40, p * p); len = lerp(TOE - CRACK, 470, p); speed = p; gone = 1; }
+      if (t >= HIT) { const q = eOut((t - HIT) / 1.5); front = lerp(LEDGE0 + 40, LEDGE1 + 30, q); len = lerp(470, 330, q); pile = 78 * q; speed = 1 - q; }
+      if (t >= PU) { const w = clamp((t - PU) / 3.6), e = w < 0.5 ? 2 * w * w : 1 - Math.pow(-2 * w + 2, 2) / 2;
+        front = lerp(LEDGE1 + 30, TOTAL - 30, e); len = lerp(330, 980, e); pile = lerp(78, 26, e); speed = Math.sin(w * Math.PI); }
+
+      // ---- lightning
+      const fl = t - s.flash.at, on = fl > 0 && fl < 0.8;
+      $(node, '.flash').style.opacity = on ? (fl < 0.08 || (fl > 0.2 && fl < 0.3) ? 0.85 : Math.max(0, 0.35 - fl * 0.4)) : 0;
+      $(node, '.bolt').setAttribute('opacity', on ? 1 : 0);
+
+      // ---- rain, steady through the storm
+      $(node, '.rain').innerHTML = s._rain.map(d => { const y = (d.y + lt * d.sp) % 1180 - 100, x = d.x - y * 0.25;
+        return `<line x1="${x}" y1="${y}" x2="${x - d.l * 0.25}" y2="${y + d.l}" stroke="#8f9aa0" stroke-width="1.5" opacity=".28"/>`; }).join('');
+
+      // ---- the crack, then the smooth slab gives way to tumbling snow
+      const ck = ramp(t, SL, 0.6), cp = at(CRACK);
+      $(node, '.crack').setAttribute('d', ck ? `M${cp.x + cp.nx * 30},${cp.y + cp.ny * 30} l${-6 * ck},${10 * ck} l${10 * ck},${6 * ck} l${-5 * ck},${12 * ck}` : '');
+      const slabOff = front - TOE, sp0 = at(CRACK + slabOff);
+      const slabPoly = $(node, '.slabpoly');
+      slabPoly.setAttribute('transform', `translate(${(sp0.x - cp.x).toFixed(1)},${(sp0.y - cp.y).toFixed(1)})`);
+      slabPoly.setAttribute('opacity', 1 - ramp(t, SLIDE0, 0.5));
+      const showSnow = ramp(t, SLIDE0 - 0.1, 0.4);
+      const ledgeMask = sv => Math.pow(Math.max(0, Math.sin(Math.PI * clamp((sv - LEDGE0 + 30) / (LEDGE1 - LEDGE0 + 90)))), 0.8);
+
+      let out = '', fg = '';
+      for (const p of s._snow) {
+        const sv = front - (1 - p.u) * len;
+        const pt = at(sv), th = 24 + 18 * speed + pile * ledgeMask(sv);
+        const wob = Math.sin(lt * 9 + p.ph) * 7 * speed;
+        const h = p.v * th + p.rad * 0.4 + wob;
+        const x = pt.x + pt.nx * h + Math.cos(lt * 7 + p.ph) * 5 * speed, y = pt.y + pt.ny * h;
+        const c = p.sh < 0.25 ? '#cfcac0' : p.sh < 0.4 ? '#e2ded6' : '#f4f1ea';
+        const dot = `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${p.rad}" fill="${c}" opacity="${((p.fg ? 0.8 : 0.92) * showSnow).toFixed(2)}"/>`;
+        if (p.fg) fg += dot; else out += dot;
+      }
+      $(node, '.snow').innerHTML = out;
+      $(node, '.snowfront').innerHTML = fg;
+      // the snow below the slab is swept up as the front passes over it
+      $(node, '.pack-low').setAttribute('opacity', 0.9 * (1 - clamp((front - TOE) / (LEDGE0 - TOE))));
+
+      // the powder cloud boils off the front while the mass is moving fast
+      $(node, '.puff').innerHTML = speed > 0.02 ? s._puff.map(p => { const sv = front - p.u * 260, pt = at(sv), h = 40 + p.v * 140 * speed;
+        return `<ellipse cx="${pt.x + pt.nx * h + Math.sin(lt * 3 + p.ph) * 20}" cy="${pt.y + pt.ny * h}" rx="${p.w * (0.6 + speed)}" ry="${p.w * 0.6 * (0.6 + speed)}" fill="#fffaf0" opacity="${(0.32 * speed * showSnow).toFixed(2)}"/>`; }).join('') : '';
+
+      // burned snags caught in the slab: standing until it moves, then carried and spun
+      $$(node, '.log').forEach((g, i) => {
+        const L = s._logs[i], sv = front - (1 - L.u) * len, pt = at(sv);
+        const moving = clamp((t - SLIDE0) / 0.6), up = 24 + L.v * (24 + pile * ledgeMask(sv) * 0.6) * moving;
+        const ang = (-90 + (L.spin * clamp(t - SLIDE0, 0, 10) / 6) * moving) * Math.PI / 180;
+        const cx = pt.x + pt.nx * up, cy = pt.y + pt.ny * up - (1 - moving) * (L.len / 2 + 4), dx = Math.cos(ang) * L.len / 2, dy = Math.sin(ang) * L.len / 2;
+        g.setAttribute('x1', cx - dx); g.setAttribute('y1', cy - dy); g.setAttribute('x2', cx + dx); g.setAttribute('y2', cy + dy);
+      });
+
+      // telegraph poles on the ledge go down as the snow reaches them
+      $$(node, '.pole').forEach(g => { const x = +g.dataset.x, sx = LEDGE0 + (x - 640);
+        const k = t >= HIT ? clamp((front - sx + 40) / 60) : 0, gone2 = t >= PU ? ramp(t, PU + 0.3, 1) : 0;
+        g.setAttribute('transform', `translate(${x},467) rotate(${78 * eOut(k)})`); g.setAttribute('opacity', 1 - gone2); });
+
+      // ---- the trains: parked on the ledge, shoved as the pile hits, then carried down with the snow
+      const train = (sel, s0, lift, carry, col, seed) => {
+        const shove = t >= HIT ? 34 * eOut((t - HIT) / 1.2) : 0;
+        const ride = t >= PU ? (front - (LEDGE1 + 30)) * carry : 0;
+        const w = t >= PU ? clamp((t - PU) / 3.6) : 0;
+        $$(node, `${sel} .car`).forEach((c, i) => {
+          const sv = s0 + i * 92 + shove + ride * (1 - i * 0.04), pt = at(sv);
+          const tumble = w * (((seed * 31 + i * 57) % 140) - 70) + (t >= HIT ? Math.sin((t - HIT) * 12 + i) * 3 * (1 - clamp((t - HIT) / 1.2)) : 0);
+          const off = lift * (1 - w);
+          c.setAttribute('transform', `translate(${(pt.x + pt.nx * off).toFixed(1)},${(pt.y + pt.ny * off).toFixed(1)}) rotate(${(pt.a + tumble).toFixed(1)})`);
+          $$(c, 'rect,circle').forEach(n => n.setAttribute('stroke', col));
+        });
+      };
+      train('.t2', LEDGE0 + 70, 20, 0.80, '#8f887a', 3);
+      train('.t1', LEDGE0 + 40, 0, 0.90, '#f4f1ea', 7);
+
+      $(node, '.drop').setAttribute('opacity', ramp(t, PU + 2.8, 0.6));
+    },
+  },
+
+  /* ---- Wellington: a quiet count. One dot per person; survivors in brass, the dead grouped as named. ---- */
+  tally: {
+    build(s) {
+      const dot = (x, y, cls, i) => `<circle class="${cls}" data-i="${i}" cx="${x}" cy="${y}" r="15"/>`;
+      let alive = '', dead = '';
+      for (let i = 0; i < s.alive.n; i++) alive += dot(280 + (i % 5) * 46, 380 + Math.floor(i / 5) * 46, 'a', i);
+      for (let i = 0; i < s.dead.n; i++) dead += dot(760 + (i % 16) * 46, 380 + Math.floor(i / 16) * 46, 'd', i);
+      let k = 0;
+      s._groups = (s.groups || []).map(g => { const o = { ...g, from: k, to: k + g.n }; k += g.n; return o; });
+      const gl = s._groups.map((g, i) => `<text class="gl" data-i="${i}" x="760" y="${712 + i * 58}" fill="#f4f1ea" font-size="34"><tspan fill="#e3c470" font-size="46">${g.n}</tspan>  ${esc(g.label)}</text>`).join('');
+      return el(`<div class="scene tally"><div class="paper"></div>${svg(`
+        <text x="960" y="200" fill="#c2a14d" font-size="26" letter-spacing="9" text-anchor="middle">${esc(s.title || 'THE TRAINS AT WELLINGTON')}</text>
+        <g class="ag">${alive}<text x="372" y="330" fill="#e3c470" font-size="40" text-anchor="middle"><tspan font-size="64">${s.alive.n}</tspan>  survived</text></g>
+        <g class="dg">${dead}<text x="1105" y="330" fill="#f4f1ea" font-size="40" text-anchor="middle"><tspan font-size="64">${s.dead.n}</tspan>  died</text></g>
+        ${gl}`)}</div>`);
+    },
+    update(s, t, lt, node) {
+      $(node, '.ag').style.opacity = ramp(t, s.alive.at - 0.1, 0.6);
+      $$(node, 'circle.a').forEach((c, i) => { c.setAttribute('fill', '#e3c470'); c.setAttribute('opacity', ramp(t, s.alive.at + i * 0.04, 0.3)); });
+      $(node, '.dg').style.opacity = ramp(t, s.dead.at - 0.1, 0.6);
+      const gi = s._groups.findLastIndex ? s._groups.findLastIndex(g => t >= g.at) : -1;
+      $$(node, 'circle.d').forEach((c, i) => {
+        c.setAttribute('opacity', ramp(t, s.dead.at + i * 0.012, 0.3));
+        const g = s._groups.findIndex(g => i >= g.from && i < g.to);
+        const lit = g >= 0 && g === gi;
+        c.setAttribute('fill', lit ? '#f4f1ea' : '#4a463e');
+        c.setAttribute('stroke', lit ? '#e3c470' : 'none'); c.setAttribute('stroke-width', 3);
+      });
+      $$(node, '.gl').forEach((g, i) => g.setAttribute('opacity', ramp(t, s._groups[i].at, 0.5) * (i === gi ? 1 : 0.55)));
+    },
+  },
+
+  /* ---- A line with stations named in the spec; the engine pulls into each as the narrator reaches it. ---- */
+  stations: {
+    build(s) {
+      const n = s.stops.length, X = i => lerp(300, 1620, n === 1 ? 0.5 : i / (n - 1));
+      s._X = X;
+      return el(`<div class="scene stations"><div class="paper"></div>${svg(`
+        <text x="960" y="215" fill="#c2a14d" font-size="26" letter-spacing="9" text-anchor="middle">${esc(s.title)}</text>
+        <line x1="180" y1="530" x2="1740" y2="530" stroke="#5a554b" stroke-width="3"/><line x1="180" y1="546" x2="1740" y2="546" stroke="#5a554b" stroke-width="3"/>
+        <line class="done1" x1="180" y1="530" x2="180" y2="530" stroke="#c2a14d" stroke-width="3"/><line class="done2" x1="180" y1="546" x2="180" y2="546" stroke="#c2a14d" stroke-width="3"/>
+        ${s.stops.map((st, i) => { const up = i % 2 === 0; return `<g class="st"><circle cx="${X(i)}" cy="538" r="14" fill="#0d0c09" stroke="#c2a14d" stroke-width="4"/>
+          <text x="${X(i)}" y="${up ? 480 : 618}" fill="#e3c470" font-size="44" text-anchor="middle">${esc(st.year)}</text>
+          <text x="${X(i)}" y="${up ? 430 : 662}" fill="#f4f1ea" font-size="30" text-anchor="middle" font-style="italic">${esc(st.label)}</text>
+          ${st.label2 ? `<text x="${X(i)}" y="${up ? 394 : 700}" fill="#b9b3a7" font-size="26" text-anchor="middle" font-style="italic">${esc(st.label2)}</text>` : ''}</g>`; }).join('')}
+        <g class="eng"><rect x="-30" y="-22" width="52" height="26" rx="3" fill="#f4f1ea"/><rect x="-4" y="-38" width="22" height="18" fill="#f4f1ea"/><path d="M22,-22 L34,4 L22,4 Z" fill="#f4f1ea"/></g>
+      `)}</div>`);
+    },
+    update(s, t, lt, node) {
+      let x = 180;
+      s.stops.forEach((st, i) => { const prev = i ? s._X(i - 1) : 180; x = t >= st.at - 1.2 ? lerp(prev, s._X(i), ss((t - st.at + 1.2) / 1.2)) : x; });
+      $(node, '.done1').setAttribute('x2', x); $(node, '.done2').setAttribute('x2', x);
+      $(node, '.eng').setAttribute('transform', `translate(${x},530)`);
+      $$(node, '.st').forEach((g, i) => g.style.opacity = ramp(t, s.stops[i].at - 0.3, 0.6));
     },
   },
 
