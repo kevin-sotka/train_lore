@@ -46,6 +46,14 @@ starting 3 s in. Back in at 40% under the tale's last two sentences, sources, sw
 swell, 6 s fade to silence. The outro music is backtimed so the theme's real ending lands on that fade.
 Every timing is a knob at the top of the script.
 
+## Intro music only (any tale, no transcript)
+
+`add_intro_music.py <slug> [...]` (or `--all`) is the light version: the theme by The Deluxxe plays alone
+for 8 s, ducks to 40% as the tale's first word lands, holds 6 s under the narration, then fades out over 8 s.
+No narrator intro, sources, or outro, and no `words.json` needed. Narration is matched to -16 LUFS, the
+mix is normalized to -16 LUFS with peaks held under -1 dBFS, and it writes `audio/with_intro/<slug>.mp3`
+(128k stereo, gitignored). `--music` points at a different file, which must be human-made, never AI-generated.
+
 ## What we borrowed, and from whom
 
 | Seen in | What they do | What we took |

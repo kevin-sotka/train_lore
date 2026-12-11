@@ -23,7 +23,7 @@ Kevin's standing calls, learned on that first episode:
 
 | What | Where |
 |---|---|
-| Theme music ("The Deluxe") | `audio/common_audio/train_lore_theme.mp3` |
+| Theme music ("The Deluxxe") | `audio/common_audio/train_lore_theme.mp3` |
 | Narrator intro ("Welcome to Train Lore!...") | `audio/common_audio/train_lore_narrator_intro.mp3` |
 | Sources lead-in ("Well, that's about it... Today's sources include...") | `audio/common_audio/sources_include.mp3` (never edit; episodes append to a copy) |
 | Final outro ("Train Lore is a production of Meatbag Made...") | `audio/common_audio/final_outro.mp3` |
@@ -31,7 +31,7 @@ Kevin's standing calls, learned on that first episode:
 | Their word timings | `podcast_video/common/{intro,outro}.words.json` |
 | Show-open lantern | `podcast_video/stage/lantern-512.png` (from `icons/icon-512.png`) |
 
-Spellings the transcriber gets wrong: **Odawni** (as in "Kevin and Odawni"), **The Deluxe**,
+Spellings the transcriber gets wrong: **Odawni** (as in "Kevin and Odawni"), **The Deluxxe**,
 **Train Lore** (two words). Captions take spelling from `narration.json` and the story page,
 never from the transcript.
 
@@ -119,7 +119,7 @@ Copy `episodes/great-big-baked-potato/spec.json` and replace the tale scenes. Ke
   `stat`, `lower`, `stamp`, `slogan`, `merch`-style lists, `finale`. The bespoke potato ones
   (`map`, `skewer`, `race`, `rooftop`, `versus`, `tons`, `eras`, `coin`, `datecard`) are
   starting points for new explainer graphics; the map's route is hard-coded to the NP main line.
-- `credits` (end card): the image sources, plus "Theme music written and performed by The Deluxe"
+- `credits` (end card): the image sources, plus "Theme music written and performed by The Deluxxe"
   and "A Meatbag Made production · meatbagmade.com".
 - `episode.next`: "Next: Tale No. N · <title>" from `podcast-schedule.md`.
 
