@@ -8,3 +8,6 @@ Thumbs.db
 *~
 .vscode/
 .idea/
+
+# Generated intro mixes (rebuild with podcast_video/add_intro_music.py)
+audio/with_intro/
