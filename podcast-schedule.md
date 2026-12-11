@@ -4,12 +4,13 @@ One episode, posted by hand on Buzzsprout each Tuesday evening, in Tale No. orde
 Public feed: https://rss.buzzsprout.com/2669337.rss
 
 **Already posted:** Tale No. 22, The Great Big Baked Potato (Dec 1, 2026). It went up first, so it is not repeated below.
+Tale No. 1, White Death at Wellington, went out on schedule (Dec 8, 2026). **Next up:** Tale No. 2 on Tuesday, Dec 15, 2026.
 
 Change `[ ]` to `[x]` once an episode is posted. If a week slips, move every later date down so the order holds.
 
 | Posted | Tuesday | Tale | Title | Narration |
 |:---:|---|:---:|---|---|
-| [ ] | Dec 8, 2026 | 1 | White Death at Wellington | Ready |
+| [x] | Dec 8, 2026 | 1 | White Death at Wellington | Ready |
 | [ ] | Dec 15, 2026 | 2 | Three Days Apart: The Twin Railroad Avalanches of 1910 | Ready |
 | [ ] | Dec 22, 2026 | 3 | The Deschutes Canyon Railroad War | Ready |
 | [ ] | Dec 29, 2026 | 4 | Massacre at Deep Creek: The Slaughter the Canyon Hid for a Century | Ready |
