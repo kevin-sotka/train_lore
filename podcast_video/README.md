@@ -48,7 +48,7 @@ Every timing is a knob at the top of the script.
 
 ## Intro music only (any tale, no transcript)
 
-`add_intro_music.py <slug> [...]` (or `--all`) is the light version: the theme by The Deluxe plays alone
+`add_intro_music.py <slug> [...]` (or `--all`) is the light version: the theme by The Deluxxe plays alone
 for 8 s, ducks to 40% as the tale's first word lands, holds 6 s under the narration, then fades out over 8 s.
 No narrator intro, sources, or outro, and no `words.json` needed. Narration is matched to -16 LUFS, the
 mix is normalized to -16 LUFS with peaks held under -1 dBFS, and it writes `audio/with_intro/<slug>.mp3`

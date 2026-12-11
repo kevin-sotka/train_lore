@@ -15,7 +15,7 @@ Music plan (knobs below):
   theme alone at full for 8 s -> 1.5 s duck to the bed level, the tale's first word lands as the
   duck finishes -> bed holds 6 s under the narration -> 8 s fade to silence.
 
-Music rule: the theme must be human-made, written and performed by The Deluxe. Never point
+Music rule: the theme must be human-made, written and performed by The Deluxxe. Never point
 --music at AI-generated music.
 """
 import argparse, glob, os, subprocess, sys
@@ -86,7 +86,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("tales", nargs="*", help="slugs (wellington-avalanche) or mp3 paths")
     ap.add_argument("--all", action="store_true", help="every audio/*.mp3")
-    ap.add_argument("--music", default=DEFAULT_MUSIC, help="intro music file (human-made, by The Deluxe)")
+    ap.add_argument("--music", default=DEFAULT_MUSIC, help="intro music file (human-made, by The Deluxxe)")
     ap.add_argument("--out", default=OUT_DIR, help="output folder")
     a = ap.parse_args()
 
@@ -95,7 +95,7 @@ def main():
         ap.error("name at least one tale, or pass --all")
     if not os.path.exists(a.music):
         raise SystemExit(f"music file not found: {a.music}\n"
-                         "Add the theme by The Deluxe (human-made, never AI-generated) there, or pass --music.")
+                         "Add the theme by The Deluxxe (human-made, never AI-generated) there, or pass --music.")
     missing = [p for p in tales if not os.path.exists(p)]
     if missing:
         raise SystemExit("narration not found: " + ", ".join(missing))
