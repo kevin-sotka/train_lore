@@ -811,6 +811,99 @@ const TYPES = {
     },
   },
 
+  /* ---- Added for Tale No. 2 (Rogers Pass): the cut between two slides, seen side-on. The first slide pours off
+     the left slope across the track; a rotary plow and a lantern-lit crew come up to dig it out (facing it);
+     the second slide comes off the opposite slope behind them, hangs, then buries plow and men.
+     Spec anchors: first, plow, crew, dark (night; lanterns glow), second, bury, toll {at, big, small}. ---- */
+  cut: {
+    build(s) {
+      const r = rng(5);
+      s._flakes = [...Array(110)].map(() => ({ x: r() * 1920, y: r() * 1080, v: 30 + r() * 70, w: 1.5 + r() * 3, d: r() * 6 }));
+      // left slope y = 300 + 0.8333x (meets the floor at x 600); right slope y = 300 + 1.1905(1920 - x) (floor at 1500)
+      s._s1 = [[150, 401], [330, 551], [470, 668], [470, 692], [330, 575], [150, 425]];
+      s._e1 = [[520, 700], [700, 630], [830, 680], [900, 800], [700, 800], [560, 767]];
+      s._s2 = [[1830, 383], [1720, 514], [1620, 633], [1620, 657], [1720, 538], [1830, 407]];
+      s._e2 = [[1660, 590], [1250, 556], [890, 660], [870, 800], [1250, 800], [1560, 729]];
+      s._crewX = [1238, 1288, 1338, 1388, 1434, 1478];
+      const trees = [];
+      for (let i = 0; i < 26; i++) {
+        const left = i % 2 === 0, x = left ? 20 + r() * 520 : 1540 + r() * 360;
+        const y = left ? 300 + 0.8333 * x : 300 + 1.1905 * (1920 - x), h = 34 + r() * 40;
+        trees.push(`<path d="M${x},${y - h} L${x + h * 0.28},${y + 4} L${x - h * 0.28},${y + 4} Z" fill="#0b0a07" opacity=".9"/>`);
+      }
+      const man = (x, i) => `<g class="man" data-i="${i}"><g fill="#0d0c09" stroke="#f4f1ea" stroke-width="2.5">
+          <circle cx="0" cy="-62" r="8"/><path d="M-9,-52 h18 l3,30 h-6 v22 h-6 v-18 v18 h-6 v-22 h-6 Z"/>
+          <line class="sh" x1="-4" y1="-42" x2="-36" y2="-6"/><rect x="-46" y="-10" width="14" height="9"/></g>
+        </g>`;  // lanterns are drawn in update(), above the night layer
+      const plow = `<g class="plow"><g stroke="#b9b3a7" stroke-width="3" fill="#0d0c09">
+          <rect x="0" y="-128" width="250" height="112" rx="6"/><rect x="40" y="-150" width="120" height="24"/><rect x="190" y="-160" width="20" height="34"/>
+          <circle cx="60" cy="-8" r="14"/><circle cx="190" cy="-8" r="14"/>
+          <circle cx="-6" cy="-68" r="60"/><g class="fan">${[0, 1, 2, 3, 4, 5].map(k => `<line x1="-6" y1="-68" x2="${-6 + 56 * Math.cos(k * Math.PI / 3)}" y2="${-68 + 56 * Math.sin(k * Math.PI / 3)}"/>`).join('')}</g></g>
+          <g class="steam"></g></g>`;
+      return el(`<div class="scene cut"><div class="paper"></div>${svg(`
+        <defs><filter id="cutglow"><feGaussianBlur stdDeviation="12"/></filter></defs>
+        <g class="world">
+        <text x="960" y="150" fill="#c2a14d" font-size="26" letter-spacing="9" text-anchor="middle">${esc(s.title || 'ROGERS PASS · MARCH 4, 1910')}</text>
+        <path d="M0,300 L600,800 L0,800 Z" fill="#1d1a14"/><path d="M0,300 L600,800" stroke="#e9e6df" stroke-width="7" opacity=".55"/>
+        <path d="M1920,300 L1500,800 L1920,800 Z" fill="#1d1a14"/><path d="M1920,300 L1500,800" stroke="#e9e6df" stroke-width="7" opacity=".55"/>
+        ${trees.join('')}
+        <rect x="0" y="800" width="1920" height="280" fill="#0d0c09"/>
+        <line x1="0" y1="796" x2="1920" y2="796" stroke="#8f887a" stroke-width="4"/>
+        <polygon class="s1" fill="#ece8df" stroke="#fffaf0" stroke-width="3"/>
+        ${plow}
+        ${s._crewX.map((x, i) => man(x, i)).join('')}
+        <polygon class="s2" fill="#ece8df" stroke="#fffaf0" stroke-width="3"/>
+        <rect class="night" x="0" y="0" width="1920" height="1080" fill="#050403" opacity="0"/>
+        <g class="lamps"></g>
+        <text class="l1" x="690" y="590" fill="#c2a14d" font-size="24" letter-spacing="6" text-anchor="middle">THE FIRST SLIDE</text>
+        <text class="lc" x="1358" y="860" fill="#b9b3a7" font-size="22" letter-spacing="6" text-anchor="middle">THE WORK CREW</text>
+        <text class="l2" x="1560" y="470" fill="#c2a14d" font-size="24" letter-spacing="6" text-anchor="middle">THE SECOND SLIDE</text>
+        <g class="toll"><text x="960" y="390" fill="#e3c470" font-size="190" text-anchor="middle">${esc(s.toll.big)}</text>
+          <text x="960" y="450" fill="#f4f1ea" font-size="40" text-anchor="middle" font-style="italic">${esc(s.toll.small)}</text></g>
+        </g><g class="flakes"></g>`)}<div class="illus">Illustration &middot; not to scale</div></div>`);
+    },
+    update(s, t, lt, node) {
+      const pts = (A, B, p) => A.map((a, i) => `${lerp(a[0], B[i][0], p)},${lerp(a[1], B[i][1], p)}`).join(' ');
+      const p1 = eOut((t - s.first.at) / 2.2);
+      const s1 = $(node, '.s1'); s1.setAttribute('points', pts(s._s1, s._e1, p1)); s1.style.opacity = ramp(t, s.first.at - 0.2, 0.4);
+      const p2 = 0.55 * eOut((t - s.second.at) / 2.4) + 0.45 * eOut((t - s.bury.at) / 1.6);
+      const s2 = $(node, '.s2'); s2.setAttribute('points', pts(s._s2, s._e2, p2)); s2.style.opacity = ramp(t, s.second.at - 0.2, 0.4);
+      const shake = 7 * (Math.max(0, 1 - (t - s.second.at) / 1.2) * (t >= s.second.at) + Math.max(0, 1 - (t - s.bury.at) / 1.2) * (t >= s.bury.at));
+      $(node, '.world').setAttribute('transform', `translate(${shake * Math.sin(lt * 61)},${shake * Math.cos(lt * 47)})`);
+      // the plow runs in from the right and bites into the first slide
+      const px = lerp(2050, 960, eOut((t - s.plow.at) / 3));
+      const plow = $(node, '.plow'); plow.setAttribute('transform', `translate(${px},796)`);
+      $(node, '.fan').setAttribute('transform', `rotate(${(t > s.plow.at ? (t - s.plow.at) * 220 : 0) * (1 - ramp(t, s.bury.at, 0.4))},-6,-68)`);
+      const steamOn = t > s.plow.at ? 1 - ramp(t, s.bury.at, 0.5) : 0;
+      $(node, '.steam').innerHTML = [0, 1, 2, 3, 4].map(k => {
+        const ph = (lt * 0.35 + k / 5) % 1;
+        return `<ellipse cx="${200 + ph * 50}" cy="${-170 - ph * 170}" rx="${16 + ph * 40}" ry="${12 + ph * 26}" fill="#fffaf0" opacity="${0.35 * steamOn * Math.sin(ph * Math.PI)}"/>`;
+      }).join('');
+      const buried = ramp(t, s.bury.at + 0.4, 0.8), night = 0.5 * ramp(t, s.dark.at, 2.5);
+      $(node, '.night').setAttribute('opacity', night);
+      let lamps = '';
+      $$(node, '.man').forEach((m, i) => {
+        const a = ramp(t, s.crew.at + i * 0.3, 0.5), x = s._crewX[i] + (1 - eOut((t - s.crew.at - i * 0.3) / 0.8)) * 60;
+        const dig = Math.sin(lt * 2.4 + i * 1.7) * 3;
+        m.setAttribute('transform', `translate(${x},${796 + dig * 0.4})`); m.style.opacity = a;
+        $(m, '.sh').setAttribute('transform', `rotate(${dig * 2},-4,-42)`);
+        if (i % 2 === 0) {
+          const f = (0.85 + 0.15 * Math.sin(lt * 9 + i * 3)) * a * (1 - buried) * lerp(0.45, 1, night / 0.5);
+          lamps += `<circle cx="${x + 12}" cy="${766}" r="38" fill="#e3c470" opacity="${0.32 * f}" filter="url(#cutglow)"/><circle cx="${x + 12}" cy="766" r="6" fill="#ffe7a0" opacity="${f}"/>`;
+        }
+      });
+      $(node, '.lamps').innerHTML = lamps;
+      $(node, '.l1').style.opacity = ramp(t, s.first.at + 1, 0.6) * lerp(1, 0.4, ramp(t, s.toll.at, 0.6));
+      $(node, '.lc').style.opacity = ramp(t, s.crew.at + 1, 0.6) * (1 - ramp(t, s.bury.at, 0.6));
+      $(node, '.l2').style.opacity = ramp(t, s.second.at + 0.8, 0.6) * lerp(1, 0.4, ramp(t, s.toll.at, 0.6));
+      $(node, '.toll').style.opacity = ramp(t, s.toll.at, 0.8);
+      $(node, '.flakes').innerHTML = s._flakes.map(f => {
+        const y = (f.y + lt * f.v) % 1080, x = f.x + Math.sin(lt * 0.7 + f.d) * 24;
+        return y > 790 ? '' : `<circle cx="${x}" cy="${y}" r="${f.w}" fill="#fffaf0" opacity=".5"/>`;
+      }).join('');
+    },
+  },
+
   /* ---- A line with stations named in the spec; the engine pulls into each as the narrator reaches it. ---- */
   stations: {
     build(s) {
@@ -836,6 +929,71 @@ const TYPES = {
     },
   },
 
+  /* ---- Added for Tale No. 3 (Deschutes): a river canyon seen from above, a railroad on each bank.
+     west/east: {at, name, role, dur} draw each bank's track as it's named. split: the 1910 deal, each
+     {at, from, to, who: 'west'|'east', label, miles} lights one stretch of the line (from/to are 0..1, top to bottom).
+     stops: [{f, name}] station ticks across the canyon. Illustration, not to scale. ---- */
+  canyon: {
+    build(s) {
+      const R = 'M960,170 C900,250 1030,320 965,410 C900,500 1010,560 955,650 C910,720 995,770 960,830';
+      const Y0 = 170, Y1 = 830, id = 'cy' + Math.round(s.at * 100);
+      const off = 46;
+      const label = (side, o, y) => {
+        if (!o || !o.name) return '';
+        const x = side === 'west' ? 960 - off - 120 : 960 + off + 120, a = side === 'west' ? 'end' : 'start';
+        return `<g class="lab-${side}" opacity="0"><text x="${x}" y="${y}" fill="${side === 'west' ? '#e3c470' : '#f4f1ea'}" font-size="46" text-anchor="${a}">${esc(o.name)}</text>
+          <text x="${x}" y="${y + 44}" fill="#b9b3a7" font-size="28" font-style="italic" text-anchor="${a}">${esc(o.role)}</text></g>`;
+      };
+      const segs = (s.split || []).map((g, i) => {
+        const x = g.who === 'west' ? -off : off, col = g.who === 'west' ? '#e3c470' : '#f4f1ea';
+        return `<path class="seg" data-i="${i}" d="${R}" transform="translate(${x},0)" pathLength="1" fill="none" stroke="${col}" stroke-width="12" stroke-linecap="round"
+          stroke-dasharray="${g.to - g.from} 2" stroke-dashoffset="${-g.from}" opacity="0"/>`;
+      }).join('');
+      const segLab = (s.split || []).map((g, i) => {
+        const y = lerp(Y0, Y1, (g.from + g.to) / 2) + 12, w = g.who === 'west';
+        return `<g class="segl" data-i="${i}" opacity="0"><text x="${w ? 790 : 1130}" y="${y}" text-anchor="${w ? 'end' : 'start'}" fill="${w ? '#e3c470' : '#f4f1ea'}" font-size="44">${esc(g.miles)}</text>
+          <text x="${w ? 790 : 1130}" y="${y + 38}" text-anchor="${w ? 'end' : 'start'}" fill="#b9b3a7" font-size="26" font-style="italic">${esc(g.label)}</text></g>`;
+      }).join('');
+      const stops = (s.stops || []).map(st => {
+        const y = lerp(Y0, Y1, st.f);
+        return `<g class="stop"><line x1="880" y1="${y}" x2="1040" y2="${y}" stroke="#c2a14d" stroke-width="3"/>
+          <text x="${st.side === 'west' ? 600 : 1320}" y="${y + 10}" fill="#c2a14d" font-size="26" letter-spacing="5" text-anchor="${st.side === 'west' ? 'end' : 'start'}">${esc(st.name.toUpperCase())}</text></g>`;
+      }).join('');
+      return el(`<div class="scene canyon"><div class="paper"></div>${svg(`
+        <text x="960" y="110" fill="#c2a14d" font-size="26" letter-spacing="9" text-anchor="middle">${esc(s.title || 'THE DESCHUTES CANYON')}</text>
+        <text x="960" y="152" fill="#8fb4c9" font-size="22" letter-spacing="6" text-anchor="middle" font-style="italic">from the Columbia River</text>
+        <path class="wall" d="${R}" transform="translate(-98,0)" fill="none" stroke="#3a352c" stroke-width="22" stroke-linecap="round"/>
+        <path class="wall" d="${R}" transform="translate(98,0)" fill="none" stroke="#3a352c" stroke-width="22" stroke-linecap="round"/>
+        <path class="river" d="${R}" pathLength="1" fill="none" stroke="#4f7d96" stroke-width="30" stroke-linecap="round" stroke-dasharray="1 2"/>
+        <clipPath id="${id}w"><rect class="cw" x="0" y="${Y0 - 20}" width="1920" height="0"/></clipPath>
+        <clipPath id="${id}e"><rect class="ce" x="0" y="${Y0 - 20}" width="1920" height="0"/></clipPath>
+        <path class="tw" d="${R}" transform="translate(${-off},0)" clip-path="url(#${id}w)" pathLength="1" fill="none" stroke="#e3c470" stroke-width="5" stroke-dasharray="0.012 0.008" opacity="0"/>
+        <path class="te" d="${R}" transform="translate(${off},0)" clip-path="url(#${id}e)" pathLength="1" fill="none" stroke="#f4f1ea" stroke-width="5" stroke-dasharray="0.012 0.008" opacity="0"/>
+        ${segs}${stops}${segLab}
+        ${label('west', s.west, 470)}${label('east', s.east, 470)}
+        <text x="960" y="874" fill="#8fb4c9" font-size="22" letter-spacing="6" text-anchor="middle" font-style="italic">south toward Bend</text>
+      `)}<div class="illus">Illustration · not to scale</div></div>`);
+    },
+    update(s, t, lt, node) {
+      $(node, '.river').setAttribute('stroke-dashoffset', 1 - ss(lt / 2.2));
+      for (const side of ['west', 'east']) {
+        const o = s[side], k = side === 'west' ? 'tw' : 'te';
+        if (!o) continue;
+        const p = ss((t - o.at) / (o.dur || 4));
+        $(node, '.' + k).setAttribute('opacity', p > 0 ? (s.split ? 0.35 : 1) : 0);
+        // the track is laid north to south: its clip grows down the canyon
+        $(node, side === 'west' ? '.cw' : '.ce').setAttribute('height', p * (830 - 170 + 40));
+        const lab = $(node, '.lab-' + side); if (lab) lab.setAttribute('opacity', ramp(t, o.at - 0.2, 0.6));
+      }
+      (s.split || []).forEach((g, i) => {
+        const p = ramp(t, g.at, 0.8);
+        $(node, `.seg[data-i="${i}"]`).setAttribute('opacity', p);
+        $(node, `.segl[data-i="${i}"]`).setAttribute('opacity', p);
+      });
+      $$(node, '.stop').forEach(g => g.style.opacity = ramp(lt, 1.5, 0.8));
+    },
+  },
+
   finale: {
     build(s) {
       const r = rng(11);
@@ -843,7 +1001,7 @@ const TYPES = {
       return el(`<div class="scene finale"><div class="cover" style="background-image:url('${asset(s.src)}')"></div>
         <div class="fill" style="background:linear-gradient(180deg, rgba(5,4,3,.82) 0%, rgba(5,4,3,.2) 55%, rgba(5,4,3,.5) 100%)"></div>
         ${svg(`<defs><filter id="blurw"><feGaussianBlur stdDeviation="18"/></filter></defs><g class="wisps" filter="url(#blurw)"></g>
-          <text class="ln" x="960" y="330" fill="#f4f1ea" font-size="88" text-anchor="middle" font-style="italic" opacity="0">${esc(s.line.t)}</text>`)}</div>`);
+          <text class="ln" x="960" y="330" fill="#f4f1ea" font-size="${s.line.size || 88}" text-anchor="middle" font-style="italic" opacity="0">${esc(s.line.t)}</text>`)}</div>`);
     },
     update(s, t, lt, node) {
       const c = $(node, '.cover'); c.style.transformOrigin = '58% 78%'; c.style.transform = `scale(${lerp(1.0, 1.16, lt / 18)})`;

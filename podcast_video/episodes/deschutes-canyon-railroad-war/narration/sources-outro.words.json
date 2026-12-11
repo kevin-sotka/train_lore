@@ -1,0 +1,208 @@
+[
+ {
+  "start": 0.0,
+  "end": 4.36,
+  "text": " Well, that's about it for this week's rail tail. Today's sources include",
+  "words": [
+   {
+    "w": " Well,",
+    "s": 0.0,
+    "e": 0.32
+   },
+   {
+    "w": " that's",
+    "s": 0.6,
+    "e": 0.9
+   },
+   {
+    "w": " about",
+    "s": 0.9,
+    "e": 1.12
+   },
+   {
+    "w": " it",
+    "s": 1.12,
+    "e": 1.32
+   },
+   {
+    "w": " for",
+    "s": 1.32,
+    "e": 1.48
+   },
+   {
+    "w": " this",
+    "s": 1.48,
+    "e": 1.66
+   },
+   {
+    "w": " week's",
+    "s": 1.66,
+    "e": 1.98
+   },
+   {
+    "w": " rail",
+    "s": 1.98,
+    "e": 2.16
+   },
+   {
+    "w": " tail.",
+    "s": 2.16,
+    "e": 2.46
+   },
+   {
+    "w": " Today's",
+    "s": 3.16,
+    "e": 3.5
+   },
+   {
+    "w": " sources",
+    "s": 3.5,
+    "e": 3.76
+   },
+   {
+    "w": " include",
+    "s": 3.76,
+    "e": 4.36
+   }
+  ]
+ },
+ {
+  "start": 5.02,
+  "end": 10.82,
+  "text": " railroads into central Oregon from the Oregon History Project, the Deschutes Railroad War",
+  "words": [
+   {
+    "w": " railroads",
+    "s": 5.02,
+    "e": 5.66
+   },
+   {
+    "w": " into",
+    "s": 5.66,
+    "e": 5.94
+   },
+   {
+    "w": " central",
+    "s": 5.94,
+    "e": 6.34
+   },
+   {
+    "w": " Oregon",
+    "s": 6.34,
+    "e": 6.74
+   },
+   {
+    "w": " from",
+    "s": 6.74,
+    "e": 7.34
+   },
+   {
+    "w": " the",
+    "s": 7.34,
+    "e": 7.46
+   },
+   {
+    "w": " Oregon",
+    "s": 7.46,
+    "e": 7.8
+   },
+   {
+    "w": " History",
+    "s": 7.8,
+    "e": 8.1
+   },
+   {
+    "w": " Project,",
+    "s": 8.1,
+    "e": 8.76
+   },
+   {
+    "w": " the",
+    "s": 9.44,
+    "e": 9.46
+   },
+   {
+    "w": " Deschutes",
+    "s": 9.46,
+    "e": 9.88
+   },
+   {
+    "w": " Railroad",
+    "s": 9.88,
+    "e": 10.28
+   },
+   {
+    "w": " War",
+    "s": 10.28,
+    "e": 10.82
+   }
+  ]
+ },
+ {
+  "start": 10.82,
+  "end": 16.18,
+  "text": " from Bend Magazine, and the Oregon Encyclopedia story of James J. Hill.",
+  "words": [
+   {
+    "w": " from",
+    "s": 10.82,
+    "e": 11.38
+   },
+   {
+    "w": " Bend",
+    "s": 11.38,
+    "e": 11.68
+   },
+   {
+    "w": " Magazine,",
+    "s": 11.68,
+    "e": 12.18
+   },
+   {
+    "w": " and",
+    "s": 12.84,
+    "e": 12.98
+   },
+   {
+    "w": " the",
+    "s": 12.98,
+    "e": 13.14
+   },
+   {
+    "w": " Oregon",
+    "s": 13.14,
+    "e": 13.56
+   },
+   {
+    "w": " Encyclopedia",
+    "s": 13.56,
+    "e": 14.2
+   },
+   {
+    "w": " story",
+    "s": 14.2,
+    "e": 14.8
+   },
+   {
+    "w": " of",
+    "s": 14.8,
+    "e": 15.16
+   },
+   {
+    "w": " James",
+    "s": 15.16,
+    "e": 15.56
+   },
+   {
+    "w": " J.",
+    "s": 15.56,
+    "e": 15.86
+   },
+   {
+    "w": " Hill.",
+    "s": 15.92,
+    "e": 16.18
+   }
+  ]
+ }
+]

@@ -76,6 +76,12 @@ Added for Tale No. 1 (Wellington): `snowgauge` (snow fills a depth gauge, man an
 per person, survivors and the dead grouped as named), `stations` (a generic timeline whose stops come from the
 spec). `datecard` now takes an `eyebrow` and an optional `price`. Most are reusable for other tales; `map` takes
 its route from code today and should move to spec when a second tale needs it.
+Added for Tale No. 2 (Rogers Pass): `cut` (side-on cross-section of a cut between two slopes: the `first` slide
+buries the track, the rotary `plow` and lantern-lit `crew` come up to dig, `dark` brings night, the `second` slide
+comes off the opposite slope and hangs, `bury` covers plow and men, `toll` shows the count).
+Added for Tale No. 3 (Deschutes): `canyon` (a river canyon from above with a railroad on each bank; `west`/`east`
+lay each track north to south as it's named, `stops` put station ticks across, and `split` lights stretches of
+the line by owner, as in the 1910 Hill-Lovett deal). `finale` takes `line.size` for a long closing line.
 
 ## Images for this episode
 
@@ -84,6 +90,11 @@ Music Library, via Rails to Trails Conservancy) and the North Coast Limited menu
 both supplied by Kevin and credited on the end card. `hero.png` is the site's own hero image.
 
 The Potlatch parade float (1912) and Toppenish depot (1911) images were added by hand after Wikimedia rate-limited the download.
+
+Tale No. 3 (Deschutes): the period canyon postcards and Crooked River Bridge photos come from OSU's Gerald W. Williams
+Collection (Flickr Commons, no known restrictions). The portraits and the HAER bridge photo are public domain, and two
+modern canyon views are BLM. Images are downscaled to 2400 px on the long side, because loading several 4000+ px
+files at once made the stage fail to decode one.
 
 ## Uploading
 
