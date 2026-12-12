@@ -39,11 +39,10 @@ Change `[ ]` to `[x]` once an episode is posted. If a week slips, move every lat
 | [ ] | Jun 1, 2027 | 28 | The Railroad Built the Pacific Northwest: The Land Deal That Changed Everything | Not written |
 | [ ] | Jun 8, 2027 | 29 | The Locomotive That Pulled America: Southern Pacific 4449's Journey from Portland Park to Bicentennial Icon | Not written |
 | [ ] | Jun 15, 2027 | 30 | The World's Largest Collection of Logging Locomotives | Not written |
-| [ ] | Jun 22, 2027 | 31 | Two Trains, One Track: The Wreck That Invented Modern Management | **Needs audio** |
-| [ ] | Jun 29, 2027 | 31 | All Aboard the Future: Amtrak Cascades and the Dream of One-Hour Seattle-Portland Service | Not written |
-| [ ] | Jul 6, 2027 | 32 | From Mosquito Fleet to Modern Ferries: When Puget Sound Was a Highway | Not written |
+| [ ] | Jun 22, 2027 | 31 | All Aboard the Future: Amtrak Cascades and the Dream of One-Hour Seattle-Portland Service | Not written |
+| [ ] | Jun 29, 2027 | 32 | From Mosquito Fleet to Modern Ferries: When Puget Sound Was a Highway | Not written |
+| [ ] | Jul 6, 2027 | 33 | Two Trains, One Track: The Wreck That Invented Modern Management | **Needs audio** |
 
-**Two stories share No. 31:** Two Trains, One Track is on the site as No. 31, and the topic list gives No. 31 to Amtrak Cascades. One needs a new number.
 
 **Narration** is as of Dec 2, 2026. "Ready" means `audio/<slug>.mp3` exists. `python3 make_narration.py` voices written tales that have none.
 

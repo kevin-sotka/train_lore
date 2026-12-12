@@ -6,7 +6,7 @@ The Pacific Northwest offers one of America's richest railroad storytelling land
 
 ## Completion Tracker
 
-**Topics Completed: 22/32**
+**Topics Completed: 24/33**
 
 To mark a topic as complete, change `[ ]` to `[x]` when the blog post is published.
 
@@ -195,6 +195,9 @@ New Siemens trainsets arriving in 2026 represent the most significant upgrade to
 
 ### 32. [ ] "From Mosquito Fleet to Modern Ferries: When Puget Sound Was a Highway"
 Before highways existed, 700-2,500 vessels of the "Mosquito Fleet" connected communities across Puget Sound—a legacy that lives on in Washington State Ferries, now the largest ferry system in the United States.
+
+### 33. [x] "Two Trains, One Track: The Wreck That Invented Modern Management"
+A head-on collision on a single Massachusetts track in 1841 gave railroads, and then every big company, the modern org chart. Not a Pacific Northwest story, so it sits outside the original 32.
 
 ---
 
