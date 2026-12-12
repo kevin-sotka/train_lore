@@ -836,6 +836,71 @@ const TYPES = {
     },
   },
 
+  /* ---- Added for Tale No. 3 (Deschutes): a river canyon seen from above, a railroad on each bank.
+     west/east: {at, name, role, dur} draw each bank's track as it's named. split: the 1910 deal, each
+     {at, from, to, who: 'west'|'east', label, miles} lights one stretch of the line (from/to are 0..1, top to bottom).
+     stops: [{f, name}] station ticks across the canyon. Illustration, not to scale. ---- */
+  canyon: {
+    build(s) {
+      const R = 'M960,170 C900,250 1030,320 965,410 C900,500 1010,560 955,650 C910,720 995,770 960,830';
+      const Y0 = 170, Y1 = 830, id = 'cy' + Math.round(s.at * 100);
+      const off = 46;
+      const label = (side, o, y) => {
+        if (!o || !o.name) return '';
+        const x = side === 'west' ? 960 - off - 120 : 960 + off + 120, a = side === 'west' ? 'end' : 'start';
+        return `<g class="lab-${side}" opacity="0"><text x="${x}" y="${y}" fill="${side === 'west' ? '#e3c470' : '#f4f1ea'}" font-size="46" text-anchor="${a}">${esc(o.name)}</text>
+          <text x="${x}" y="${y + 44}" fill="#b9b3a7" font-size="28" font-style="italic" text-anchor="${a}">${esc(o.role)}</text></g>`;
+      };
+      const segs = (s.split || []).map((g, i) => {
+        const x = g.who === 'west' ? -off : off, col = g.who === 'west' ? '#e3c470' : '#f4f1ea';
+        return `<path class="seg" data-i="${i}" d="${R}" transform="translate(${x},0)" pathLength="1" fill="none" stroke="${col}" stroke-width="12" stroke-linecap="round"
+          stroke-dasharray="${g.to - g.from} 2" stroke-dashoffset="${-g.from}" opacity="0"/>`;
+      }).join('');
+      const segLab = (s.split || []).map((g, i) => {
+        const y = lerp(Y0, Y1, (g.from + g.to) / 2) + 12, w = g.who === 'west';
+        return `<g class="segl" data-i="${i}" opacity="0"><text x="${w ? 790 : 1130}" y="${y}" text-anchor="${w ? 'end' : 'start'}" fill="${w ? '#e3c470' : '#f4f1ea'}" font-size="44">${esc(g.miles)}</text>
+          <text x="${w ? 790 : 1130}" y="${y + 38}" text-anchor="${w ? 'end' : 'start'}" fill="#b9b3a7" font-size="26" font-style="italic">${esc(g.label)}</text></g>`;
+      }).join('');
+      const stops = (s.stops || []).map(st => {
+        const y = lerp(Y0, Y1, st.f);
+        return `<g class="stop"><line x1="880" y1="${y}" x2="1040" y2="${y}" stroke="#c2a14d" stroke-width="3"/>
+          <text x="${st.side === 'west' ? 600 : 1320}" y="${y + 10}" fill="#c2a14d" font-size="26" letter-spacing="5" text-anchor="${st.side === 'west' ? 'end' : 'start'}">${esc(st.name.toUpperCase())}</text></g>`;
+      }).join('');
+      return el(`<div class="scene canyon"><div class="paper"></div>${svg(`
+        <text x="960" y="110" fill="#c2a14d" font-size="26" letter-spacing="9" text-anchor="middle">${esc(s.title || 'THE DESCHUTES CANYON')}</text>
+        <text x="960" y="152" fill="#8fb4c9" font-size="22" letter-spacing="6" text-anchor="middle" font-style="italic">from the Columbia River</text>
+        <path class="wall" d="${R}" transform="translate(-98,0)" fill="none" stroke="#3a352c" stroke-width="22" stroke-linecap="round"/>
+        <path class="wall" d="${R}" transform="translate(98,0)" fill="none" stroke="#3a352c" stroke-width="22" stroke-linecap="round"/>
+        <path class="river" d="${R}" pathLength="1" fill="none" stroke="#4f7d96" stroke-width="30" stroke-linecap="round" stroke-dasharray="1 2"/>
+        <clipPath id="${id}w"><rect class="cw" x="0" y="${Y0 - 20}" width="1920" height="0"/></clipPath>
+        <clipPath id="${id}e"><rect class="ce" x="0" y="${Y0 - 20}" width="1920" height="0"/></clipPath>
+        <path class="tw" d="${R}" transform="translate(${-off},0)" clip-path="url(#${id}w)" pathLength="1" fill="none" stroke="#e3c470" stroke-width="5" stroke-dasharray="0.012 0.008" opacity="0"/>
+        <path class="te" d="${R}" transform="translate(${off},0)" clip-path="url(#${id}e)" pathLength="1" fill="none" stroke="#f4f1ea" stroke-width="5" stroke-dasharray="0.012 0.008" opacity="0"/>
+        ${segs}${stops}${segLab}
+        ${label('west', s.west, 470)}${label('east', s.east, 470)}
+        <text x="960" y="874" fill="#8fb4c9" font-size="22" letter-spacing="6" text-anchor="middle" font-style="italic">south toward Bend</text>
+      `)}<div class="illus">Illustration · not to scale</div></div>`);
+    },
+    update(s, t, lt, node) {
+      $(node, '.river').setAttribute('stroke-dashoffset', 1 - ss(lt / 2.2));
+      for (const side of ['west', 'east']) {
+        const o = s[side], k = side === 'west' ? 'tw' : 'te';
+        if (!o) continue;
+        const p = ss((t - o.at) / (o.dur || 4));
+        $(node, '.' + k).setAttribute('opacity', p > 0 ? (s.split ? 0.35 : 1) : 0);
+        // the track is laid north to south: its clip grows down the canyon
+        $(node, side === 'west' ? '.cw' : '.ce').setAttribute('height', p * (830 - 170 + 40));
+        const lab = $(node, '.lab-' + side); if (lab) lab.setAttribute('opacity', ramp(t, o.at - 0.2, 0.6));
+      }
+      (s.split || []).forEach((g, i) => {
+        const p = ramp(t, g.at, 0.8);
+        $(node, `.seg[data-i="${i}"]`).setAttribute('opacity', p);
+        $(node, `.segl[data-i="${i}"]`).setAttribute('opacity', p);
+      });
+      $$(node, '.stop').forEach(g => g.style.opacity = ramp(lt, 1.5, 0.8));
+    },
+  },
+
   finale: {
     build(s) {
       const r = rng(11);
@@ -843,7 +908,7 @@ const TYPES = {
       return el(`<div class="scene finale"><div class="cover" style="background-image:url('${asset(s.src)}')"></div>
         <div class="fill" style="background:linear-gradient(180deg, rgba(5,4,3,.82) 0%, rgba(5,4,3,.2) 55%, rgba(5,4,3,.5) 100%)"></div>
         ${svg(`<defs><filter id="blurw"><feGaussianBlur stdDeviation="18"/></filter></defs><g class="wisps" filter="url(#blurw)"></g>
-          <text class="ln" x="960" y="330" fill="#f4f1ea" font-size="88" text-anchor="middle" font-style="italic" opacity="0">${esc(s.line.t)}</text>`)}</div>`);
+          <text class="ln" x="960" y="330" fill="#f4f1ea" font-size="${s.line.size || 88}" text-anchor="middle" font-style="italic" opacity="0">${esc(s.line.t)}</text>`)}</div>`);
     },
     update(s, t, lt, node) {
       const c = $(node, '.cover'); c.style.transformOrigin = '58% 78%'; c.style.transform = `scale(${lerp(1.0, 1.16, lt / 18)})`;

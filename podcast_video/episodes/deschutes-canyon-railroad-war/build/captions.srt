@@ -1,0 +1,716 @@
+1
+00:00:12,450 --> 00:00:13,900
+Welcome to Train Lore!
+
+2
+00:00:13,900 --> 00:00:17,410
+Train Lore is a non-fiction podcast featuring true stories
+
+3
+00:00:17,410 --> 00:00:20,990
+from the Pacific Northwest's fascinating railroad history.
+
+4
+00:00:20,990 --> 00:00:23,670
+While the stories are selected by a human meatbag,
+
+5
+00:00:23,670 --> 00:00:26,170
+the research, writing, and even this voice you're hearing
+
+6
+00:00:26,170 --> 00:00:29,210
+are all performed by artificial intelligence.
+
+7
+00:00:29,210 --> 00:00:32,370
+Now for this week's tale from the rails.
+
+8
+00:00:42,150 --> 00:00:44,790
+The Deschutes Canyon Railroad War.
+
+9
+00:00:44,790 --> 00:00:49,530
+Dynamite, Sabotage, and the Last Great Railroad Battle
+
+10
+00:00:49,530 --> 00:00:51,710
+In the summer of 1909,
+
+11
+00:00:51,710 --> 00:00:55,470
+James J. Hill and E.H. Harriman had a problem that two of
+
+12
+00:00:55,470 --> 00:00:59,030
+the richest men in America were uniquely qualified to solve
+
+13
+00:00:59,030 --> 00:01:02,370
+by making it somebody else's problem.
+
+14
+00:01:02,370 --> 00:01:04,910
+Both men wanted central Oregon.
+
+15
+00:01:04,910 --> 00:01:08,330
+Specifically, both wanted the Deschutes Canyon
+
+16
+00:01:08,330 --> 00:01:11,550
+(the one viable route south from the Columbia River into the
+
+17
+00:01:11,550 --> 00:01:13,250
+high desert interior)
+
+18
+00:01:13,250 --> 00:01:16,710
+and neither was willing to let the other have it.
+
+19
+00:01:16,710 --> 00:01:20,330
+Hill controlled the Great Northern and Northern Pacific.
+
+20
+00:01:20,330 --> 00:01:23,930
+Harriman ran the Union Pacific and Southern Pacific.
+
+21
+00:01:23,930 --> 00:01:27,290
+Between those two empires lay a stretch of Oregon river canyon
+
+22
+00:01:27,290 --> 00:01:31,410
+barely wide enough for a single set of tracks on each bank.
+
+23
+00:01:31,410 --> 00:01:34,590
+They decided to build those tracks simultaneously,
+
+24
+00:01:34,590 --> 00:01:36,610
+on opposite sides of the same river,
+
+25
+00:01:36,610 --> 00:01:38,790
+at the same time.
+
+26
+00:01:38,790 --> 00:01:42,230
+What followed became known as the last great railroad-building
+
+27
+00:01:42,230 --> 00:01:46,070
+race in the American West, and it got violent faster than
+
+28
+00:01:46,070 --> 00:01:48,370
+anyone officially admitted.
+
+29
+00:01:48,370 --> 00:01:49,690
+Two Armies,
+
+30
+00:01:49,690 --> 00:01:51,390
+One Canyon
+
+31
+00:01:51,390 --> 00:01:53,370
+Harriman had seen this coming.
+
+32
+00:01:53,370 --> 00:01:57,110
+He incorporated the Des Chutes Railroad in 1906
+
+33
+00:01:57,110 --> 00:02:00,730
+(note the spelling, a deliberate distinction from the river)
+
+34
+00:02:00,730 --> 00:02:04,010
+and began surveying the eastern bank before Hill had even
+
+35
+00:02:04,010 --> 00:02:06,610
+formally committed to the route.
+
+36
+00:02:06,610 --> 00:02:09,890
+Hill responded by chartering the Oregon Trunk Railway and
+
+37
+00:02:09,890 --> 00:02:12,990
+assigning his best engineer, John F. Stevens,
+
+38
+00:02:12,990 --> 00:02:14,910
+to the western bank.
+
+39
+00:02:14,910 --> 00:02:18,110
+Stevens was the man who had nearly frozen to death discovering
+
+40
+00:02:18,110 --> 00:02:21,870
+Marias Pass in Montana and then gone on to build the Great
+
+41
+00:02:21,870 --> 00:02:24,750
+Northern's original Cascade Tunnel.
+
+42
+00:02:24,750 --> 00:02:28,010
+He was not someone who got rattled by a canyon.
+
+43
+00:02:28,010 --> 00:02:32,110
+By the summer of 1909, construction was fully underway on
+
+44
+00:02:32,110 --> 00:02:33,710
+both sides.
+
+45
+00:02:33,710 --> 00:02:36,830
+Hill's crews worked west of the Deschutes River.
+
+46
+00:02:36,830 --> 00:02:39,090
+Harriman's crews worked east.
+
+47
+00:02:39,090 --> 00:02:43,150
+By October, nearly 2,000 workers occupied the canyon,
+
+48
+00:02:43,150 --> 00:02:46,910
+living in rival camps separated by the river and a level of
+
+49
+00:02:46,910 --> 00:02:49,890
+mutual hostility that a Prineville newspaper,
+
+50
+00:02:49,890 --> 00:02:51,470
+with some understatement,
+
+51
+00:02:51,470 --> 00:02:56,490
+described as "the Titanic Struggle for Possession of the Deschutes."
+
+52
+00:02:56,490 --> 00:02:59,670
+The canyon, which was already difficult enough
+
+53
+00:02:59,670 --> 00:03:02,150
+(steep walls, narrow ledges,
+
+54
+00:03:02,150 --> 00:03:04,910
+terrain that required multiple wooden trestle bridges and
+
+55
+00:03:04,910 --> 00:03:06,610
+hand-carved tunnels),
+
+56
+00:03:06,610 --> 00:03:09,410
+became something that looked, from a distance,
+
+57
+00:03:09,410 --> 00:03:11,730
+like an industrial battlefield.
+
+58
+00:03:11,730 --> 00:03:14,510
+It looked that way because it was.
+
+59
+00:03:14,510 --> 00:03:17,950
+Sharpshooters, Moonshine, and a Sheriff Without a Horse
+
+60
+00:03:17,950 --> 00:03:22,190
+The violence wasn't dramatic in the frontier-movie sense.
+
+61
+00:03:22,190 --> 00:03:25,150
+It was smaller and meaner.
+
+62
+00:03:25,150 --> 00:03:28,510
+Workers from rival crews met on the narrow canyon trails and
+
+63
+00:03:28,510 --> 00:03:31,550
+settled arguments about right-of-way with shovels,
+
+64
+00:03:31,550 --> 00:03:33,870
+crowbars, and pick handles.
+
+65
+00:03:33,870 --> 00:03:37,630
+Men stationed themselves on ledges above rival work sites,
+
+66
+00:03:37,630 --> 00:03:41,270
+watching for targets to wander into the open.
+
+67
+00:03:41,270 --> 00:03:44,390
+Supply wagons found their paths blocked by boulders that had
+
+68
+00:03:44,390 --> 00:03:46,050
+appeared overnight.
+
+69
+00:03:46,050 --> 00:03:49,450
+Those same wagons got sabotaged in the dark:
+
+70
+00:03:49,450 --> 00:03:52,030
+wheels loosened, axles weakened,
+
+71
+00:03:52,030 --> 00:03:53,990
+cargo destroyed.
+
+72
+00:03:53,990 --> 00:03:57,910
+After dark, fueled by moonshine from camp stores,
+
+73
+00:03:57,910 --> 00:04:00,670
+crews would conduct raids on the other side's black powder
+
+74
+00:04:00,670 --> 00:04:01,750
+supplies,
+
+75
+00:04:01,750 --> 00:04:05,970
+either stealing the explosives or destroying them outright.
+
+76
+00:04:05,970 --> 00:04:09,530
+Potshots echoed through the canyon at dusk with enough regularity
+
+77
+00:04:09,530 --> 00:04:13,110
+that neither side could pretend it wasn't happening.
+
+78
+00:04:13,110 --> 00:04:16,970
+By October 1909, the Deschutes Canyon had become the most
+
+79
+00:04:16,970 --> 00:04:20,990
+deliberately dangerous construction site in America:
+
+80
+00:04:20,990 --> 00:04:25,850
+2,000 men working in a place barely wide enough for two railroads,
+
+81
+00:04:25,850 --> 00:04:29,910
+separated by a river and consumed by a rivalry that neither
+
+82
+00:04:29,910 --> 00:04:33,330
+railroad company officially acknowledged and neither work
+
+83
+00:04:33,330 --> 00:04:34,840
+crew could ignore.
+
+84
+00:04:34,840 --> 00:04:39,630
+The moment that came closest to open warfare involved water.
+
+85
+00:04:39,630 --> 00:04:42,650
+John F. Stevens, ever the strategist,
+
+86
+00:04:42,650 --> 00:04:45,670
+discovered that his side of the canyon held the only reliable
+
+87
+00:04:45,670 --> 00:04:49,170
+water source in a particular section of the route.
+
+88
+00:04:49,170 --> 00:04:52,730
+Without water, a construction camp cannot function:
+
+89
+00:04:52,730 --> 00:04:55,650
+you cannot lay rail, operate machinery,
+
+90
+00:04:55,650 --> 00:04:58,750
+or keep men alive in the high desert heat.
+
+91
+00:04:58,750 --> 00:05:02,390
+Stevens purchased the property containing that water source,
+
+92
+00:05:02,390 --> 00:05:07,490
+posted "No Trespassing" signs, and stationed armed guards.
+
+93
+00:05:07,490 --> 00:05:11,030
+When Harriman's crews tried to access the water anyway,
+
+94
+00:05:11,030 --> 00:05:13,750
+tensions climbed to the point where the local sheriff drove
+
+95
+00:05:13,750 --> 00:05:16,090
+out to resolve the situation.
+
+96
+00:05:16,090 --> 00:05:19,470
+The confrontation that followed resulted in a fistfight between
+
+97
+00:05:19,470 --> 00:05:21,370
+the Porter Brothers' crew
+
+98
+00:05:21,370 --> 00:05:22,730
+(Hill's contractors)
+
+99
+00:05:22,730 --> 00:05:24,790
+and the Twohy Brothers' crew
+
+100
+00:05:24,790 --> 00:05:26,370
+(Harriman's contractors),
+
+101
+00:05:26,370 --> 00:05:30,130
+the sheriff's attempt to restore order collapsing completely,
+
+102
+00:05:30,130 --> 00:05:32,930
+and his horses bolting into the high desert,
+
+103
+00:05:32,930 --> 00:05:36,670
+leaving the lawman standing in the canyon floor without transportation
+
+104
+00:05:36,670 --> 00:05:40,790
+and without authority over anything happening around him.
+
+105
+00:05:40,790 --> 00:05:43,770
+The state of Oregon had effectively been evicted from its
+
+106
+00:05:43,770 --> 00:05:47,030
+own canyon by two railroad companies.
+
+107
+00:05:47,030 --> 00:05:48,750
+Death Changes the Math
+
+108
+00:05:48,750 --> 00:05:52,790
+E.H. Harriman died on September 9, 1909.
+
+109
+00:05:52,790 --> 00:05:56,610
+He was sixty-one years old and had been fighting stomach cancer
+
+110
+00:05:56,610 --> 00:06:00,090
+through much of the conflict, though that detail didn't slow
+
+111
+00:06:00,090 --> 00:06:02,630
+him down much while he was alive.
+
+112
+00:06:02,630 --> 00:06:06,810
+His death transformed the entire situation in ways that dynamite
+
+113
+00:06:06,810 --> 00:06:09,790
+and sharpshooters hadn't managed to.
+
+114
+00:06:09,790 --> 00:06:13,450
+Robert S. Lovett, who inherited management of Harriman's railroad
+
+115
+00:06:13,450 --> 00:06:17,670
+operations, was a negotiator rather than a warrior.
+
+116
+00:06:17,670 --> 00:06:20,430
+He looked at the Deschutes Canyon situation,
+
+117
+00:06:20,430 --> 00:06:24,310
+two railroads spending enormous sums to build parallel lines
+
+118
+00:06:24,310 --> 00:06:27,310
+through terrain that barely had room for one,
+
+119
+00:06:27,310 --> 00:06:29,960
+and saw what Harriman had refused to see:
+
+120
+00:06:29,960 --> 00:06:33,050
+an argument for cooperation.
+
+121
+00:06:33,050 --> 00:06:34,970
+By May 1910,
+
+122
+00:06:34,970 --> 00:06:37,390
+Lovett and Hill had reached an agreement.
+
+123
+00:06:37,390 --> 00:06:40,650
+It was elegant in the way that expensive compromises tend
+
+124
+00:06:40,650 --> 00:06:41,570
+to be.
+
+125
+00:06:41,570 --> 00:06:44,250
+They divided the canyon between them.
+
+126
+00:06:44,250 --> 00:06:47,370
+Hill's Oregon Trunk would operate the tracks from North Junction
+
+127
+00:06:47,370 --> 00:06:50,730
+to South Junction (10.4 miles)
+
+128
+00:06:50,730 --> 00:06:55,550
+and from Metolius to Bend, another 42.6 miles.
+
+129
+00:06:55,550 --> 00:06:58,550
+Harriman's Des Chutes Railroad would operate South Junction
+
+130
+00:06:58,550 --> 00:07:01,490
+to Metolius, 24 miles.
+
+131
+00:07:01,490 --> 00:07:04,390
+Each railroad would use the other's track in their respective
+
+132
+00:07:04,390 --> 00:07:05,590
+sections.
+
+133
+00:07:05,590 --> 00:07:08,730
+The canyon they had nearly torn apart to possess would be
+
+134
+00:07:08,730 --> 00:07:12,510
+jointly managed, shared infrastructure replacing the shared
+
+135
+00:07:12,510 --> 00:07:13,870
+battlefield.
+
+136
+00:07:13,870 --> 00:07:16,810
+On November 1, 1911,
+
+137
+00:07:16,810 --> 00:07:19,150
+passenger service opened to Bend.
+
+138
+00:07:19,150 --> 00:07:20,890
+The race was over.
+
+139
+00:07:20,890 --> 00:07:24,230
+The last great railroad-building war in the American West
+
+140
+00:07:24,230 --> 00:07:27,030
+ended not with a victory for either side,
+
+141
+00:07:27,030 --> 00:07:29,750
+but with a handshake between two men,
+
+142
+00:07:29,750 --> 00:07:31,970
+one of whom hadn't started the fight,
+
+143
+00:07:31,970 --> 00:07:35,150
+who understood that a working railroad was worth more than
+
+144
+00:07:35,150 --> 00:07:37,150
+a winning argument.
+
+145
+00:07:37,150 --> 00:07:39,250
+What the Canyon Kept
+
+146
+00:07:39,250 --> 00:07:43,070
+The rails still run through the Deschutes Canyon today.
+
+147
+00:07:43,070 --> 00:07:46,250
+Both sets of tracks, on both banks of the river,
+
+148
+00:07:46,250 --> 00:07:50,290
+following nearly the same path carved out by those 2,000 workers
+
+149
+00:07:50,290 --> 00:07:53,410
+in 1909 and 1910.
+
+150
+00:07:53,410 --> 00:07:58,450
+The Crooked River Bridge still crosses its 320-foot-deep gorge,
+
+151
+00:07:58,450 --> 00:08:02,550
+350 feet of span over a chasm that required some of the most
+
+152
+00:08:02,550 --> 00:08:05,750
+careful engineering of the entire project.
+
+153
+00:08:05,750 --> 00:08:08,730
+If you drive through central Oregon and catch sight of those
+
+154
+00:08:08,730 --> 00:08:11,870
+parallel railroads hugging the canyon walls,
+
+155
+00:08:11,870 --> 00:08:14,830
+you're looking at the physical record of a time when industrial
+
+156
+00:08:14,830 --> 00:08:19,250
+competition operated at a scale and intensity that had almost
+
+157
+00:08:19,250 --> 00:08:21,970
+nothing in common with normal business,
+
+158
+00:08:21,970 --> 00:08:25,330
+and everything in common with the way empires actually get
+
+159
+00:08:25,330 --> 00:08:26,010
+built.
+
+160
+00:08:26,010 --> 00:08:29,190
+Hill and Harriman never settled their rivalry.
+
+161
+00:08:29,190 --> 00:08:32,930
+One of them died before the canyon conflict was resolved.
+
+162
+00:08:32,930 --> 00:08:35,590
+But the canyon outlasted both of them,
+
+163
+00:08:35,590 --> 00:08:38,570
+carrying freight that neither man controlled,
+
+164
+00:08:38,570 --> 00:08:41,150
+through terrain that both of them bled over,
+
+165
+00:08:41,150 --> 00:08:44,750
+on tracks laid by workers most of them never knew.
+
+166
+00:08:44,750 --> 00:08:46,850
+The Deschutes still runs.
+
+167
+00:08:46,850 --> 00:08:49,350
+The trains still follow it south.
+
+168
+00:08:49,350 --> 00:08:53,490
+The sheriff's horses presumably found their own way home.
+
+169
+00:08:53,600 --> 00:08:56,760
+Well, that's about it for this week's rail tale.
+
+170
+00:08:56,760 --> 00:08:58,620
+Today's sources include...
+
+171
+00:08:58,620 --> 00:09:03,040
+Railroads into Central Oregon, from the Oregon History Project.
+
+172
+00:09:03,040 --> 00:09:06,440
+The Deschutes Railroad War, from Bend Magazine.
+
+173
+00:09:06,440 --> 00:09:10,980
+And the Oregon Encyclopedia's story of James J. Hill.
+
+174
+00:09:17,050 --> 00:09:19,810
+Train Lore is a production of Meatbag Made.
+
+175
+00:09:19,810 --> 00:09:22,730
+Theme music written and performed by The Deluxe.
+
+176
+00:09:22,730 --> 00:09:25,570
+You can find more on this and other projects by Kevin and
+
+177
+00:09:25,570 --> 00:09:28,270
+Odawni at meatbagmade.com.
+
+178
+00:09:28,270 --> 00:09:31,110
+We're unhitching here for today, wishing you green signals
+
+179
+00:09:31,110 --> 00:09:33,390
+until the next episode.
+
