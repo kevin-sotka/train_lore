@@ -121,7 +121,7 @@ slug: `the-switchback-era`
   > hard to gain height. Tabletop miniature look, shallow depth of field, slightly
   > oversaturated, visible scenery texture. 3:2 landscape.
 
-## Tale No. 31 — Two Trains, One Track: The Wreck That Invented Modern Management (1841)
+## Tale No. 33 — Two Trains, One Track: The Wreck That Invented Modern Management (1841)
 slug: `two-trains-one-track`
 
 - [ ] **hero** → `two-trains-one-track-hero.png` (png)
