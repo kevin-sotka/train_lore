@@ -1,0 +1,330 @@
+{
+  "post": "stories/deschutes-canyon-railroad-war.html",
+  "question": "Was the Deschutes Canyon Railroad War really a war, and who came out of the canyon with a railroad?",
+  "researched": "2026-12-12",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Earlier branch lines (Columbia Southern from Biggs to Shaniko, 1901; Great Southern from The Dalles, 1904) could not negotiate the terrain into the Deschutes Valley.",
+      "source": "Ward Tonsfeldt and Paul G. Claeyssens, \"Railroads into Central Oregon,\" Oregon History Project, Oregon Historical Society, 2004, rev. 2014.",
+      "url": "https://www.oregonhistoryproject.org/articles/railroads-into-central-oregon/",
+      "tier": 2,
+      "evidence": "\"neither of these two railroads could negotiate the terrain that led to the Deschutes Valley, so they remained dead-end routes.\"",
+      "conflicts": null
+    },
+    {
+      "id": 2,
+      "claim": "In places there were only about 15 feet between the Harriman right-of-way and the river.",
+      "source": "East Oregonian (Pendleton, Or.), August 16, 1909, p. 1, via Chronicling America, Library of Congress.",
+      "url": "https://www.loc.gov/resource/sn88086023/1909-08-16/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"At the north line of the Brown ranch there is only about 15 feet between the Harriman right of way and the bank of the Deschutes river\"",
+      "conflicts": null
+    },
+    {
+      "id": 3,
+      "claim": "The contest has come to be called the 'Last Great Railroad War'.",
+      "source": "National Register of Historic Places Registration Form, \"Maupin Section Foreman's House of the Des Chutes Railroad Company,\" Wasco County, Oregon, National Park Service (NRHP ref. 06001082), Section 8.",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/06001082_text",
+      "tier": 2,
+      "evidence": "\"associated with what has come to be called the 'Last Great Railroad War'\"",
+      "conflicts": null
+    },
+    {
+      "id": 4,
+      "claim": "Harriman chartered the Des Chutes Railroad on February 2, 1906; W.F. Nelson and associates incorporated the Oregon Trunk (in Nevada) on February 24, 1906.",
+      "source": "National Register of Historic Places Registration Form, \"Maupin Section Foreman's House of the Des Chutes Railroad Company,\" Wasco County, Oregon, National Park Service (NRHP ref. 06001082), Section 8.",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/06001082_text",
+      "tier": 2,
+      "evidence": "\"His answer was to charter the Des Chutes RR on February 2,1906 ... W. F. (Billy) Nelson, a Seattle railroad promoter and builder, and several associates incorporated the Oregon Trunk Railroad in Nevada on February 24, 1906\"",
+      "conflicts": "OHP says only that Nelson incorporated the OT in 1906."
+    },
+    {
+      "id": 5,
+      "claim": "Hill bought the Oregon Trunk in 1909 and put John F. Stevens in charge.",
+      "source": "Ward Tonsfeldt and Paul G. Claeyssens, \"Railroads into Central Oregon,\" Oregon History Project, Oregon Historical Society, 2004, rev. 2014.",
+      "url": "https://www.oregonhistoryproject.org/articles/railroads-into-central-oregon/",
+      "tier": 2,
+      "evidence": "\"James J. Hill bought the Oregon Trunk from Nelson's successors in 1909 and assigned his best civil engineer, John F. Stevens, to design a route to Bend.\"",
+      "conflicts": "The Times-Herald (Burns), July 24, 1909, reports the acquisition as news that week."
+    },
+    {
+      "id": 6,
+      "claim": "Stevens had made his name building the Great Northern and was widely regarded as America's best railroad engineer.",
+      "source": "National Register of Historic Places Registration Form, \"Maupin Section Foreman's House of the Des Chutes Railroad Company,\" Wasco County, Oregon, National Park Service (NRHP ref. 06001082), Section 8.",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/06001082_text",
+      "tier": 2,
+      "evidence": "\"He was widely regarded as America's best railroad engineer, responsible for the Great Northern Railroad and the Panama Canal\"",
+      "conflicts": null
+    },
+    {
+      "id": 7,
+      "claim": "Stevens moved up the west bank posing as a wealthy fisherman, introducing himself as 'John F. Sampson', and buying rights-of-way from ranchers.",
+      "source": "National Register of Historic Places Registration Form, \"Maupin Section Foreman's House of the Des Chutes Railroad Company,\" Wasco County, Oregon, National Park Service (NRHP ref. 06001082), Section 8.",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/06001082_text",
+      "tier": 2,
+      "evidence": "\"Hill had him quietly moving up the west bank of the river, posing as a wealthy fisherman, and purchasing rights-of-way\"; quoting Quinn: \"The stranger ... introduced himself as 'John F. Sampson.' He appeared to be a wealthy sportsman on a fishing expedition.\"",
+      "conflicts": "Quinn (as quoted) dates the fisherman's appearance to 1906; Martin (as quoted) places Stevens' buying trips in 1909. Tale follows 1909. TODO for book: check Quinn and Martin directly."
+    },
+    {
+      "id": 8,
+      "claim": "Stevens announced he had bought the Oregon Trunk's franchise and property with money furnished by Hill personally, and that Hill was behind him.",
+      "source": "The Times-Herald (Burns, Or.), October 2, 1909, p. 1, via Chronicling America, Library of Congress.",
+      "url": "https://www.loc.gov/resource/sn96088246/1909-10-02/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"Stevens disclosed his presence in a rather dramatic manner by an announcement that he had purchased the franchise and all the rights and property of the Oregon Trunk company, with money furnished by James J. Hill, personally ... Mr. Stevens made it very clear that Mr. Hill personally was behind him\"",
+      "conflicts": "Retrospective account in an October paper; the announcement itself was earlier in 1909."
+    },
+    {
+      "id": 9,
+      "claim": "Harriman's contractors were Twohy Brothers of Spokane; Hill's were Porter Brothers of Portland; Harriman crews on the east bank, Hill's on the west.",
+      "source": "National Register of Historic Places Registration Form, \"Maupin Section Foreman's House of the Des Chutes Railroad Company,\" Wasco County, Oregon, National Park Service (NRHP ref. 06001082), Section 8.",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/06001082_text",
+      "tier": 2,
+      "evidence": "\"Harriman's crews would push up the east bank, while Hill's Oregon Trunk men advanced along the west bank ... Twohy Brothers of Spokane had contracted with Harriman, the Porter Brothers of Portland engaged with Hill.\"",
+      "conflicts": "Bend Bulletin, Aug 4, 1909, calls Porter Bros. 'presumably the Hill contractors'."
+    },
+    {
+      "id": 10,
+      "claim": "Harriman was rushing construction gangs into the lower canyon when Hill's acquisition became known.",
+      "source": "The Times-Herald (Burns, Or.), July 24, 1909, p. 1, via Chronicling America, Library of Congress.",
+      "url": "https://www.loc.gov/resource/sn96088246/1909-07-24/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"up the Deschutes River in the lower canyon of which Harriman is now rushing construction gangs as fast as camps can be established and supply roads built\"",
+      "conflicts": null
+    },
+    {
+      "id": 11,
+      "claim": "Phil Brogan dated the Porters' first dirt to shortly before midnight, Monday, July 26, 1909.",
+      "source": "National Register of Historic Places Registration Form, \"Maupin Section Foreman's House of the Des Chutes Railroad Company,\" Wasco County, Oregon, National Park Service (NRHP ref. 06001082), Section 8.",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/06001082_text",
+      "tier": 2,
+      "evidence": "Quoting Brogan: \"First dirt was moved by Porter Brothers shortly before 12 o'clock, Monday night, July 26, 1909.\"",
+      "conflicts": "Robertson (cited in NRHP n. 20) gives Des Chutes grading from July 8, 1909 and Oregon Trunk grading from May 30, 1910. Tale attributes the July 26 date to 'one local historian'."
+    },
+    {
+      "id": 12,
+      "claim": "Pull quote: Harriman and Hill engaged in a 'battle royal' in the Deschutes canyon.",
+      "source": "\"Battle Raging on the Deschutes: Porter Bros. Clash with Harriman Contractors,\" The Bend Bulletin (Bend, Or.), August 4, 1909, p. 1, via Historic Oregon Newspapers, University of Oregon.",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn96088235/1909-08-04/ed-1/seq-1/",
+      "tier": 1,
+      "evidence": "\"Harriman and Hill (supposedly Hill) are engaged in a battle royal in the Deschutes canyon, each struggling to gain an advantageous footing over the other\" (OCR: 'arc cnRagcd lu a battle royal')",
+      "conflicts": null
+    },
+    {
+      "id": 13,
+      "claim": "In August 1909 J.W. Twohy said 1,000 to 1,200 men were on the Harriman line; the Portland Telegram expected about 4,000 men along the canyon within a week.",
+      "source": "Crook County Journal (Prineville, Or.), August 12, 1909, p. 2, via Historic Oregon Newspapers.",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn00063661/1909-08-12/ed-1/seq-2/",
+      "tier": 1,
+      "evidence": "\"J. W. Twohy, head of the Harriman contracting firm ... said that from 1000 to 1200 men are now engaged in construction work on the Harriman road ... within another week approximately 4000 men will be strung along the Deschutes canyon working for the rival roads says the Telegram.\"",
+      "conflicts": "Old version of tale said 'nearly 2,000 by October' (unsourced). NRHP: about 3,000 per side; Porter peak 3,800; Grande: 8,000 at one time."
+    },
+    {
+      "id": 14,
+      "claim": "By October 22, 1909 Twohy Brothers had about 3,000 men between Sherar's Bridge and the mouth of the river; laborers were mainly Austrians, Italians and Swedes, with Greeks, Slavs and Americans; tent camps supplied by wagon.",
+      "source": "National Register of Historic Places Registration Form, \"Maupin Section Foreman's House of the Des Chutes Railroad Company,\" Wasco County, Oregon, National Park Service (NRHP ref. 06001082), Section 8.",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/06001082_text",
+      "tier": 2,
+      "evidence": "\"Each force consisted of about 3,000 men, immigrants from Europe and Scandinavia—mainly Austrians, Italians and Swedes, with some Greek and Slavic laborers—as well as Americans ... by October 22, had 3,000 men at work between Sherar's Bridge and the mouth of the river ... Sub-contractors set up tent camps in the canyon and supplies were hauled by wagon.\"",
+      "conflicts": null
+    },
+    {
+      "id": 15,
+      "claim": "Porter Bros. took options on three ranches controlling the private road the Harriman forces had built to their camp at Horseshoe Bend tunnel; locked the gate with a guard; after Harriman's lawyers got an injunction, 75 Italian laborers stopped the Twohy wagons, unhitched the mules and ran the wagons off; the sheriff and deputy could do nothing.",
+      "source": "\"Battle Raging on the Deschutes: Porter Bros. Clash with Harriman Contractors,\" The Bend Bulletin (Bend, Or.), August 4, 1909, p. 1, via Historic Oregon Newspapers, University of Oregon.",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn96088235/1909-08-04/ed-1/seq-1/",
+      "tier": 1,
+      "evidence": "\"the securing by Porter Bros. of options on three ranches which controlled access to a private road down into the canyon and which the Harriman forces had built at a cost of $10,000 ... their camp on the river where crews are at work on Horse Shoe Bend tunnel ... Porter Bros. locked a gate ... and put a guard in charge ... Harriman's lawyers secured an injunction ... the Porters assembled 75 Italian laborers at the gate, who stopped the wagons, unhitched the mules, and then ran the wagons off the place. The sheriff and his deputy were there, but could do nothing against such odds.\"",
+      "conflicts": "Bend Bulletin, Aug 11, 1909 (per search summary, not opened): the injunction was later dissolved by Judge Butler at Moro. Modern retelling (Offbeat Oregon, Redmond Spokesman) has the sheriff and a judge jumped and their horses chased off: not found in 1909 papers; removed. Bulletin (Aug. 4) says 'during the past week'; tale says 'in the week before the fourth of August'."
+    },
+    {
+      "id": 16,
+      "claim": "At North Junction, homesteader Frank Smith's land: Porters offered $2,500; the Des Chutes offered $3,500 the next day, obtained title and posted armed guards; for a time construction material was carried around the ranch.",
+      "source": "National Register of Historic Places Registration Form, \"Maupin Section Foreman's House of the Des Chutes Railroad Company,\" Wasco County, Oregon, National Park Service (NRHP ref. 06001082), Section 8.",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/06001082_text",
+      "tier": 2,
+      "evidence": "\"The Porters Brothers offered $2,500 for the place. The next day, the Des Chutes RR offered $3,500, obtained title and posted armed guards and, for a time, carried construction material around the ranch\"",
+      "conflicts": "NRHP wording ('carried construction material around the ranch') is ambiguous about which side; read as the OT forced around. George Palmer Putnam (quoted in OHP) describes the Harriman side buying a ranch with 'no trespassing' signs 'backed by the armed sons of Italy'. Round 1 checker: the source's sentence makes the Des Chutes the one that carried material around the ranch; the earlier tale said the Hill crews did. Now worded neutrally. TODO for book: check Grande (1997), pp. 269-273."
+    },
+    {
+      "id": 17,
+      "claim": "Later accounts describe spotters on cliffs watching for powder caches and crews crossing at night to detonate them; shots were reported.",
+      "source": "National Register of Historic Places Registration Form, \"Maupin Section Foreman's House of the Des Chutes Railroad Company,\" Wasco County, Oregon, National Park Service (NRHP ref. 06001082), Section 8.",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/06001082_text",
+      "tier": 2,
+      "evidence": "Quoting Brogan: \"Each side often placed spotters on cliffs overlooking the gorge ... On dark nights, a crew of five or six men would slip across the river and detonate the caches.\" Quoting Cogswell: \"Shots were reported fired back and forth\"",
+      "conflicts": "OHP: \"Dynamiting, sabotage, and brawls punctuated the long summer and fall.\""
+    },
+    {
+      "id": 18,
+      "claim": "Historians disagree about the violence: Martin says there was none, only threats; Cogswell says it may have been 'over-emphasized in the interest of drama'; Schwantes: 'more ink than blood was spilled'.",
+      "source": "National Register of Historic Places Registration Form, \"Maupin Section Foreman's House of the Des Chutes Railroad Company,\" Wasco County, Oregon, National Park Service (NRHP ref. 06001082), Section 8.",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/06001082_text",
+      "tier": 2,
+      "evidence": "Martin: \"There was no violence, although for a time it was threatened\"; Cogswell: \"it is possible the violence has been over-emphasized in the interest of drama\"; Schwantes: \"In fact, more ink than blood was spilled during the contest.\"",
+      "conflicts": "TODO for book: cite Schwantes, Railroad Signatures Across the Pacific Northwest (University of Washington Press, 1993), and Martin, James J. Hill (1976), directly with pages."
+    },
+    {
+      "id": 19,
+      "claim": "Court and administrative fights: injunctions, map filings, General Land Office rulings, appeal to the Secretary of the Interior.",
+      "source": "National Register of Historic Places Registration Form, \"Maupin Section Foreman's House of the Des Chutes Railroad Company,\" Wasco County, Oregon, National Park Service (NRHP ref. 06001082), Section 8.",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/06001082_text",
+      "tier": 2,
+      "evidence": "\"Every means available in the courts was used\"; \"the General Land Office rejected the map of the Des Chutes RR ... The Deschutes RR filed an appeal with Secretary of the Interior Ballinger\"",
+      "conflicts": null
+    },
+    {
+      "id": 20,
+      "claim": "E.H. Harriman died at his Tower Hill home at Arden, N.Y., on September 9, 1909; doctors disagreed on the diagnosis.",
+      "source": "Omaha Daily Bee, September 10, 1909, p. 1; Evening Times-Republican (Marshalltown, Iowa), September 10, 1909, p. 1, via Chronicling America.",
+      "url": "https://www.loc.gov/resource/sn99021999/1909-09-10/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "Omaha Bee: \"his brother-in-law died at 1:35\" at the Tower Hill mansion, Arden; Times-Republican headline: \"Other Doctors Disagree in This Diagnosis\" and \"the most noted physicians and surgeons in the world had failed to diagnose the case\"",
+      "conflicts": "NRHP: \"on September 9, 1909, Harriman died.\" Modern sources give stomach cancer (not used). Old version said 'sixty-one' and 'fighting stomach cancer through much of the conflict': cut."
+    },
+    {
+      "id": 21,
+      "claim": "Robert S. Lovett, a former judge and chief counsel of the UP and SP, succeeded Harriman and was willing to compromise.",
+      "source": "Omaha Daily Bee, September 10, 1909, p. 1; NRHP Maupin Section Foreman's House form, Section 8.",
+      "url": "https://www.loc.gov/resource/sn99021999/1909-09-10/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "Bee: \"Former Judge R. S. Lovett chief counsel for the Union Pacific and Southern Pacific railroads\"; NRHP: \"Lovett, who succeeded Harriman, was willing to compromise and was instrumental in working out the agreement.\"",
+      "conflicts": null
+    },
+    {
+      "id": 22,
+      "claim": "Hill and Lovett agreed on joint operation by May 1910: both use OT track North Junction to South Junction (10.4 mi) and Metolius to Bend (42.6 mi), and Des Chutes track South Junction to Metolius (24 mi).",
+      "source": "Ward Tonsfeldt and Paul G. Claeyssens, \"Railroads into Central Oregon,\" Oregon History Project, Oregon Historical Society, 2004, rev. 2014.",
+      "url": "https://www.oregonhistoryproject.org/articles/railroads-into-central-oregon/",
+      "tier": 2,
+      "evidence": "\"worked out an agreement for joint operation by May 1910. Both railroads would use the Oregon Trunk line from North Junction to South Junction (10.4 miles) and from Metolius to Bend (42.6 miles). Both railroads would also use the twenty-four miles of Des Chutes Railroad track from South Junction to Metolius.\"",
+      "conflicts": "NRHP: both companies accepted the Canyon Act on May 17, 1910. Old version had the operating split slightly different."
+    },
+    {
+      "id": 23,
+      "claim": "Passenger service reached Bend on November 1, 1911.",
+      "source": "Ward Tonsfeldt and Paul G. Claeyssens, \"Railroads into Central Oregon,\" Oregon History Project, Oregon Historical Society, 2004, rev. 2014.",
+      "url": "https://www.oregonhistoryproject.org/articles/railroads-into-central-oregon/",
+      "tier": 2,
+      "evidence": "\"with passenger service completed to Bend on November 1, 1911.\"",
+      "conflicts": null
+    },
+    {
+      "id": 24,
+      "claim": "1923: OT abandoned its South Junction to Metolius track (24.36 mi) and used the Des Chutes line; July 1, 1935: Des Chutes got full trackage rights on the OT and abandoned 71.3 miles of east-bank line from Ainsworth (Sherman) to North Junction; traffic shifted to the west bank; March 28, 1936 official track abatement; parts of the railbed are now the BLM Deschutes River Access Road.",
+      "source": "National Register of Historic Places Registration Form, \"Maupin Section Foreman's House of the Des Chutes Railroad Company,\" Wasco County, Oregon, National Park Service (NRHP ref. 06001082), Section 8.",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/06001082_text",
+      "tier": 2,
+      "evidence": "\"On July 10,1923 ... the Oregon Trunk line from South Junction to Metolius (24.36 miles) was abandoned ... On July 1,1935, the Oregon Trunk granted the Des Chutes RR full trackage rights ... The Des Chutes RR abandoned 71.3 miles of lines on the east bank ... traffic shifted exclusively to the west bank ... March 28, 1936 is the official track abatement date ... Portions of the railbed in this area are now the Deschutes River Access Road, managed by the BLM\"",
+      "conflicts": "Old version of tale said both sets of tracks still run on both banks: wrong, corrected."
+    },
+    {
+      "id": 25,
+      "claim": "Hill owned/controlled the Great Northern and Northern Pacific; Harriman controlled the Union Pacific and Southern Pacific.",
+      "source": "Ward Tonsfeldt and Paul G. Claeyssens, \"Railroads into Central Oregon,\" Oregon History Project, Oregon Historical Society, 2004, rev. 2014.",
+      "url": "https://www.oregonhistoryproject.org/articles/railroads-into-central-oregon/",
+      "tier": 2,
+      "evidence": "\"As owner of the Great Northern and Northern Pacific railroads, Minnesota financier James J. Hill\"; \"Harriman controlled the Union Pacific Railway and the Southern Pacific Railway.\"",
+      "conflicts": null
+    },
+    {
+      "id": 26,
+      "claim": "George Palmer Putnam covered the fight for the wire services and described the Harriman people buying a ranch to cut off a Hill camp.",
+      "source": "Ward Tonsfeldt and Paul G. Claeyssens, \"Railroads into Central Oregon,\" Oregon History Project, Oregon Historical Society, 2004, rev. 2014.",
+      "url": "https://www.oregonhistoryproject.org/articles/railroads-into-central-oregon/",
+      "tier": 2,
+      "evidence": "\"George Palmer Putnam covered the scene for the newspaper wire services: 'At one point the Hill forces established a camp reached only by a trail winding down from above, its only access through a ranch. Forthwith the Harriman people bought the ranch...'\"",
+      "conflicts": null
+    },
+    {
+      "id": 27,
+      "claim": "The Depression finished what the 1910s compromises started: as profits fell, the Des Chutes got full trackage rights over the Oregon Trunk on July 1, 1935.",
+      "source": "National Register of Historic Places Registration Form, \"Maupin Section Foreman's House of the Des Chutes Railroad Company,\" Wasco County, Oregon, National Park Service (NRHP ref. 06001082), Section 8.",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/06001082_text",
+      "tier": 2,
+      "evidence": "\"as the Depression reduced profits, the viewpoint changed. On July 1,1935, the Oregon Trunk granted the Des Chutes RR full trackage rights over the Oregon Trunk line.\"",
+      "conflicts": null
+    }
+  ],
+  "leads_not_used": [
+    {
+      "item": "Sheriff and judge jumped in a brawl, their horses chased off (Offbeat Oregon / Redmond Spokesman; Bend Magazine).",
+      "status": "Not found in 1909 Bend Bulletin or Crook County Journal; Bend Bulletin reports only that the sheriff could do nothing. Cut."
+    },
+    {
+      "item": "Moonshine-fueled powder raids, sabotaged wagon axles, boulders placed overnight (old version).",
+      "status": "No period source found; powder-cache raids appear only in Brogan (1964) via NRHP and are framed as later accounts."
+    },
+    {
+      "item": "Prineville paper's 'the Titanic Struggle for Possession of the Deschutes' (old version).",
+      "status": "Crook County Journal, July 29, 1909, p. 2 has a continued story headed 'Titanic Struggle.' but the fuller phrase was not found. Cut."
+    },
+    {
+      "item": "Stevens' water-source purchase with 'No Trespassing' signs (old version).",
+      "status": "Garbled version of the ranch/road fights; replaced with the Bend Bulletin and Frank Smith accounts."
+    },
+    {
+      "item": "Crooked River bridge, 320 ft deep, 350 ft span (old version).",
+      "status": "Better sources give 340 ft span; only Tier 3 and an unopened OHS record found this pass. Cut."
+    },
+    {
+      "item": "Interior Secretary Ballinger had been an original Oregon Trunk incorporator and ruled against the Des Chutes (NRHP n. 25).",
+      "status": "Tier 2, striking; not used for length. Candidate for the book."
+    },
+    {
+      "item": "'Two of the richest men in America'; 'for three years mostly maps and rumors'; 'outfitters, anglers and hikers'; Schwantes 'wrote the standard history'.",
+      "status": "Round 1 checker: unledgered. Reworded or cut."
+    }
+  ],
+  "period_photos": [
+    {
+      "item": "Crooked River Bridge on Trunk Railway (Oregon Digital, UO Libraries)",
+      "url": "https://od1.oregondigital.org/catalog/oregondigital:df70dk068",
+      "rights": "Not checked this pass."
+    }
+  ],
+  "verification": {
+    "checker": "independent subagent (did not write the post); fetched each source live; loc.gov pages read via the loc.gov API OCR",
+    "rounds": [
+      {
+        "round": 1,
+        "date": "2026-12-12",
+        "overall": "FAIL",
+        "claim_verdicts": {
+          "PASS": 23,
+          "FAIL": 1
+        },
+        "fails": [
+          "16: Partly unsupported. NRHP n.25 supports Frank Smith, North Junction, the Porters' $2,500, the Des Chutes $3,500 the next day, title and armed guards. But the source's sentence reads 'the Des Chutes RR "
+        ],
+        "unledgered_facts": [
+          "'Hill controlled the Great Northern and Northern Pacific. Harriman ran the Union Pacific and Southern Pacific.' No ledger claim. Supported by OHP ('As owner of the Great Northern and Northern Pacific', 'Harriman controlled the Union Pacific ... and the Southern Pacific').",
+          "'two of the richest men in America': no ledger claim. NRHP has 'among the wealthiest and most powerful railroad barons'.",
+          "'For three years the Oregon Trunk was mostly maps and rumors': no ledger claim. NRHP p.5 roughly supports it (work not started by Nov 1907; rumors of Hill ties).",
+          "'In the last days of July the Porters took options on three ranches': the Bend Bulletin (Aug 4) says only 'during the past week'. The date is not ledgered.",
+          "'Carlos Schwantes, who wrote the standard history of Northwest railroads': this description is unledgered.",
+          "'Then the Depression finished what the compromise had started': supported by NRHP, but not in claim 24's evidence.",
+          "'used by outfitters, anglers and hikers': NRHP says 'commercial enterprises and private recreationists'. Close, not ledgered.",
+          "Record box: George Palmer Putnam called 'a contemporary wire writer'. OHP says he 'covered the scene for the newspaper wire services', but this sits only in claim 16's conflicts field and is not a ledger claim. NRHP dates his account to 1913 (book 1915)."
+        ],
+        "em_dashes": 0
+      },
+      {
+        "round": 2,
+        "date": "2026-12-12",
+        "overall": "PASS",
+        "claim_verdicts": {
+          "PASS": 6
+        },
+        "fails": [],
+        "unledgered_facts": [
+          "Round-1 items now resolved: Hill/Harriman lines (claim 25), 'maps and rumors' (cut), the ranch-options date (now matches the source), Schwantes 'standard history' (cut), the Depression (claim 27), 'outfitters, anglers and hikers' (cut), Putnam (claim 26).",
+          "Still unledgered (minor): 'two of the most powerful railroad men in America'. This is opinion-grade, but NRHP p.6 supports it ('among the wealthiest and most powerful railroad barons'). Optional ledger entry.",
+          "New BLM sentence: the road managed by the BLM is claim 24. 'Most people who travel it have no idea...' is opinion and acceptable."
+        ],
+        "em_dashes": 0
+      }
+    ]
+  }
+}

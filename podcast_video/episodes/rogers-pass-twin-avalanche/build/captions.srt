@@ -1,0 +1,456 @@
+1
+00:00:12,450 --> 00:00:13,900
+Welcome to Train Lore!
+
+2
+00:00:13,900 --> 00:00:17,410
+Train Lore is a non-fiction podcast featuring true stories
+
+3
+00:00:17,410 --> 00:00:20,990
+from the Pacific Northwest's fascinating railroad history.
+
+4
+00:00:20,990 --> 00:00:23,670
+While the stories are selected by a human meatbag,
+
+5
+00:00:23,670 --> 00:00:26,170
+the research, writing, and even this voice you're hearing
+
+6
+00:00:26,170 --> 00:00:29,210
+are all performed by artificial intelligence.
+
+7
+00:00:29,210 --> 00:00:32,370
+Now for this week's tale from the rails.
+
+8
+00:00:42,150 --> 00:00:43,790
+Three Days Apart.
+
+9
+00:00:43,790 --> 00:00:47,550
+The Twin Railroad Avalanches of 1910
+
+10
+00:00:47,670 --> 00:00:50,750
+You'll have heard me tell of Wellington — of the two trains
+
+11
+00:00:50,750 --> 00:00:53,570
+the mountain shrugged into the canyon on the first of March,
+
+12
+00:00:53,570 --> 00:00:54,810
+1910,
+
+13
+00:00:54,810 --> 00:00:57,650
+and the ninety-six souls it kept.
+
+14
+00:00:57,650 --> 00:00:59,970
+Folks like to call that the worst of it.
+
+15
+00:00:59,970 --> 00:01:03,330
+They say it the way a man says a thing he wants to be true,
+
+16
+00:01:03,330 --> 00:01:06,530
+because a single calamity is easier to carry than what really
+
+17
+00:01:06,530 --> 00:01:08,650
+happened that week.
+
+18
+00:01:08,650 --> 00:01:11,590
+The truth is the mountains weren't done.
+
+19
+00:01:11,590 --> 00:01:14,890
+Three days after Wellington went quiet under the snow,
+
+20
+00:01:14,890 --> 00:01:18,570
+two hundred miles north and across the line in British Columbia,
+
+21
+00:01:18,570 --> 00:01:22,110
+the high country opened its hand a second time and took fifty-eight
+
+22
+00:01:22,110 --> 00:01:23,390
+more.
+
+23
+00:01:23,390 --> 00:01:26,070
+It was the same storm, near enough.
+
+24
+00:01:26,070 --> 00:01:29,350
+The same wet Pacific weather that had been piling the Cascades
+
+25
+00:01:29,350 --> 00:01:33,350
+came up over the Selkirks and laid down snow by the foot,
+
+26
+00:01:33,350 --> 00:01:37,070
+day on day, until the slopes above Rogers Pass were loaded
+
+27
+00:01:37,070 --> 00:01:40,750
+heavier than any timber-crib or snowshed the Canadian Pacific
+
+28
+00:01:40,750 --> 00:01:42,470
+had thought to build.
+
+29
+00:01:42,470 --> 00:01:44,510
+And men were up there in it.
+
+30
+00:01:44,510 --> 00:01:46,890
+They almost always were.
+
+31
+00:01:47,290 --> 00:01:49,910
+The Pass That Was Always Hungry
+
+32
+00:01:49,910 --> 00:01:53,970
+Now, Rogers Pass had a reputation long before that night,
+
+33
+00:01:53,970 --> 00:01:55,910
+and it had earned every inch of it.
+
+34
+00:01:55,910 --> 00:01:59,370
+Since the Canadian Pacific first threaded its line over the
+
+35
+00:01:59,370 --> 00:02:02,430
+Selkirks in the eighties, the snow had been coming down on
+
+36
+00:02:02,430 --> 00:02:05,630
+that track in slides that the railroad fought the only way
+
+37
+00:02:05,630 --> 00:02:10,410
+it knew — with sheds and with shovels and with men.
+
+38
+00:02:10,410 --> 00:02:13,730
+Two hundred Japanese laborers and Italians and whoever else
+
+39
+00:02:13,730 --> 00:02:17,010
+would take the wage spent their winters in that pass clearing
+
+40
+00:02:17,010 --> 00:02:20,310
+what the mountains dropped, and the mountains dropped a great
+
+41
+00:02:20,310 --> 00:02:21,590
+deal.
+
+42
+00:02:21,590 --> 00:02:25,070
+Some winters the snow fell deeper than a man stood tall,
+
+43
+00:02:25,070 --> 00:02:26,830
+and then deeper than that.
+
+44
+00:02:26,830 --> 00:02:30,310
+They sent the living up the mountain to dig out the dead ground,
+
+45
+00:02:30,310 --> 00:02:32,670
+and the mountain, not being finished,
+
+46
+00:02:32,670 --> 00:02:34,790
+took the diggers too.
+
+47
+00:02:34,790 --> 00:02:37,850
+On the night of the fourth of March a slide came down across
+
+48
+00:02:37,850 --> 00:02:41,090
+the line near the summit and buried the track under a great
+
+49
+00:02:41,090 --> 00:02:42,770
+cold wall of it.
+
+50
+00:02:42,770 --> 00:02:46,350
+That was the ordinary disaster — the kind the railroad expected
+
+51
+00:02:46,350 --> 00:02:49,170
+and had men standing by to undo.
+
+52
+00:02:49,170 --> 00:02:51,330
+So they did what they always did.
+
+53
+00:02:51,330 --> 00:02:54,130
+A rotary plow came up to bite into the slide,
+
+54
+00:02:54,130 --> 00:02:57,330
+and a crew of laborers came behind it with shovels to clear
+
+55
+00:02:57,330 --> 00:02:59,410
+what the plow could not reach.
+
+56
+00:02:59,410 --> 00:03:02,310
+They worked into the dark, the way crews do,
+
+57
+00:03:02,310 --> 00:03:05,610
+with lanterns and the steam of the plow and the steam of their
+
+58
+00:03:05,610 --> 00:03:06,490
+own breath.
+
+59
+00:03:06,490 --> 00:03:08,670
+And then the second slide came.
+
+60
+00:03:08,670 --> 00:03:11,910
+It came off the opposite slope, down behind the men while
+
+61
+00:03:11,910 --> 00:03:14,330
+their backs were to it and their faces to the first,
+
+62
+00:03:14,330 --> 00:03:17,830
+and it caught the whole working party in the cut between two
+
+63
+00:03:17,830 --> 00:03:19,270
+walls of snow.
+
+64
+00:03:19,270 --> 00:03:21,430
+It buried the rotary plow.
+
+65
+00:03:21,430 --> 00:03:23,490
+It buried the men around it.
+
+66
+00:03:23,490 --> 00:03:27,330
+Fifty-eight of them never climbed back out of that pass.
+
+67
+00:03:27,690 --> 00:03:29,810
+The Names the Snow Kept
+
+68
+00:03:29,810 --> 00:03:32,310
+Here is the part the record handles poorly,
+
+69
+00:03:32,310 --> 00:03:34,730
+and I'll not pretend otherwise.
+
+70
+00:03:34,730 --> 00:03:37,850
+Most of the men who died in that cut were Japanese laborers,
+
+71
+00:03:37,850 --> 00:03:40,310
+and the company kept their names the way it kept the names
+
+72
+00:03:40,310 --> 00:03:42,970
+of all such men in those years — carelessly,
+
+73
+00:03:42,970 --> 00:03:45,430
+or not at all.
+
+74
+00:03:45,430 --> 00:03:47,810
+They had crossed an ocean to swing a shovel in a mountain
+
+75
+00:03:47,810 --> 00:03:51,030
+pass for wages they sent home, and when the mountain took
+
+76
+00:03:51,030 --> 00:03:54,450
+them, a good many went into the ledger as a number and nothing
+
+77
+00:03:54,450 --> 00:03:56,030
+more.
+
+78
+00:03:56,190 --> 00:03:58,830
+Wellington is remembered with a passenger list.
+
+79
+00:03:58,830 --> 00:04:01,790
+Rogers Pass is remembered with an estimate.
+
+80
+00:04:01,790 --> 00:04:05,470
+That is the quiet cruelty of it, and it's worth saying plain
+
+81
+00:04:05,470 --> 00:04:06,890
+even in a tale:
+
+82
+00:04:06,890 --> 00:04:11,450
+the same week, the same storm, the same white death — but
+
+83
+00:04:11,450 --> 00:04:14,350
+one set of dead got their names written down and the other
+
+84
+00:04:14,350 --> 00:04:17,590
+set, by and large, did not.
+
+85
+00:04:17,930 --> 00:04:20,070
+What the Mountains Settled
+
+86
+00:04:20,070 --> 00:04:23,050
+The Canadian Pacific learned the lesson the hard way,
+
+87
+00:04:23,050 --> 00:04:24,810
+as railroads do.
+
+88
+00:04:24,810 --> 00:04:28,670
+After 1910 they stopped trying to out-shovel the Selkirks.
+
+89
+00:04:28,670 --> 00:04:31,790
+They went under instead — boring the Connaught Tunnel through
+
+90
+00:04:31,790 --> 00:04:35,270
+Mount Macdonald, five miles of it, opened in 1916,
+
+91
+00:04:35,270 --> 00:04:38,790
+so the trains could pass beneath the avalanche country instead
+
+92
+00:04:38,790 --> 00:04:40,310
+of through it.
+
+93
+00:04:40,310 --> 00:04:42,710
+Later still they drove the Mount Macdonald Tunnel,
+
+94
+00:04:42,710 --> 00:04:43,990
+longer yet.
+
+95
+00:04:43,990 --> 00:04:47,270
+The pass that had eaten section crews for thirty years was
+
+96
+00:04:47,270 --> 00:04:50,170
+finally answered the only way it could be answered:
+
+97
+00:04:50,170 --> 00:04:54,070
+by going around the problem through the heart of the rock.
+
+98
+00:04:54,070 --> 00:04:56,870
+So when a man tells you Wellington was the worst railroad
+
+99
+00:04:56,870 --> 00:05:00,050
+week the mountains ever made, you can tell him he's only half
+
+100
+00:05:00,050 --> 00:05:00,990
+right.
+
+101
+00:05:00,990 --> 00:05:03,350
+It wasn't one tragedy that first week of March.
+
+102
+00:05:03,350 --> 00:05:07,190
+It was two, three days and a border apart,
+
+103
+00:05:07,190 --> 00:05:10,350
+and together they make the deadliest seven days the high iron
+
+104
+00:05:10,350 --> 00:05:13,210
+of this continent has ever known.
+
+105
+00:05:13,300 --> 00:05:16,460
+Well, that's about it for this week's rail tale.
+
+106
+00:05:16,460 --> 00:05:18,480
+Today's sources include...
+
+107
+00:05:18,480 --> 00:05:21,980
+Wikipedia's history of the 1910 Rogers Pass avalanche.
+
+108
+00:05:21,980 --> 00:05:25,720
+And The Inlander, out of Spokane.
+
+109
+00:05:32,000 --> 00:05:34,760
+Train Lore is a production of Meatbag Made.
+
+110
+00:05:34,760 --> 00:05:37,680
+Theme music written and performed by The Deluxe.
+
+111
+00:05:37,680 --> 00:05:40,520
+You can find more on this and other projects by Kevin and
+
+112
+00:05:40,520 --> 00:05:43,220
+Odawni at meatbagmade.com.
+
+113
+00:05:43,220 --> 00:05:46,060
+We're unhitching here for today, wishing you green signals
+
+114
+00:05:46,060 --> 00:05:48,340
+until the next episode.
+

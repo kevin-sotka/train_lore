@@ -1,0 +1,245 @@
+{
+  "post": "stories/rogers-pass-twin-avalanche.html",
+  "question": "Why is Rogers Pass, which killed 58 men three days after Wellington, remembered as a footnote, and whose names did the record keep?",
+  "researched": "2026-12-12",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "96 people died in the Wellington avalanche on March 1, 1910.",
+      "source": "\"Train disaster at Wellington kills 96 on March 1, 1910,\" HistoryLink.org Essay 5127",
+      "url": "https://www.historylink.org/file/5127",
+      "tier": 3,
+      "evidence": "\"two Great Northern trains and 96 victims were swept down Windy Mountain during the early morning hours of March 1, 1910\" (per search summary of the essay).",
+      "conflicts": "Tier 3 only in this ledger. To be traced to Tier 1/2 in the Wellington ledger (Tale No. 1). Exact number and identity of all victims is uncertain in some accounts."
+    },
+    {
+      "id": 2,
+      "claim": "The Rogers Pass avalanche killed 58 railworkers on March 4, 1910; Parks Canada calls it Canada's worst avalanche accident.",
+      "source": "\"Avalanche control timeline,\" Glacier National Park of Canada, Parks Canada (accessed 2026-12-12).",
+      "url": "https://parks.canada.ca/pn-np/bc/glacier/nature/controle-avalanche-control/timeline",
+      "tier": 2,
+      "evidence": "\"On March 4, 58 railworkers are killed by an avalanche at the summit of Rogers Pass – this is Canada's worst avalanche accident.\"",
+      "conflicts": "Early wire reports: 35 buried (Spokane Press, Mar 5), 62 missing (River Press, Mar 9), 92 dead (Bonners Ferry Herald, Mar 12). JCCA Bulletin: 60 caught, two survived. 58 is the final count used by Parks Canada and the Revelstoke Museum."
+    },
+    {
+      "id": 3,
+      "claim": "March 4, 1910 was the ninth day of a storm cycle; more than two metres of snow had fallen at the summit, half a metre on March 4; the air temperature had risen above freezing.",
+      "source": "Catherine English, \"Overwhelmed: Remembering the March 4, 1910 Avalanche at Rogers Pass,\" Revelstoke Museum & Archives (curator's blog), March 4, 2016.",
+      "url": "http://www.revelstokemuseum.ca/blog/2016/3/4/overwhelmed-remembering-the-march-4-1910-avalanche-at-rogers-pass",
+      "tier": 2,
+      "evidence": "\"March 4, 1910 was the ninth day of a storm cycle in the Pacific Northwest. At the summit of Rogers Pass, more than two metres of snow had fallen – a half meter on March 4th alone. From a daytime high of minus 20 degrees celcius at the start of the cycle, the air temperature at the pass had soared to above freezing.\"",
+      "conflicts": "Tale converts to 'better than six feet' and 'a foot and a half'."
+    },
+    {
+      "id": 4,
+      "claim": "The CPR completed its transcontinental line through Rogers Pass in 1885.",
+      "source": "Parks Canada, Glacier National Park: avalanche control timeline",
+      "url": "https://parks.canada.ca/pn-np/bc/glacier/nature/controle-avalanche-control/timeline",
+      "tier": 2,
+      "evidence": "\"since 1885 when CP completed the transcontinental railway through Rogers Pass\"",
+      "conflicts": "Round 1 checker: the earlier citation (Parks Canada heritage designation page) was misquoted as '1885-86 (Construction)'; that page gives 1885-86 as 'Significant' and 1881-1917 as construction. Re-cited."
+    },
+    {
+      "id": 5,
+      "claim": "The dead were Japanese, English, Irish, Scottish, Swedish, Danish and Polish; foremen, bridgemen, engine crew and laborers.",
+      "source": "Catherine English, \"Overwhelmed: Remembering the March 4, 1910 Avalanche at Rogers Pass,\" Revelstoke Museum & Archives (curator's blog), March 4, 2016.",
+      "url": "http://www.revelstokemuseum.ca/blog/2016/3/4/overwhelmed-remembering-the-march-4-1910-avalanche-at-rogers-pass",
+      "tier": 2,
+      "evidence": "\"they were Japanese, English, Irish, Scottish, Swedish, Danish, and Polish ... They were foremen, bridgemen, engine crew, and labourers.\"",
+      "conflicts": null
+    },
+    {
+      "id": 6,
+      "claim": "Railroad men considered the line immediately east of Rogers Pass about the most dangerous piece of track in the mountain division (pull quote).",
+      "source": "The Spokane Press (Spokane, Wash.), March 5, 1910, p. 2 (continuation of p. 1 story), via Chronicling America, Library of Congress.",
+      "url": "https://www.loc.gov/resource/sn88085947/1910-03-05/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"The portion of the line immediately east of Rogers Pass is admitted by railroad men to be about the most dangerous piece of track in the whole mountain division, and it is therefore protected by snow sheds as far as possible.\" (OCR: 'Is admit ted')",
+      "conflicts": "Tale says 'the next day' (slide near midnight Mar 4; paper Mar 5)."
+    },
+    {
+      "id": 7,
+      "claim": "Late in the afternoon of March 4 an avalanche off Mount Cheops buried the main line at the summit; a Vancouver-bound passenger train waited at Rogers Pass station; a work train came from Revelstoke; a rotary plow cut a trench and men shoveled inside it.",
+      "source": "Catherine English, \"Overwhelmed: Remembering the March 4, 1910 Avalanche at Rogers Pass,\" Revelstoke Museum & Archives (curator's blog), March 4, 2016.",
+      "url": "http://www.revelstokemuseum.ca/blog/2016/3/4/overwhelmed-remembering-the-march-4-1910-avalanche-at-rogers-pass",
+      "tier": 2,
+      "evidence": "\"In the late afternoon of March 4th, an avalanche came down the slopes of Mount Cheops, burying the mainline ... a passenger train bound for Vancouver was forced to wait at the Rogers Pass Station, just east of the avalanche. A work train dispatched from Revelstoke ... The rotary plow slowly churned a deep trench through the dense debris. The men worked within the trench with shovels\"",
+      "conflicts": "JCCA Bulletin: 'Sometime during the day on March 4th.'"
+    },
+    {
+      "id": 8,
+      "claim": "Near midnight a second avalanche came off Mount Avalanche, on the opposite side of the valley, and buried the plow and the men in the trench.",
+      "source": "Catherine English, \"Overwhelmed: Remembering the March 4, 1910 Avalanche at Rogers Pass,\" Revelstoke Museum & Archives (curator's blog), March 4, 2016.",
+      "url": "http://www.revelstokemuseum.ca/blog/2016/3/4/overwhelmed-remembering-the-march-4-1910-avalanche-at-rogers-pass",
+      "tier": 2,
+      "evidence": "\"It was near midnight when the deadly slide hit. It came from the opposite side of the valley, off the slopes of Mount Avalanche. The trench where the men were working became a tomb.\"",
+      "conflicts": "Spokane Press (Mar 5, United Press): 'At 12:30 o'clock this morning'. Wikipedia infobox: 23:30 (Tier 3, not used)."
+    },
+    {
+      "id": 9,
+      "claim": "A rotary snowplow and its crew were buried; the first report counted them as 25 white men and 10 Japanese.",
+      "source": "\"Snowplow Crew Completely Buried,\" The Spokane Press (Spokane, Wash.), March 5, 1910, p. 1 (United Press, Vancouver, B.C., March 5), via Chronicling America, Library of Congress.",
+      "url": "https://www.loc.gov/resource/sn88085947/1910-03-05/ed-2/?sp=1",
+      "tier": 1,
+      "evidence": "\"completely buried a rotary snow plow and a gang of men who were clearing the tracks of a slide which had occurred a few hours before ... buried with its occupants, 25 white men and 10 Japanese\"",
+      "conflicts": "Count was wrong: final toll 58 including 32 Japanese."
+    },
+    {
+      "id": 10,
+      "claim": "The first published list of the missing named only white crewmen: conductor Buckley, engineer Phillips, roadmaster Fraser, fireman Griffith, foreman Anderson and others; no Japanese names.",
+      "source": "\"Snowplow Crew Completely Buried,\" The Spokane Press (Spokane, Wash.), March 5, 1910, p. 1 (United Press, Vancouver, B.C., March 5), via Chronicling America, Library of Congress.",
+      "url": "https://www.loc.gov/resource/sn88085947/1910-03-05/ed-2/?sp=1",
+      "tier": 1,
+      "evidence": "\"Following is a list of the missing ... W. P. Buckley, conductor. W. Phillips, engineer. J. J. Fraser, roadmaster. T. Griffith, fireman. A. Pottruff, engineer. J. McLalland, bridgeman. A. Johnson, foreman. C. Anderson, foreman. F. Wellander, foreman. D. J. McDonald, bridgeman.\"",
+      "conflicts": "Revelstoke Museum's list gives 'Richard Buckley' and 'John Fraser'; initials differ in the wire list."
+    },
+    {
+      "id": 11,
+      "claim": "Thirty-two of the dead were Japanese laborers, contracted to the CPR through the Canada Nippon Supply Company (Nikka Yotatsu Kabushiki Kaisha).",
+      "source": "John Endo Greenaway (ed.), \"March 4, 1910 Rogers Pass Avalanche,\" The Bulletin / Geppo (Japanese Canadian Citizens Association, Vancouver), March 3, 2009.",
+      "url": "https://jccabulletin-geppo.ca/march-4-1910-rogers-pass-avalanche/",
+      "tier": 2,
+      "evidence": "\"Among the dead were 32 Japanese workers ... Thirty two of the crew were Japanese. They were contracted to CPR by the Nikka Yotatsu Kabushiki Kaisha, Canada Nippon Supply Company (C.N.S. Co Ltd).\"",
+      "conflicts": "A 1910 wire report summarized in search results gave 62 dead of whom 37 Japanese (Utah newspaper, not opened: site refused automated fetch). A 2010 Revelstoke Times Review item reportedly said up to five Japanese workers survived. Seattle Star, Mar 7, 1910: of 20 bodies recovered, 8 white and 12 Japanese. Round 1: 'Vancouver labor contractor' dropped (location only implied)."
+    },
+    {
+      "id": 12,
+      "claim": "The Japanese victims' family and given names and home prefectures were printed in Vancouver's Tairiku Nippo (The Continental News) on March 8, 1910; a 2008 translation of that list is at UBC Library Rare Books and Special Collections; the CPR's list gave first initials only.",
+      "source": "John Endo Greenaway (ed.), \"March 4, 1910 Rogers Pass Avalanche,\" The Bulletin / Geppo (Japanese Canadian Citizens Association, Vancouver), March 3, 2009.",
+      "url": "https://jccabulletin-geppo.ca/march-4-1910-rogers-pass-avalanche/",
+      "tier": 2,
+      "evidence": "\"There are three lists of the names. The Revelstoke Museum list from CPR, (first name initials only) the Mountain View Cemetery (some spelling errors) and the one from the UBC Library ... using the information from the March 8, 1910 issue to Tairiku Nippo (The Continental News). It contains the last and first names of the victims and also the Prefecture\"",
+      "conflicts": "TODO for book: see the Tairiku Nippo March 8, 1910 page itself (Tier 1) at UBC."
+    },
+    {
+      "id": 13,
+      "claim": "Bishop Sasaki of the Buddhist Church chanted sutras for the 32 Japanese men before their burial in Mountain View Cemetery, Vancouver.",
+      "source": "Catherine English, \"Overwhelmed: Remembering the March 4, 1910 Avalanche at Rogers Pass,\" Revelstoke Museum & Archives (curator's blog), March 4, 2016.",
+      "url": "http://www.revelstokemuseum.ca/blog/2016/3/4/overwhelmed-remembering-the-march-4-1910-avalanche-at-rogers-pass",
+      "tier": 2,
+      "evidence": "\"notably Vancouver, where Bishop Sasaki of the Buddhist Church chanted sutras for the 32 Japanese men prior to their burial in Mountain View Cemetery in Vancouver.\"",
+      "conflicts": null
+    },
+    {
+      "id": 14,
+      "claim": "In 2008 the burial site of Mannosuke Yamaji had no marker; a request from his family in Japan led to the site being located and marked.",
+      "source": "John Endo Greenaway (ed.), \"March 4, 1910 Rogers Pass Avalanche,\" The Bulletin / Geppo (Japanese Canadian Citizens Association, Vancouver), March 3, 2009.",
+      "url": "https://jccabulletin-geppo.ca/march-4-1910-rogers-pass-avalanche/",
+      "tier": 2,
+      "evidence": "\"A request was received to locate the grave site of Mannosuke Yamaji from someone who had heard rumours of a great uncle having passed away in an avalanche in Rogers Pass ... A visit to the cemetery was made to locate the grave site as there were no grave markers. The site was located and marked\"",
+      "conflicts": null
+    },
+    {
+      "id": 15,
+      "claim": "After the 1910 tragedy the CPR built the 8 km (5-mile) Connaught Tunnel under Mount Macdonald, completed in 1916.",
+      "source": "\"Avalanche control timeline,\" Glacier National Park of Canada, Parks Canada (accessed 2026-12-12).",
+      "url": "https://parks.canada.ca/pn-np/bc/glacier/nature/controle-avalanche-control/timeline",
+      "tier": 2,
+      "evidence": "\"As a result of the 1910 avalanche tragedy and other factors, CP tunnels beneath Rogers Pass and constructs the 8 km-long Connaught Tunnel under Mount Macdonald, completed in 1916.\"",
+      "conflicts": "Opening day given variously as Dec 9, 13 or 16, 1916 (BC Geographical Names, vancouverhistory.ca, Wikipedia). Tale says only 1916. Parks Canada: 'as a result of the 1910 avalanche tragedy and other factors'; tale now says 'in good part' / 'in part'."
+    },
+    {
+      "id": 16,
+      "claim": "Later reports: 600 men digging; 62 missing, 75 per cent white; tracks buried a quarter mile.",
+      "source": "\"Buried Under Snowslide,\" The River Press (Fort Benton, Mont.), March 9, 1910, p. 1 (Winnipeg, March 5), via Chronicling America.",
+      "url": "https://www.loc.gov/resource/sn85053157/1910-03-09/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"Sixty-two workmen, 75 per cent of them whites, and the rest Japanese are missing ... Since noon today 600 men have been digging\"",
+      "conflicts": "Used only in the .record box as an early, wrong count."
+    },
+    {
+      "id": 17,
+      "claim": "Another wire report put the dead at 92 with 11 injured.",
+      "source": "\"Over 92 Railroaders Dead Near Rogers Pass, B.C.,\" Bonners Ferry Herald, March 12, 1910, p. 2 (Winnipeg, March 6), via Chronicling America.",
+      "url": "https://www.loc.gov/resource/sn86091084/1910-03-12/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"Canadian Pacific officials report that 92 met death and that 11 injured were in the hospital\"",
+      "conflicts": "Used only in the .record box as an early, wrong count."
+    },
+    {
+      "id": 18,
+      "claim": "Combined toll: 96 at Wellington plus 58 at Rogers Pass = 154 in four days (March 1-4, 1910).",
+      "source": "Derived from claims 1 and 2",
+      "url": "https://www.historylink.org/file/5127",
+      "tier": 3,
+      "evidence": "96 (HistoryLink) + 58 (Parks Canada).",
+      "conflicts": "Inherits claim 1's Tier-3-only status until the Wellington ledger is built."
+    }
+  ],
+  "leads_not_used": [
+    {
+      "item": "Fireman Billy Lachance as the sole survivor (Wikipedia; Ottawa Citizen 2017 feature).",
+      "status": "Not found in the 1910 newspapers searched; JCCA says two survived and a 2010 report says up to five Japanese survived. Left out of the tale. TODO for book: Revelstoke Mail-Herald, March 1910 (BC Historical Newspapers, UBC)."
+    },
+    {
+      "item": "Mob of 'Slavs and Japanese' tried to lynch a road boss at Glacier, blaming him for night work; CPR said the men volunteered (Tacoma Times and Seattle Star, Mar 7, 1910).",
+      "status": "Tier 1, verified in OCR, but single wire story not corroborated. Listed in sources; not used in the tale's prose."
+    },
+    {
+      "item": "Over 200 people killed by avalanches in the pass since 1885 (Wikipedia).",
+      "status": "Tier 3 only; not used."
+    },
+    {
+      "item": "Mount Macdonald Tunnel (1988), 'longer yet' (old version of tale).",
+      "status": "Only Tier 3 found this pass; line cut."
+    },
+    {
+      "item": "Old version said 'two hundred miles north' and 'two hundred Japanese laborers and Italians'.",
+      "status": "No source; Rogers Pass is closer to 300 miles from Wellington by coordinates. Both cut."
+    },
+    {
+      "item": "Meta description: 'deadliest week the railroads of North America ever knew'; 'seventy-two hours after'.",
+      "status": "Round 1 checker: unsourced / off by about a day. Rewritten."
+    },
+    {
+      "item": "'Behind the men while their backs were to it' (second slide).",
+      "status": "Round 1 checker: not in any source. Cut."
+    }
+  ],
+  "period_photos": [
+    {
+      "item": "Workers recover bodies and clear the tracks, March 5, 1910 (Wikimedia Commons file 'Rogers Pass avalanche disaster 5 March 1910.jpg'; original credited to Revelstoke Museum & Archives / Parks Canada).",
+      "url": "https://commons.wikimedia.org/wiki/File:Rogers_Pass_avalanche_disaster_5_March_1910.jpg",
+      "rights": "Check Commons page and Revelstoke Museum before use; not verified this pass."
+    }
+  ],
+  "verification": {
+    "checker": "independent subagent (did not write the post); fetched each source live; loc.gov pages read via the loc.gov API OCR",
+    "rounds": [
+      {
+        "round": 1,
+        "date": "2026-12-12",
+        "overall": "FAIL",
+        "claim_verdicts": {
+          "PASS": 16,
+          "FAIL": 1
+        },
+        "fails": [
+          "4: The evidence is misquoted. The DFHD page lists Dates: '1881 to 1917 (Construction)', '1885 to 1886 (Significant)', '1911 to 1917 (Significant)'. So 1885-86 is labeled 'Significant', not 'Construction'"
+        ],
+        "unledgered_facts": [
+          "Meta description (outside <article>): 'Seventy-two hours after Wellington' and 'the deadliest week the railroads of North America ever knew'. No source for the superlative. Also, Wellington (early hours of Mar 1) to Rogers Pass (near midnight Mar 4) is closer to 94 hours than 72.",
+          "'behind the men while their backs were to it and their faces to the first': not in any source; this is storytelling inference.",
+          "'a hundred and fifty-four dead in four days': worked out from claims 1 and 2 (96 + 58). Fine, but it carries claim 1's Tier-3-only status.",
+          "'hired out ... through a Vancouver labor contractor': JCCA only implies that the company was in Vancouver (minor).",
+          "'Tairiku Nippo, Vancouver's Japanese newspaper': no ledger evidence names it as a Vancouver paper (minor, and almost certainly true)."
+        ],
+        "em_dashes": 0
+      },
+      {
+        "round": 2,
+        "date": "2026-12-12",
+        "overall": "PASS",
+        "claim_verdicts": {
+          "PASS": 5
+        },
+        "fails": [],
+        "unledgered_facts": [
+          "Round-1 items now resolved: the meta description (now 'Three days after Wellington...', which is fine), the backs-to-the-slide phrase (cut), 'Vancouver labor contractor' (cut), and the 154 total (now claim 18).",
+          "Still unledgered (minor): 'the Tairiku Nippo, the Japanese-language paper in Vancouver'. The record box also says 'Vancouver's Tairiku Nippo'. The JCCA evidence names the paper and date but not its city. Almost certainly true; add a citation if one is handy."
+        ],
+        "em_dashes": 0
+      }
+    ]
+  }
+}

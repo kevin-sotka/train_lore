@@ -1,0 +1,234 @@
+{
+  "post": "stories/deep-creek-massacre.html",
+  "question": "How could as many as 34 men be murdered for their gold in 1887 and no one be held accountable, and how did the story survive at all?",
+  "researched": "2026-12-12",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Hells Canyon is the deepest canyon in North America.",
+      "source": "R. Gregory Nokes, \"'A Most Daring Outrage': Murders at Chinese Massacre Cove, 1887,\" Oregon Historical Quarterly 107, no. 3 (Fall 2006): 326-353; reprinted online by History Cooperative.",
+      "url": "https://historycooperative.org/journal/a-most-daring-outrage-murders-at-chinese-massacre-cove-1887/",
+      "tier": 2,
+      "evidence": "\"HELLS CANYON, KNOWN in 1887 as the Snake River Canyon, is the deepest in North America\"",
+      "conflicts": null
+    },
+    {
+      "id": 2,
+      "claim": "The Chinese miners entered Hells Canyon from Lewiston in October 1886, traveled 65 miles to Deep Creek, and camped in tents or small rock-walled caves at the cliff base; their tools would typically have been rockers and sluices.",
+      "source": "R. Gregory Nokes, \"'A Most Daring Outrage': Murders at Chinese Massacre Cove, 1887,\" Oregon Historical Quarterly 107, no. 3 (Fall 2006): 326-353; reprinted online by History Cooperative.",
+      "url": "https://historycooperative.org/journal/a-most-daring-outrage-murders-at-chinese-massacre-cove-1887/",
+      "tier": 2,
+      "evidence": "\"The Chinese who would die at Deep Creek entered Hells Canyon in October 1886 from Lewiston ... the arduous sixty-five-mile journey to Deep Creek ... sleeping in tents or in small caves, walled up with rocks, dug into the base of the cliff. Their mining tools typically would have been rockers and sluices\"",
+      "conflicts": "Lewiston Teller (June 16, 1887, quoted by Nokes) said 150 miles; Nokes corrects to 65."
+    },
+    {
+      "id": 3,
+      "claim": "The miners' gold was estimated at $4,000 to $5,000.",
+      "source": "R. Gregory Nokes, \"'A Most Daring Outrage': Murders at Chinese Massacre Cove, 1887,\" Oregon Historical Quarterly 107, no. 3 (Fall 2006): 326-353; reprinted online by History Cooperative.",
+      "url": "https://historycooperative.org/journal/a-most-daring-outrage-murders-at-chinese-massacre-cove-1887/",
+      "tier": 2,
+      "evidence": "\"fled with the miners' gold, estimated at between $4,000 and $5,000\"",
+      "conflicts": "Lewiston Teller, June 16, 1887 (quoted by Nokes): 'upwards of $3,000'."
+    },
+    {
+      "id": 4,
+      "claim": "A gang of seven horse thieves from Wallowa County, led by Bruce Evans (then 31), had been stealing horses in Oregon and swimming them across the Snake to sell in Idaho Territory; the youngest, Robert McMillan, was 15.",
+      "source": "R. Gregory Nokes, \"'A Most Daring Outrage': Murders at Chinese Massacre Cove, 1887,\" Oregon Historical Quarterly 107, no. 3 (Fall 2006): 326-353; reprinted online by History Cooperative.",
+      "url": "https://historycooperative.org/journal/a-most-daring-outrage-murders-at-chinese-massacre-cove-1887/",
+      "tier": 2,
+      "evidence": "\"Bruce 'Blue' Evans, J. Titus 'Tighty' Canfield, Frank Vaughan, Robert McMillan, Hezekiah 'Carl' Hughes, Hiram Maynard, and Homer 'Omar' LaRue. Evans was the leader. Then thirty-one, his gang of horse thieves had been stealing horses in Oregon for at least a year, swimming them across the Snake to sell in what was then the Idaho Territory ... McMillan, just fifteen, was the youngest.\"",
+      "conflicts": "Old version said 'a couple of schoolboys': only one 15-year-old documented. Corrected."
+    },
+    {
+      "id": 5,
+      "claim": "The killings began on or about May 25, 1887; some victims were shot from the cliffs, others killed along the river.",
+      "source": "R. Gregory Nokes, \"'A Most Daring Outrage': Murders at Chinese Massacre Cove, 1887,\" Oregon Historical Quarterly 107, no. 3 (Fall 2006): 326-353; reprinted online by History Cooperative.",
+      "url": "https://historycooperative.org/journal/a-most-daring-outrage-murders-at-chinese-massacre-cove-1887/",
+      "tier": 2,
+      "evidence": "\"as many as thirty-four Chinese miners were massacred by a gang of seven horse thieves in one or more attacks in Hells Canyon, beginning on May 25, 1887. Some of the victims were apparently shot down from the cliffs; others were slaughtered by attackers along the river.\" Lee Loi's complaint: \"on or about May 25th 1887\"",
+      "conflicts": "Wikipedia and HISTORY.com give May 27-28 (Tier 3). Old version used May 27-28; tale now says 'about the twenty-fifth'."
+    },
+    {
+      "id": 6,
+      "claim": "One account says the last survivor tried to reach a boat and was run down and killed with rocks; the killers threw the bodies in the river and burned tools and tents.",
+      "source": "R. Gregory Nokes, \"'A Most Daring Outrage': Murders at Chinese Massacre Cove, 1887,\" Oregon Historical Quarterly 107, no. 3 (Fall 2006): 326-353; reprinted online by History Cooperative.",
+      "url": "https://historycooperative.org/journal/a-most-daring-outrage-murders-at-chinese-massacre-cove-1887/",
+      "tier": 2,
+      "evidence": "Nokes quoting Findley (a settler's later history): \"All but one was killed before their ammunition gave out and he started to get into a boat and they had to run after him and finish him off with rocks ... Findley said the killers threw the bodies in the river and burned tools, tents, and other camp supplies.\"",
+      "conflicts": "Later recollection, not a contemporary record; tale says 'one account, set down years later'."
+    },
+    {
+      "id": 7,
+      "claim": "As many as 34 were killed; a juror-era witness referred to 31.",
+      "source": "R. Gregory Nokes, \"'A Most Daring Outrage': Murders at Chinese Massacre Cove, 1887,\" Oregon Historical Quarterly 107, no. 3 (Fall 2006): 326-353; reprinted online by History Cooperative.",
+      "url": "https://historycooperative.org/journal/a-most-daring-outrage-murders-at-chinese-massacre-cove-1887/",
+      "tier": 2,
+      "evidence": "\"as many as thirty-four Chinese miners\"; Craig: \"if they had killed 31 white men\"",
+      "conflicts": "Lewiston Teller first said ten were murdered. NY Sun (July 8, 1887) said 50 to 60 miners in the area."
+    },
+    {
+      "id": 8,
+      "claim": "Bodies were found in the river below the site, between Pittsburg Landing and Penawawa; remains were stabbed or shot; a boat had holes cut in its bottom.",
+      "source": "\"Slaughtering Chinese,\" The Dillon Tribune (Dillon, Mont.), July 15, 1887, p. 1, quoting the Lewiston Teller; \"Murdered Chinese Miners,\" The Sun (New York), July 8, 1887, p. 2.",
+      "url": "https://www.loc.gov/resource/sn85053040/1887-07-15/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "Dillon Tribune: \"the bodies of five dead Chinamen have been found in the Snake between Pittsburg landing and Pen-a-wa-wa ... their boat had holes cut in the bottom\"; Sun: \"Every few days bodies have been discovered lodged in the stream and in most cases the remains were found to have been stabbed or shot\"",
+      "conflicts": null
+    },
+    {
+      "id": 9,
+      "claim": "Whether the bodies were mutilated by the killers or damaged by the river is uncertain.",
+      "source": "R. Gregory Nokes, \"'A Most Daring Outrage': Murders at Chinese Massacre Cove, 1887,\" Oregon Historical Quarterly 107, no. 3 (Fall 2006): 326-353; reprinted online by History Cooperative.",
+      "url": "https://historycooperative.org/journal/a-most-daring-outrage-murders-at-chinese-massacre-cove-1887/",
+      "tier": 2,
+      "evidence": "\"it is reasonable to consider they might instead have been torn apart during their nearly two weeks in the turbulent river.\"",
+      "conflicts": "Old version stated mutilation as fact. Corrected."
+    },
+    {
+      "id": 10,
+      "claim": "The first published account came from a boatload of Chinese miners reaching Lewiston (Lewiston Teller, June 16, 1887); by July papers in the East reported the murders, thought to be by whites robbing the miners of gold dust.",
+      "source": "\"Murdered Chinese Miners,\" The Sun (New York), July 8, 1887, p. 2, via Chronicling America; Nokes (2006) quoting the Lewiston Teller, June 16, 1887.",
+      "url": "https://www.loc.gov/resource/sn83030272/1887-07-08/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "Sun: \"The general impression is that the murders were committed by whites who kill the Chinese and rob them of their gold dust\"; Teller: \"A boatload of Chinamen came down the Snake River on Saturday last and brought the news that another boatload of Chinese had been murdered\"",
+      "conflicts": null
+    },
+    {
+      "id": 11,
+      "claim": "Frank Vaughan turned state's evidence; Evans, Canfield and LaRue fled and were never caught; Evans escaped by drawing a six-shooter on his guard at the privy. The county had no jail; Evans was held under guard in the Fine Hotel and escaped from an outhouse about June 15, 1887.",
+      "source": "R. Gregory Nokes, \"'A Most Daring Outrage': Murders at Chinese Massacre Cove, 1887,\" Oregon Historical Quarterly 107, no. 3 (Fall 2006): 326-353; reprinted online by History Cooperative.",
+      "url": "https://historycooperative.org/journal/a-most-daring-outrage-murders-at-chinese-massacre-cove-1887/",
+      "tier": 2,
+      "evidence": "\"six who were accused of the murders and a seventh who turned state's evidence\"; \"Three others fled and were never apprehended\"; Deputy Humphreys: \"he came to the door presented a six-shooter and told me to take a walk\"; \"Because the county lacked its own jail, Evans was placed under a twenty-four-hour guard on the second floor of the Fine Hotel ... He escaped two weeks later from an outhouse where an accomplice had stashed a gun.\"",
+      "conflicts": "Round 1 checker: old prose said 'jailhouse privy'; corrected."
+    },
+    {
+      "id": 12,
+      "claim": "Maynard, McMillan and Hughes were tried in Wallowa County's first murder trial and found not guilty on September 1, 1888.",
+      "source": "R. Gregory Nokes, \"'A Most Daring Outrage': Murders at Chinese Massacre Cove, 1887,\" Oregon Historical Quarterly 107, no. 3 (Fall 2006): 326-353; reprinted online by History Cooperative.",
+      "url": "https://historycooperative.org/journal/a-most-daring-outrage-murders-at-chinese-massacre-cove-1887/",
+      "tier": 2,
+      "evidence": "Verdict: \"We the jury ... find the said defendants Hiram Maynard, Robert McMillan and Hezekiah Hughes not guilty.\" \"returned its verdict on September 1\"; \"the first murder trial in the newly created Wallowa County\"",
+      "conflicts": "Verdict year 1888 per Nokes' account of the trial; old version said 'September of 1888'."
+    },
+    {
+      "id": 13,
+      "claim": "Pull quote: George Craig, a rancher who attended the trial, quoted in 1967.",
+      "source": "R. Gregory Nokes, \"'A Most Daring Outrage': Murders at Chinese Massacre Cove, 1887,\" Oregon Historical Quarterly 107, no. 3 (Fall 2006): 326-353; reprinted online by History Cooperative.",
+      "url": "https://historycooperative.org/journal/a-most-daring-outrage-murders-at-chinese-massacre-cove-1887/",
+      "tier": 2,
+      "evidence": "\"I guess if they had killed 31 white men, something would have been done about it, but none of the jury knew the Chinamen or cared much about it, so they turned the men loose.\"",
+      "conflicts": "Recollection quoted in 1967; tale calls him 'a rancher who sat through that trial'."
+    },
+    {
+      "id": 14,
+      "claim": "Local newspapers apparently ignored the trial; trial records were missing until 1995, when County Clerk Charlotte McIver found copies of trial documents in an unused safe; Nokes found the official trial record about ten years later in a basement vault. The courthouse safe held copies of a grand jury indictment, depositions by several of the accused, and trial notes.",
+      "source": "R. Gregory Nokes, \"'A Most Daring Outrage': Murders at Chinese Massacre Cove, 1887,\" Oregon Historical Quarterly 107, no. 3 (Fall 2006): 326-353; reprinted online by History Cooperative.",
+      "url": "https://historycooperative.org/journal/a-most-daring-outrage-murders-at-chinese-massacre-cove-1887/",
+      "tier": 2,
+      "evidence": "\"Local newspapers apparently ignored the trial entirely ... The first breakthrough occurred in 1995 when Wallowa County Clerk Charlotte McIver chanced to find a packet of misplaced — or hidden — copies of trial documents in an unused safe ... It took another ten years to locate the official trial record, which I found under volumes of old tax assessor records in a basement storage vault\" ... \"Among them were copies of a grand jury indictment, depositions given by several of the accused, and notes from the trial itself.\" (\"Documents from the courthouse safe\")",
+      "conflicts": null
+    },
+    {
+      "id": 15,
+      "claim": "China's legation sent the State Department the names of ten victims on February 16, 1888, all from Punju district near Canton.",
+      "source": "R. Gregory Nokes, \"'A Most Daring Outrage': Murders at Chinese Massacre Cove, 1887,\" Oregon Historical Quarterly 107, no. 3 (Fall 2006): 326-353; reprinted online by History Cooperative.",
+      "url": "https://historycooperative.org/journal/a-most-daring-outrage-murders-at-chinese-massacre-cove-1887/",
+      "tier": 2,
+      "evidence": "\"A letter sent by the Chinese legation in Washington, D.C., to the State Department on February 16, 1888, gave their names as Chea-po, Chea-Sun, Chea-Yow, Chea-Shun, Chea Cheong, Chea Ling, Chea Chow, Chea Lin Chung, Kong Mun Kow, and Kong Ngan. All ten were from Punju district\"",
+      "conflicts": "TODO for book: House Executive Documents, 2d Sess., 50th Cong., 1888-89, vol. 1, 402 (Tier 1)."
+    },
+    {
+      "id": 16,
+      "claim": "The name Chinese Massacre Cove was approved in 2005 (Oregon Board of Geographic Names, ratified by the U.S. Board).",
+      "source": "R. Gregory Nokes, \"'A Most Daring Outrage': Murders at Chinese Massacre Cove, 1887,\" Oregon Historical Quarterly 107, no. 3 (Fall 2006): 326-353; reprinted online by History Cooperative.",
+      "url": "https://historycooperative.org/journal/a-most-daring-outrage-murders-at-chinese-massacre-cove-1887/",
+      "tier": 2,
+      "evidence": "\"In 2005, however, the Oregon Board of Geographic Names ... approving the name Chinese Massacre Cove ... The decision was ratified in October by the U.S. Board on Geographic Names\"",
+      "conflicts": null
+    },
+    {
+      "id": 17,
+      "claim": "In 2012 a granite memorial was flown in by helicopter; its words, in English, Chinese and Nez Perce, say the site saw the 1887 massacre of as many as 34 Chinese gold miners and no one was held accountable. It was installed on a native rock at the site.",
+      "source": "\"Community members install memorial at Chinese Massacre Cove,\" Northwest Asian Weekly, May 2012.",
+      "url": "https://nwasianweekly.com/2012/05/community-members-install-memorial-at-chinese-massacre-cove",
+      "tier": 2,
+      "evidence": "\"The words on the memorial, 'Chinese Massacre Cove — Site of the 1887 massacre of as many as 34 Chinese gold miner — No one was held accountable,' are written in English, Chinese, and Nez Perce ... a helicopter picked up the memorial from Dug Bar and flew it to the site\"",
+      "conflicts": "Old version said the stone carried ten names: not supported (some reports say names were read at the June 22, 2012 dedication). Corrected."
+    },
+    {
+      "id": 18,
+      "claim": "Thirty-two Japanese laborers died at Rogers Pass in 1910 and their names were published by Vancouver's Japanese paper (cross-reference).",
+      "source": "See ledger/rogers-pass-twin-avalanche.json, claims 11 and 12.",
+      "url": "https://jccabulletin-geppo.ca/march-4-1910-rogers-pass-avalanche/",
+      "tier": 2,
+      "evidence": "\"Among the dead were 32 Japanese workers\"; names from the March 8, 1910 Tairiku Nippo.",
+      "conflicts": null
+    },
+    {
+      "id": 19,
+      "claim": "Deep Creek is on the Oregon side of the Snake in Hells Canyon, on the Oregon-Idaho line; bodies came downriver through June 1887.",
+      "source": "R. Gregory Nokes, \"'A Most Daring Outrage': Murders at Chinese Massacre Cove, 1887,\" Oregon Historical Quarterly 107, no. 3 (Fall 2006): 326-353; reprinted online by History Cooperative.",
+      "url": "https://historycooperative.org/journal/a-most-daring-outrage-murders-at-chinese-massacre-cove-1887/",
+      "tier": 2,
+      "evidence": "Nokes places Deep Creek in Wallowa County, Oregon; first bodies reported June 1887 (Lewiston Teller, June 16, 1887).",
+      "conflicts": null
+    }
+  ],
+  "leads_not_used": [
+    {
+      "item": "'Flour gold the white outfits had passed over' (old version).",
+      "status": "No source found; cut."
+    },
+    {
+      "item": "Plot hatched at a dance at the Imnaha school (Findley, via Nokes).",
+      "status": "Later recollection; not used."
+    },
+    {
+      "item": "Old version said the Rogers Pass dead were 'logged as a number' and Chinese hands built the snowsheds.",
+      "status": "Rogers Pass victims were Japanese and are named; cross-reference corrected."
+    },
+    {
+      "item": "'Opened by Chinese and Japanese hands ... in the snowsheds' (first upgrade draft).",
+      "status": "Round 1 checker: unsourced. Rewritten as a general statement pointing to the Northern Pacific tale."
+    }
+  ],
+  "period_photos": [],
+  "verification": {
+    "checker": "independent subagent (did not write the post); fetched each source live; loc.gov pages read via the loc.gov API OCR",
+    "rounds": [
+      {
+        "round": 1,
+        "date": "2026-12-12",
+        "overall": "FAIL",
+        "claim_verdicts": {
+          "PASS": 18
+        },
+        "fails": [],
+        "unledgered_facts": [
+          "CONTRADICTED BY SOURCE: 'Evans by pulling a six-shooter on his guard at the jailhouse privy.' Nokes says that because the county lacked its own jail, Evans was held under guard on the second floor of the Fine Hotel and escaped from an outhouse. He was being held on a rustling charge, about June 15, 1887. Drop 'jailhouse'.",
+          "'The Pacific Northwest was opened by Chinese and Japanese hands, in the mines and on the grades and in the snowsheds': a general claim with no ledger support. The ledger's own leads_not_used flags 'Chinese hands built the snowsheds' as unsupported.",
+          "The 1995 safe held 'copies of the indictment and the depositions', and it was a 'courthouse safe': Nokes supports both (grand jury indictment, depositions, 'Documents from the courthouse safe'), but no ledger claim covers them. Minor.",
+          "Hells Canyon lies 'between Oregon and Idaho', and Deep Creek is 'on the Oregon side' (record box): supported by Nokes and the OSU Press blurb but not in the ledger. Minor.",
+          "'Through June the bodies came down past Lewiston': the timing is only partly ledgered (Teller June 16 and 30 via Nokes; claim 8 gives no dates). Minor.",
+          "The memorial was 'set on the bank of the Snake': NWAW says 'installed on a native rock' at the site. Close enough, but not ledgered."
+        ],
+        "em_dashes": 0
+      },
+      {
+        "round": 2,
+        "date": "2026-12-12",
+        "overall": "PASS",
+        "claim_verdicts": {
+          "PASS": 3
+        },
+        "fails": [],
+        "unledgered_facts": [
+          "STILL UNLEDGERED (minor): the 1995 safe held 'copies of the indictment and the depositions', and it was an 'old courthouse safe'. Nokes supports both (grand jury indictment, depositions, 'Documents from the courthouse safe'), but claim 14 still says only 'copies of trial documents'. Adding them to claim 14's wording/evidence would close this.",
+          "Framing judgment: 'Chinese and Japanese crews did a great share of the hard building out here (the Northern Pacific's Chinese gangs have a tale of their own)' is acceptable as general framing. It is vague, attributes no number, and points to an existing tale (stories/chinese-workers-northern-pacific.html). Caveat: that tale has no ledger file, so the pointer leads to unledgered material. Low risk."
+        ],
+        "em_dashes": 0
+      }
+    ]
+  }
+}

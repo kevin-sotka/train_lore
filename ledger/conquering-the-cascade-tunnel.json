@@ -1,0 +1,267 @@
+{
+  "post": "stories/conquering-the-cascade-tunnel.html",
+  "question": "What did it take, in 1925 to 1929, to move the railroad underneath the snow that killed Wellington?",
+  "researched": "2026-12-12",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Wellington avalanche, March 1, 1910, killed 96.",
+      "source": "HistoryLink.org Essay 10705 (cites Seattle Times and Oregonian, 1925-1929)",
+      "url": "https://www.historylink.org/file/10705",
+      "tier": 3,
+      "evidence": "\"On March 1, 1910, an avalanche at Wellington destroyed two Great Northern trains and killed 96 people.\"",
+      "conflicts": "Tier 3 only here; to be sourced from period records in the Wellington ledger."
+    },
+    {
+      "id": 2,
+      "claim": "The first Cascade Tunnel (2.63 miles) was built 1897-1900; its west portal was at Wellington.",
+      "source": "HistoryLink.org Essay 10705 (cites Seattle Times and Oregonian, 1925-1929)",
+      "url": "https://www.historylink.org/file/10705",
+      "tier": 3,
+      "evidence": "\"The original Cascade Tunnel, 2.63-miles long, was built by the Great Northern Railway between 1897 and 1900\"; \"Wellington Station (renamed Tye in 1910), at the west portal\"",
+      "conflicts": "Tier 3; ASCE (Tier 2) confirms the first tunnel and 1897-1929 sequence."
+    },
+    {
+      "id": 3,
+      "claim": "A January 22, 1916 avalanche near Corea killed eight; by 1918 snowsheds and tunnels covered six of the nine miles between Wellington and Scenic.",
+      "source": "HistoryLink.org Essay 10705 (cites Seattle Times and Oregonian, 1925-1929)",
+      "url": "https://www.historylink.org/file/10705",
+      "tier": 3,
+      "evidence": "\"On January 22, 1916, an avalanche struck a passenger train near Corea, killing eight people ... By 1918, snow sheds and tunnels covered six miles of the nine miles of rails between Wellington and Scenic.\"",
+      "conflicts": "Tier 3 only (HistoryLink, which cites Seattle Times). Flag for primary confirmation."
+    },
+    {
+      "id": 4,
+      "claim": "The Great Northern announced the project late in 1925 and let the contract to A. Guthrie & Co. of St. Paul; the tunnel ran from Scenic (west) to Berne (east).",
+      "source": "\"Huge Tunnel Project Through Cascades Announced by Great Northern Railway,\" White Bluffs Spokesman, Jan. 1, 1926, p. 3",
+      "url": "https://www.loc.gov/resource/sn87093008/1926-01-01/ed-1/?sp=3",
+      "tier": 1,
+      "evidence": "\"The first announcement was made by President Ralph Budd at Chicago early this month ... The contract has already been let to A. Guthrie & Co., general contractors, of St. Paul. The tunnel will extend from Scenic on the Western slope to Berne on the east side\"",
+      "conflicts": null
+    },
+    {
+      "id": 5,
+      "claim": "Authorized November 26, 1925 (Thanksgiving); tunneling began about a month later; due within three years.",
+      "source": "HistoryLink.org Essay 10705 (cites Seattle Times and Oregonian, 1925-1929)",
+      "url": "https://www.historylink.org/file/10705",
+      "tier": 3,
+      "evidence": "\"authorized the new Cascade tunnel ... on Thanksgiving Day, November 26, 1925. Tunneling operations began 32 days later ... due for completion within three years\"",
+      "conflicts": "Railway Wonders (1935): tunneling began \"two weeks after the undertaking had been approved\". HistoryLink calls Lewis W. Hill 'President'; Ralph Budd was president (White Bluffs 1926). Tale says 'the Great Northern gave the word'."
+    },
+    {
+      "id": 6,
+      "claim": "A 622-foot shaft at Mill Creek, 2.5 miles from the east portal, opened extra working faces; an 8-by-9-foot pioneer tunnel ran parallel with cross-cuts into the main bore.",
+      "source": "\"The Cascade Tunnel,\" Railway Wonders of the World (London: Amalgamated Press, 1935), transcribed",
+      "url": "https://railwaywondersoftheworld.com/cascade-tunnel.html",
+      "tier": 2,
+      "evidence": "\"The construction of the Mill Creek shaft, two and half miles from the east portal\"; \"The pioneer tunnel, 8 ft by 9 ft ... Cross-cuts were hewn from the pioneer tunnel into the path of the approaching main tunnel. This procedure made it possible for the constructors to keep the work going at several faces.\"",
+      "conflicts": "Shaft depth 622 ft from HistoryLink."
+    },
+    {
+      "id": 7,
+      "claim": "Each drilling round took about five hours and advanced eight feet; five rounds a day was excellent; work ran in three shifts around the clock.",
+      "source": "HistoryLink.org Essay 10705 (cites Seattle Times and Oregonian, 1925-1929)",
+      "url": "https://www.historylink.org/file/10705",
+      "tier": 3,
+      "evidence": "\"Each round took about five hours to complete and advanced the tunnel by eight feet. Five rounds in 24 hours was considered excellent progress\"; \"24 hours a day, seven days a week in three shifts\"",
+      "conflicts": "Railway Wonders (Tier 2) confirms 8-ft rounds. Railway Wonders gives about 4.5 hours per round; tale says 'about five'."
+    },
+    {
+      "id": 8,
+      "claim": "Surveys were run in winter through blizzards and the calculations proved 'extremely accurate'.",
+      "source": "\"The Cascade Tunnel,\" Railway Wonders of the World (London: Amalgamated Press, 1935), transcribed",
+      "url": "https://railwaywondersoftheworld.com/cascade-tunnel.html",
+      "tier": 2,
+      "evidence": "\"The surveys were carried out in the heart of winter over a bleak and mountainous district, but, despite blizzards and snowstorms, the calculations proved to be extremely accurate.\"",
+      "conflicts": "Later sources give 9 in. horizontal / 3 in. vertical, or 'a single foot'; unverified, not used. Old version said they 'met dead true'."
+    },
+    {
+      "id": 9,
+      "claim": "The headings broke through on October 20, 1928.",
+      "source": "HistoryLink.org Essay 10705 (cites Seattle Times and Oregonian, 1925-1929)",
+      "url": "https://www.historylink.org/file/10705",
+      "tier": 3,
+      "evidence": "\"by the day of the east-west breakthrough, Saturday, October 20, 1928\"",
+      "conflicts": "Tier 3 only; flag."
+    },
+    {
+      "id": 10,
+      "claim": "On November 8, 1928, two rockfalls inside the tunnel killed four workmen.",
+      "source": "HistoryLink.org Essay 10705 (cites Seattle Times and Oregonian, 1925-1929)",
+      "url": "https://www.historylink.org/file/10705",
+      "tier": 3,
+      "evidence": "\"two rock slides inside the tunnel killed four workmen\" (citing Seattle Times, Nov. 9-13, 1928)",
+      "conflicts": "Tier 3 citing Tier 1; total construction deaths unknown."
+    },
+    {
+      "id": 11,
+      "claim": "The tunnel cost $14 million, part of a roughly $25 million Cascade program; it was 'bored through the mountain straight as a gun barrel'; built by Guthrie.",
+      "source": "\"G. N. Tunnel in Cascade Opens Dec. 28,\" The Kevin Review, Nov. 15, 1928, p. 1, via Chronicling America",
+      "url": "https://www.loc.gov/resource/sn85053343/1928-11-15/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"America's largest railway tunnel, which has been bored eight miles through the Cascade mountains at a cost of $14,000,000\"; \"Improvements in the Cascade mountains costing more than $25,000,000\"",
+      "conflicts": null
+    },
+    {
+      "id": 12,
+      "claim": "The tunnel opened January 12, 1929; the ceremony was broadcast nationwide; President-elect Hoover spoke from his Washington home; it was his first radio address since his election; called the longest tunnel in America.",
+      "source": "Associated Press, Seattle, Jan. 12, in Evening Star (Washington, D.C.), Jan. 13, 1929, p. 2, via Chronicling America",
+      "url": "https://www.loc.gov/resource/sn83045462/1929-01-13/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"With the ceremony broadcast throughout the Nation by a radio hookup ... The bore, the longest in America\"; \"A coast-to-coast radio hook-up carried the voice of President-elect Herbert Hoover, speaking in his home at Washington\"; \"It was the first time the next President had been heard over the radio since his election.\"",
+      "conflicts": "Old version said 'President Herbert Hoover'; he was President-elect. Corrected."
+    },
+    {
+      "id": 13,
+      "claim": "Pull quote from Hoover's address.",
+      "source": "Associated Press, Seattle, Jan. 12, in Evening Star (Washington, D.C.), Jan. 13, 1929, p. 2, via Chronicling America",
+      "url": "https://www.loc.gov/resource/sn83045462/1929-01-13/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"Perhaps only engineers can appreciate the technical skill, the labor, the courage required for such an undertaking.\"",
+      "conflicts": null
+    },
+    {
+      "id": 14,
+      "claim": "The program was called an unprecedented radio arrangement, featured Graham McNamee and Ernestine Schumann-Heink, and was synchronized with the first train, the Oriental Limited.",
+      "source": "The Kevin Review (Kevin, Mont.), Jan. 10, 1929, p. 1, via Chronicling America",
+      "url": "https://www.loc.gov/resource/sn85053343/1929-01-10/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"an unprecendent radio arrangement ... Graham McNamee of broad cast fame ... Madam Ernestine Schumann Heinke ... synchronized with the passing of the First Train Oriental Limited through the tunnel\"",
+      "conflicts": null
+    },
+    {
+      "id": 15,
+      "claim": "The new tunnel is about 500 feet lower than the first.",
+      "source": "HistoryLink.org Essay 10705 (cites Seattle Times and Oregonian, 1925-1929)",
+      "url": "https://www.historylink.org/file/10705",
+      "tier": 3,
+      "evidence": "\"502 feet lower in elevation than the first tunnel\"",
+      "conflicts": "Old version's '1.5 miles south' not found in any source here; cut. The Kevin Review (Nov. 15, 1928) says the new route's summit is '602 feet lower'; likely a print or OCR error, or a different measure. Tale says 'five hundred feet'."
+    },
+    {
+      "id": 16,
+      "claim": "It held the North American record until the 9-mile Mount Macdonald Tunnel under Rogers Pass opened in 1989.",
+      "source": "\"Longest Railroad Tunnel in North America Opens,\" Deseret News, May 5, 1989",
+      "url": "https://www.deseret.com/1989/5/5/18805724/longest-railroad-tunnel-in-north-america-opens",
+      "tier": 2,
+      "evidence": "\"North America's longest rail tunnel, a nine-mile stretch under Glacier National Park, has opened ... The tunnel was inaugurated Thursday\"",
+      "conflicts": "ASCE: 'longest tunnel in the Western Hemisphere from 1929 to 1989'. Revenue trains ran from late 1988. Mount Macdonald's 'longest in the Americas' is disputed (Peru's Cuajone-El Sargento); tale says 'on the continent'."
+    },
+    {
+      "id": 17,
+      "claim": "Rogers Pass avalanche, March 4, 1910, killed 58 (cross-reference).",
+      "source": "Revelstoke Museum & Archives, 'Overwhelmed: Remembering the March 4, 1910 Avalanche at Rogers Pass' (see also ledger/rogers-pass-twin-avalanche.json)",
+      "url": "http://www.revelstokemuseum.ca/blog/2016/3/4/overwhelmed-remembering-the-march-4-1910-avalanche-at-rogers-pass",
+      "tier": 2,
+      "evidence": "Revelstoke Museum list of the dead (58).",
+      "conflicts": null
+    },
+    {
+      "id": 18,
+      "claim": "The original tunnel was abandoned in 1929 and its line is now part of the Forest Service's Iron Goat Trail; the new tunnel is owned by BNSF.",
+      "source": "HistoryLink.org Essay 10705 (cites Seattle Times and Oregonian, 1925-1929)",
+      "url": "https://www.historylink.org/file/10705",
+      "tier": 3,
+      "evidence": "\"The original Cascade Tunnel, abandoned in 1929, is now part of the eight-mile Iron Goat Trail, managed by the U.S. Forest Service\"; \"owned and operated by the Burlington Northern-Santa Fe Railroad\"",
+      "conflicts": "Round 1 checker: Empire Builder not in HistoryLink. Moved to its own claim."
+    },
+    {
+      "id": 19,
+      "claim": "Amtrak's Empire Builder runs between Leavenworth and Everett, i.e. over the Stevens Pass line through the Cascade Tunnel.",
+      "source": "Amtrak, Empire Builder timetable (PDF)",
+      "url": "https://content.amtrak.com/content/timetable/Empire%20Builder.pdf",
+      "tier": 2,
+      "evidence": "Station list includes \"Everett, WA (EVR)\", \"Leavenworth, WA - Icicle Station (LWA)\", \"Wenatchee, WA - Amtrak Station (WEN)\".",
+      "conflicts": "Timetable shows the stations, not the tunnel itself; the Stevens Pass line is the only rail route between Leavenworth and Everett."
+    },
+    {
+      "id": 20,
+      "claim": "The tunnel is 7.8 miles long and was the longest in the Western Hemisphere from 1929 to 1989 (sixty years).",
+      "source": "ASCE Historic Civil Engineering Landmark",
+      "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/stevens-pass-railroad-tunnels",
+      "tier": 2,
+      "evidence": "\"Great Northern built a new 7.8-mile Cascade Tunnel\"; \"The second Cascade Tunnel was the longest tunnel in the Western Hemisphere from 1929 to 1989.\"",
+      "conflicts": null
+    },
+    {
+      "id": 21,
+      "claim": "Hoover spoke from the study of his home in Washington and was not yet President (President-elect).",
+      "source": "Associated Press, in Evening Star, Jan. 13, 1929, p. 2",
+      "url": "https://www.loc.gov/resource/sn83045462/1929-01-13/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"Speaking into a microphone placed in the study of his home on S street the voice of the President-elect described the tunnel.\"",
+      "conflicts": "First draft said 'seven weeks before' the inauguration; cut to avoid an unledgered date."
+    },
+    {
+      "id": 22,
+      "claim": "Bored through granite; the project came about fifteen years after Wellington (1910 to 1925).",
+      "source": "HistoryLink.org Essay 10705",
+      "url": "https://www.historylink.org/file/10705",
+      "tier": 3,
+      "evidence": "\"bored through 7.8 miles of solid granite\"; authorized November 26, 1925.",
+      "conflicts": null
+    }
+  ],
+  "leads_not_used": [
+    {
+      "item": "'Met dead true ... an error you could have hidden behind your hand' (old version).",
+      "status": "Not supported; later figures (9 in./3 in., or 1 ft) unverified. Replaced with the 1935 'extremely accurate'."
+    },
+    {
+      "item": "'1.5 miles south' of the original tunnel (old version).",
+      "status": "No source found; cut."
+    },
+    {
+      "item": "Keeper's invented pull quote ('A mountain is patient...').",
+      "status": "Moved into prose; blockquote is now Hoover's real words."
+    },
+    {
+      "item": "January 1927 water burst flung an 11-ft drill steel 50 ft (Railway Wonders).",
+      "status": "Good detail for the book; not used."
+    }
+  ],
+  "period_photos": [
+    {
+      "item": "Great Northern / Seattle Times photos of the January 12, 1929 dedication",
+      "status": "Not located yet; check UW Special Collections and the Great Northern Railway Historical Society."
+    }
+  ],
+  "verification": {
+    "checker": "independent subagent (did not write the post); fetched each source live; loc.gov pages read via the loc.gov API OCR",
+    "rounds": [
+      {
+        "round": 1,
+        "date": "2026-12-12",
+        "overall": "FAIL",
+        "claim_verdicts": {
+          "PASS": 17,
+          "FAIL": 1
+        },
+        "fails": [
+          "18: Partly supported. HistoryLink (live) supports the 1929 abandonment, the Iron Goat Trail (Forest Service) and BNSF ownership. 'Carries the Empire Builder' is NOT at the cited URL: there is no 'Empire B"
+        ],
+        "unledgered_facts": [
+          "'The Empire Builder still runs through that bore today, same as the freight does': no supporting source (see claim 18).",
+          "Length '7.8 miles' (prose and record box): no ledger claim. The ledger only has 'eight miles' (claim 11). HistoryLink and ASCE both say 7.8, so this is easy to add.",
+          "Hoover spoke 'seven weeks before he'd be sworn in as President': the inauguration date (March 4, 1929) is not ledgered. The arithmetic (51 days) is fine.",
+          "'Hold that crown for sixty years': rests on ASCE ('1929 to 1989'), which appears only in claim 16's conflicts note, not as evidence.",
+          "'Bore clean through the granite' / 'drills hammering granite': the granite is not ledgered. HistoryLink says 'solid granite'. Minor.",
+          "'After fifteen years of thinking on it' (1910 to 1925): storytelling arithmetic. HistoryLink says GN officials decided on a new tunnel in 1921. Minor.",
+          "Hoover spoke 'from his study': supported by the Evening Star text but not in the ledger's evidence. Minor."
+        ],
+        "em_dashes": 0
+      },
+      {
+        "round": 2,
+        "date": "2026-12-12",
+        "overall": "PASS",
+        "claim_verdicts": {
+          "PASS": 8
+        },
+        "fails": [],
+        "unledgered_facts": [],
+        "em_dashes": 0
+      }
+    ]
+  }
+}

@@ -76,6 +76,9 @@ Added for Tale No. 1 (Wellington): `snowgauge` (snow fills a depth gauge, man an
 per person, survivors and the dead grouped as named), `stations` (a generic timeline whose stops come from the
 spec). `datecard` now takes an `eyebrow` and an optional `price`. Most are reusable for other tales; `map` takes
 its route from code today and should move to spec when a second tale needs it.
+Added for Tale No. 2 (Rogers Pass): `cut` (side-on cross-section of a cut between two slopes: the `first` slide
+buries the track, the rotary `plow` and lantern-lit `crew` come up to dig, `dark` brings night, the `second` slide
+comes off the opposite slope and hangs, `bury` covers plow and men, `toll` shows the count).
 Added for Tale No. 3 (Deschutes): `canyon` (a river canyon from above with a railroad on each bank; `west`/`east`
 lay each track north to south as it's named, `stops` put station ticks across, and `split` lights stretches of
 the line by owner, as in the 1910 Hill-Lovett deal). `finale` takes `line.size` for a long closing line.

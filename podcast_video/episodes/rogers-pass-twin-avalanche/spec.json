@@ -1,0 +1,497 @@
+{
+  "show": "Train Lore",
+  "episode": {
+    "number": 2,
+    "title": "Three Days Apart",
+    "subtitle": "The Twin Railroad Avalanches of 1910",
+    "next": "Next: Tale No. 3 · The Deschutes Canyon Railroad War"
+  },
+  "fps": 24,
+  "end_card_seconds": 12,
+  "sources_text": "Well, that's about it for this week's rail tale. Today's sources include... Wikipedia's history of the 1910 Rogers Pass avalanche. And The Inlander, out of Spokane.",
+  "credits": [
+    "Rogers Pass, Glacier House and C.P.R. photographs, 1880s to 1909: William McFarlane Notman and Notman & Son, via Wikimedia Commons, public domain",
+    "Snow shed 14, Rogers Pass, March 5, 1910: Revelstoke Museum & Archives, via Wikimedia Commons, public domain",
+    "Connaught Tunnel, c. 1918, and C.P.R. rotary plow, c. 1928: via Wikimedia Commons, public domain",
+    "Wellington photographs, 1910: Asahel Curtis and Library of Congress, via Wikimedia Commons, public domain",
+    "Theme music written and performed by The Deluxe",
+    "A Meatbag Made production · meatbagmade.com"
+  ],
+  "scenes": [
+    {
+      "type": "showopen",
+      "at": 0,
+      "src": "hero.png",
+      "tagline": "True stories from the Pacific Northwest's railroad history"
+    },
+    {
+      "type": "lower",
+      "layer": "over",
+      "at": "While the stories are selected",
+      "until": "artificial intelligence.",
+      "name": "Picked by a human meatbag",
+      "role": "Research, writing & voice by AI"
+    },
+    {
+      "type": "title",
+      "at": "Now for this week's tale",
+      "src": "hero.png"
+    },
+    {
+      "type": "photo",
+      "at": "You'll have heard me tell of Wellington",
+      "src": "wellington-town.jpg",
+      "credit": "Wellington, Washington, March 10, 1910 · Asahel Curtis",
+      "kb": [
+        [
+          1.0,
+          50,
+          55
+        ],
+        [
+          1.08,
+          40,
+          45
+        ]
+      ]
+    },
+    {
+      "type": "stat",
+      "layer": "over",
+      "at": "and the ninety-six souls it kept",
+      "until": "the worst of it.",
+      "big": "96",
+      "small": "killed at Wellington, Washington, March 1, 1910"
+    },
+    {
+      "type": "photo",
+      "at": "They say it the way a man says",
+      "src": "wellington-wreck.jpg",
+      "credit": "Train wreckage at Wellington, 1910 · Library of Congress",
+      "kb": [
+        [
+          1.0,
+          50,
+          50
+        ],
+        [
+          1.08,
+          55,
+          60
+        ]
+      ]
+    },
+    {
+      "type": "stations",
+      "at": "The truth is the mountains weren't done",
+      "title": "THE FIRST WEEK OF MARCH, 1910",
+      "stops": [
+        {
+          "at": "Three days after Wellington went quiet",
+          "year": "March 1",
+          "label": "Wellington, Washington",
+          "label2": "96 killed"
+        },
+        {
+          "at": "two hundred miles north",
+          "year": "March 4",
+          "label": "Rogers Pass, British Columbia",
+          "label2": "58 killed"
+        }
+      ]
+    },
+    {
+      "type": "photo",
+      "at": "It was the same storm, near enough.",
+      "src": "hermit-range-1880s.jpg",
+      "credit": "The Selkirks above the C.P.R. station at Glacier, 1880s · Notman & Son",
+      "kb": [
+        [
+          1.0,
+          50,
+          60
+        ],
+        [
+          1.1,
+          50,
+          35
+        ]
+      ]
+    },
+    {
+      "type": "photo",
+      "at": "until the slopes above Rogers Pass",
+      "src": "pass-carroll-1887.jpg",
+      "credit": "Rogers Pass and Mount Carroll on the C.P.R., 1887 · William McFarlane Notman",
+      "kb": [
+        [
+          1.0,
+          50,
+          50
+        ],
+        [
+          1.1,
+          62,
+          40
+        ]
+      ]
+    },
+    {
+      "type": "lower",
+      "layer": "over",
+      "at": "until the slopes above Rogers Pass",
+      "until": "had thought to build.",
+      "name": "Rogers Pass",
+      "role": "Selkirk Mountains, British Columbia · Canadian Pacific Railway"
+    },
+    {
+      "type": "photo",
+      "at": "And men were up there in it.",
+      "src": "shed-construction.jpg",
+      "credit": "Building a snow shed on the Canadian Pacific, 1880s · Notman & Son",
+      "kb": [
+        [
+          1.0,
+          50,
+          50
+        ],
+        [
+          1.08,
+          50,
+          40
+        ]
+      ]
+    },
+    {
+      "type": "chapter",
+      "min": 4,
+      "at": "The Pass That Was Always Hungry",
+      "num": "I",
+      "title": "The Pass That Was Always Hungry",
+      "src": "pass-carroll-1887.jpg"
+    },
+    {
+      "type": "photo",
+      "at": "Now, Rogers Pass had a reputation",
+      "src": "glacier-station-1887.jpg",
+      "credit": "Glacier House and the C.P.R. station below Rogers Pass, 1887 · William McFarlane Notman",
+      "kb": [
+        [
+          1.0,
+          50,
+          60
+        ],
+        [
+          1.1,
+          45,
+          70
+        ]
+      ]
+    },
+    {
+      "type": "photo",
+      "at": "Since the Canadian Pacific first threaded its line",
+      "src": "mountain-creek-1889.jpg",
+      "credit": "Mountain Creek bridge on the C.P.R., Selkirk Mountains, 1889 · William McFarlane Notman",
+      "kb": [
+        [
+          1.08,
+          40,
+          50
+        ],
+        [
+          1.0,
+          55,
+          50
+        ]
+      ]
+    },
+    {
+      "type": "photo",
+      "at": "with sheds and with shovels and with men",
+      "src": "shed-construction.jpg",
+      "credit": "Building a snow shed on the Canadian Pacific, 1880s · Notman & Son",
+      "kb": [
+        [
+          1.1,
+          50,
+          30
+        ],
+        [
+          1.0,
+          50,
+          55
+        ]
+      ]
+    },
+    {
+      "type": "stat",
+      "layer": "over",
+      "at": "Two hundred Japanese laborers",
+      "until": "dropped a great deal.",
+      "big": "200",
+      "small": "laborers spent their winters clearing the pass"
+    },
+    {
+      "type": "photo",
+      "at": "Some winters the snow fell deeper",
+      "src": "glacier-house-1909.jpg",
+      "credit": "Glacier House and the Illecillewaet Glacier, 1909 · William McFarlane Notman",
+      "kb": [
+        [
+          1.0,
+          50,
+          50
+        ],
+        [
+          1.1,
+          60,
+          35
+        ]
+      ]
+    },
+    {
+      "type": "quote",
+      "at": "They sent the living up the mountain",
+      "until": "On the night of the fourth",
+      "src": "slide-1910.jpg",
+      "text": "They sent the living up the mountain to dig out the dead ground, and the mountain, not being finished, took the diggers too."
+    },
+    {
+      "type": "datecard",
+      "at": "On the night of the fourth of March",
+      "src": "slide-1910.jpg",
+      "eyebrow": "Rogers Pass, British Columbia · Canadian Pacific Railway",
+      "date": "March 4, 1910",
+      "line": "Night. A slide buries the line near the summit, and a crew goes up to dig it out."
+    },
+    {
+      "type": "cut",
+      "at": "buried the track under a great cold wall",
+      "title": "ROGERS PASS · NIGHT OF MARCH 4, 1910",
+      "first": {
+        "at": "buried the track under a great cold wall"
+      },
+      "plow": {
+        "at": "A rotary plow came up"
+      },
+      "crew": {
+        "at": "and a crew of laborers came behind it"
+      },
+      "dark": {
+        "at": "They worked into the dark"
+      },
+      "second": {
+        "at": "And then the second slide came."
+      },
+      "bury": {
+        "at": "It buried the rotary plow."
+      },
+      "toll": {
+        "at": "Fifty-eight of them never climbed",
+        "big": "58",
+        "small": "men never climbed back out"
+      }
+    },
+    {
+      "type": "chapter",
+      "min": 4,
+      "at": "The Names the Snow Kept",
+      "num": "II",
+      "title": "The Names the Snow Kept",
+      "src": "slide-1910.jpg"
+    },
+    {
+      "type": "photo",
+      "at": "Here is the part the record handles poorly",
+      "src": "slide-1910.jpg",
+      "credit": "Digging out a slide at snow shed 14, Rogers Pass, March 5, 1910 · Revelstoke Museum & Archives",
+      "kb": [
+        [
+          1.0,
+          50,
+          40
+        ],
+        [
+          1.15,
+          45,
+          55
+        ]
+      ]
+    },
+    {
+      "type": "photo",
+      "at": "They had crossed an ocean",
+      "src": "glacier-station-1887.jpg",
+      "credit": "Glacier House and the C.P.R. station below Rogers Pass, 1887 · William McFarlane Notman",
+      "kb": [
+        [
+          1.12,
+          40,
+          80
+        ],
+        [
+          1.0,
+          50,
+          60
+        ]
+      ]
+    },
+    {
+      "type": "quote",
+      "at": "Wellington is remembered with a passenger list.",
+      "until": "That is the quiet cruelty",
+      "src": "wellington-town.jpg",
+      "text": "Wellington is remembered with a passenger list. Rogers Pass is remembered with an estimate."
+    },
+    {
+      "type": "photo",
+      "at": "That is the quiet cruelty of it",
+      "src": "slide-1910.jpg",
+      "credit": "Digging out a slide at snow shed 14, Rogers Pass, March 5, 1910 · Revelstoke Museum & Archives",
+      "kb": [
+        [
+          1.15,
+          50,
+          75
+        ],
+        [
+          1.0,
+          50,
+          50
+        ]
+      ]
+    },
+    {
+      "type": "chapter",
+      "min": 4,
+      "at": "What the Mountains Settled",
+      "num": "III",
+      "title": "What the Mountains Settled",
+      "src": "connaught-west.jpg"
+    },
+    {
+      "type": "photo",
+      "at": "The Canadian Pacific learned the lesson",
+      "src": "rotary-revelstoke.jpg",
+      "credit": "A Canadian Pacific rotary snowplow at Revelstoke, c. 1928 · Canadian Dept. of the Interior",
+      "kb": [
+        [
+          1.0,
+          50,
+          50
+        ],
+        [
+          1.08,
+          70,
+          55
+        ]
+      ]
+    },
+    {
+      "type": "photo",
+      "at": "They went under instead",
+      "src": "connaught-east-1916.jpg",
+      "fallback": "connaught-west.jpg",
+      "fallback_credit": "The Connaught Tunnel, west portal, about 1918 · photographer unknown",
+      "credit": "Eastern entrance to the Connaught Tunnel, 1916 · Bain News Service",
+      "kb": [
+        [
+          1.0,
+          50,
+          50
+        ],
+        [
+          1.1,
+          50,
+          60
+        ]
+      ]
+    },
+    {
+      "type": "stat",
+      "layer": "over",
+      "at": "five miles of it",
+      "until": "instead of through it.",
+      "big": "5 miles",
+      "small": "the Connaught Tunnel, opened 1916"
+    },
+    {
+      "type": "photo",
+      "at": "Later still they drove the Mount Macdonald Tunnel",
+      "src": "connaught-west.jpg",
+      "credit": "The Connaught Tunnel, west portal, about 1918 · photographer unknown",
+      "kb": [
+        [
+          1.0,
+          50,
+          60
+        ],
+        [
+          1.12,
+          50,
+          72
+        ]
+      ]
+    },
+    {
+      "type": "lower",
+      "layer": "over",
+      "at": "the Mount Macdonald Tunnel",
+      "until": "longer yet.",
+      "name": "Mount Macdonald Tunnel",
+      "role": "Opened 1988 · 9.1 miles under the Selkirks"
+    },
+    {
+      "type": "photo",
+      "at": "The pass that had eaten section crews",
+      "src": "pass-carroll-1887.jpg",
+      "credit": "Rogers Pass and Mount Carroll on the C.P.R., 1887 · William McFarlane Notman",
+      "kb": [
+        [
+          1.12,
+          60,
+          35
+        ],
+        [
+          1.0,
+          50,
+          50
+        ]
+      ]
+    },
+    {
+      "type": "finale",
+      "at": "So when a man tells you Wellington",
+      "src": "hero.png",
+      "line": {
+        "at": "It was two, three days and a border apart",
+        "t": "Two tragedies. Three days and a border apart.",
+        "size": 76
+      }
+    },
+    {
+      "type": "sources",
+      "at": "Well, that's about it",
+      "src": "pass-carroll-1887.jpg",
+      "items": [
+        {
+          "at": "Wikipedia's history",
+          "t": "1910 Rogers Pass avalanche",
+          "by": "Wikipedia"
+        },
+        {
+          "at": "And The Inlander",
+          "t": "The Inlander",
+          "by": "Spokane, Washington"
+        }
+      ],
+      "more": "Full source list with the tale at meatbagmade.com"
+    },
+    {
+      "type": "endcard",
+      "at": "Train Lore is a production",
+      "src": "hero.png"
+    }
+  ]
+}
