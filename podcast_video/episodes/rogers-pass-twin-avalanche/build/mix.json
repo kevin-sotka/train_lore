@@ -1,5 +1,5 @@
 {
-  "duration": 357.5,
+  "duration": 437.55,
   "story_offset": 42.15,
   "pieces": {
     "intro": {
@@ -10,23 +10,23 @@
     "story": {
       "file_start": 42.15,
       "start": 42.2,
-      "end": 312.15
+      "end": 382.2
     },
     "sources": {
-      "file_start": 313.3,
-      "start": 313.35,
-      "end": 324.85
+      "file_start": 383.35,
+      "start": 383.4,
+      "end": 404.9
     },
     "outro": {
-      "file_start": 332.0,
-      "start": 332.05,
-      "end": 347.3
+      "file_start": 412.05,
+      "start": 412.1,
+      "end": 427.35
     }
   },
   "music": {
     "intro_fade_start": 39.2,
-    "outro_bed_in": 303.05,
-    "theme_offset_for_outro": 31.9,
-    "end": 357.0
+    "outro_bed_in": 372.21,
+    "theme_offset_for_outro": 21.01,
+    "end": 437.05
   }
 }

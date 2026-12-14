@@ -1,8 +1,8 @@
 [
  {
   "start": 0.0,
-  "end": 2.48,
-  "text": " Well, that's about it for this week's rail tale.",
+  "end": 4.3,
+  "text": " Well, that's about it for this week's rail tale. Today's sources include",
   "words": [
    {
     "w": " Well,",
@@ -48,17 +48,10 @@
     "w": " tale.",
     "s": 2.16,
     "e": 2.48
-   }
-  ]
- },
- {
-  "start": 3.16,
-  "end": 4.34,
-  "text": " Today's sources include",
-  "words": [
+   },
    {
     "w": " Today's",
-    "s": 3.16,
+    "s": 3.18,
     "e": 3.52
    },
    {
@@ -69,91 +62,213 @@
    {
     "w": " include",
     "s": 3.76,
-    "e": 4.34
+    "e": 4.3
    }
   ]
  },
  {
-  "start": 5.180000000000001,
-  "end": 8.68,
-  "text": " Wikipedia's history of the 1910 Rogers Pass Avalanche",
+  "start": 4.88,
+  "end": 10.44,
+  "text": " the Spokane Press and other newspapers of March 1910 from the Library of Congress,",
   "words": [
    {
-    "w": " Wikipedia's",
-    "s": 5.180000000000001,
-    "e": 5.82
+    "w": " the",
+    "s": 4.8100000000000005,
+    "e": 5.16
    },
    {
-    "w": " history",
-    "s": 5.82,
-    "e": 6.16
+    "w": " Spokane",
+    "s": 5.16,
+    "e": 5.44
+   },
+   {
+    "w": " Press",
+    "s": 5.44,
+    "e": 6.04
+   },
+   {
+    "w": " and",
+    "s": 6.04,
+    "e": 6.34
+   },
+   {
+    "w": " other",
+    "s": 6.34,
+    "e": 6.6
+   },
+   {
+    "w": " newspapers",
+    "s": 6.6,
+    "e": 7.08
    },
    {
     "w": " of",
-    "s": 6.16,
-    "e": 6.44
+    "s": 7.08,
+    "e": 7.5
    },
    {
-    "w": " the",
-    "s": 6.44,
-    "e": 6.54
+    "w": " March",
+    "s": 7.5,
+    "e": 7.72
    },
    {
     "w": " 1910",
-    "s": 6.54,
-    "e": 7.26
+    "s": 7.72,
+    "e": 8.58
    },
    {
-    "w": " Rogers",
-    "s": 7.26,
-    "e": 7.74
+    "w": " from",
+    "s": 8.58,
+    "e": 9.2
    },
    {
-    "w": " Pass",
-    "s": 7.74,
-    "e": 8.12
+    "w": " the",
+    "s": 9.2,
+    "e": 9.34
    },
    {
-    "w": " Avalanche",
-    "s": 8.12,
-    "e": 8.68
+    "w": " Library",
+    "s": 9.34,
+    "e": 9.56
+   },
+   {
+    "w": " of",
+    "s": 9.56,
+    "e": 9.94
+   },
+   {
+    "w": " Congress,",
+    "s": 9.94,
+    "e": 10.44
    }
   ]
  },
  {
-  "start": 8.68,
-  "end": 11.22,
-  "text": " and the Inlander out of Spokane.",
+  "start": 11.28,
+  "end": 16.48,
+  "text": " overwhelmed from the Revelstoke Museum and Archives, and the Japanese-Canadian Citizens",
   "words": [
    {
-    "w": " and",
-    "s": 8.68,
-    "e": 9.68
+    "w": " overwhelmed",
+    "s": 11.28,
+    "e": 11.64
+   },
+   {
+    "w": " from",
+    "s": 11.64,
+    "e": 12.46
    },
    {
     "w": " the",
-    "s": 9.68,
-    "e": 9.88
+    "s": 12.46,
+    "e": 12.58
    },
    {
-    "w": " Inlander",
-    "s": 9.88,
-    "e": 10.34
+    "w": " Revelstoke",
+    "s": 12.58,
+    "e": 13.12
    },
    {
-    "w": " out",
-    "s": 10.34,
-    "e": 10.82
+    "w": " Museum",
+    "s": 13.12,
+    "e": 13.54
    },
    {
-    "w": " of",
-    "s": 10.82,
-    "e": 10.98
+    "w": " and",
+    "s": 13.54,
+    "e": 13.72
    },
    {
-    "w": " Spokane.",
-    "s": 10.98,
-    "e": 11.22
+    "w": " Archives,",
+    "s": 13.72,
+    "e": 14.18
+   },
+   {
+    "w": " and",
+    "s": 14.8,
+    "e": 14.94
+   },
+   {
+    "w": " the",
+    "s": 14.94,
+    "e": 15.08
+   },
+   {
+    "w": " Japanese",
+    "s": 15.08,
+    "e": 15.56
+   },
+   {
+    "w": "-Canadian",
+    "s": 15.56,
+    "e": 16.06
+   },
+   {
+    "w": " Citizens",
+    "s": 16.06,
+    "e": 16.48
+   }
+  ]
+ },
+ {
+  "start": 16.48,
+  "end": 21.26,
+  "text": " Association Bulletin on the 32 Japanese workers lost at Rogers Pass.",
+  "words": [
+   {
+    "w": " Association",
+    "s": 16.48,
+    "e": 17.18
+   },
+   {
+    "w": " Bulletin",
+    "s": 17.18,
+    "e": 17.74
+   },
+   {
+    "w": " on",
+    "s": 17.74,
+    "e": 18.26
+   },
+   {
+    "w": " the",
+    "s": 18.26,
+    "e": 18.4
+   },
+   {
+    "w": " 32",
+    "s": 18.4,
+    "e": 18.9
+   },
+   {
+    "w": " Japanese",
+    "s": 18.9,
+    "e": 19.38
+   },
+   {
+    "w": " workers",
+    "s": 19.38,
+    "e": 19.9
+   },
+   {
+    "w": " lost",
+    "s": 19.9,
+    "e": 20.3
+   },
+   {
+    "w": " at",
+    "s": 20.3,
+    "e": 20.58
+   },
+   {
+    "w": " Rogers",
+    "s": 20.58,
+    "e": 20.92
+   },
+   {
+    "w": " Pass.",
+    "s": 20.92,
+    "e": 21.26
    }
   ]
  }
