@@ -121,7 +121,7 @@ slug: `the-switchback-era`
   > hard to gain height. Tabletop miniature look, shallow depth of field, slightly
   > oversaturated, visible scenery texture. 3:2 landscape.
 
-## Tale No. 31 — Two Trains, One Track: The Wreck That Invented Modern Management (1841)
+## Tale No. 31 — Two Trains, One Track: The Wreck Some Call the Birth of Modern Management (1841)
 slug: `two-trains-one-track`
 
 - [ ] **hero** → `two-trains-one-track-hero.png` (png)
@@ -147,7 +147,7 @@ slug: `columbia-gorge-two-railroads`
   > empires racing along one river. Tabletop miniature look, shallow depth of field, slightly
   > oversaturated, visible scenery texture. 3:2 landscape.
 
-## Tale No. 10 — The One-Eyed Empire Builder: James J. Hill and the Railroad That Never Went Broke (1893)
+## Tale No. 10 — The One-Eyed Empire Builder: James J. Hill and the Railroad That Rode Out 1893 (1893)
 slug: `james-j-hill-empire-builder`
 
 - [ ] **hero** → `james-j-hill-empire-builder-hero.png` (png)
@@ -208,7 +208,7 @@ slug: `great-northern-strike-1894`
   > field, slightly oversaturated, visible scenery texture. 3:2 landscape.
 
 
-## Tale No. 14 — The Builders History Forgot: Chinese Workers of the Northern Pacific (1883)
+## Tale No. 14 — The Builders the Guest List Left Out (1883)
 slug: `chinese-workers-northern-pacific`
 
 - [ ] **hero** → `chinese-workers-northern-pacific-hero.png` (png)
@@ -224,7 +224,7 @@ slug: `chinese-workers-northern-pacific`
   > slightly oversaturated, visible scenery texture. 3:2 landscape.
 
 
-## Tale No. 15 — The Night They Drove Out Chinatown: Seattle's 1886 Anti-Chinese Riots (1886)
+## Tale No. 15 — The Week Seattle Drove Out Its Chinese Neighbors (1886)
 slug: `night-they-drove-out-chinatown`
 
 - [ ] **hero** → `night-they-drove-out-chinatown-hero.png` (png)
@@ -238,7 +238,7 @@ slug: `night-they-drove-out-chinatown`
   > forest of ship masts behind. Tabletop miniature look, shallow depth of field, slightly
   > oversaturated, visible scenery texture. 3:2 landscape.
 
-## Tale No. 16 — When the Railroad Came for Yakama Land: Broken Treaties and the Birth of Two Cities (1884)
+## Tale No. 16 — Yakama Land, Yakima City, and the Depot Four Miles North (1884)
 slug: `yakama-land-two-cities`
 
 - [ ] **hero** → `yakama-land-two-cities-hero.png` (png)
@@ -253,7 +253,7 @@ slug: `yakama-land-two-cities`
   > look, shallow depth of field, slightly oversaturated, visible scenery texture. 3:2
   > landscape.
 
-## Tale No. 17 — The City of Destiny vs. The Emerald City: How a Telegram Changed Northwest History (1873)
+## Tale No. 17 — Seattle, Tacoma, and the 1873 Wire That Named Commencement Bay (1873)
 slug: `city-of-destiny-vs-emerald-city`
 
 - [ ] **hero** → `city-of-destiny-vs-emerald-city-hero.png` (png)
@@ -268,7 +268,7 @@ slug: `city-of-destiny-vs-emerald-city`
   > paper. Tabletop miniature look, shallow depth of field, slightly oversaturated, visible
   > scenery texture. 3:2 landscape.
 
-## Tale No. 18 — Hillyard: The Railroad Town Built by an Empire Builder (1892)
+## Tale No. 18 — Hillyard: The Railroad Town That Wore Jim Hill's Name (1892)
 slug: `hillyard-hills-yard`
 
 - [ ] **hero** → `hillyard-hills-yard-hero.png` (png)
@@ -280,7 +280,7 @@ slug: `hillyard-hills-yard`
   > the foreground, distant pines and a dusky sky. Tabletop miniature look, shallow depth of
   > field, slightly oversaturated, visible scenery texture. 3:2 landscape.
 
-## Tale No. 19 — Cathedral of Steam: King Street Station's $55 Million Resurrection (1906)
+## Tale No. 19 — Cathedral of Steam: King Street Station and the Ceiling That Came Back (1906)
 slug: `cathedral-of-steam-king-street-station`
 
 - [ ] **hero** → `cathedral-of-steam-king-street-station-hero.png` (png)
@@ -303,7 +303,7 @@ slug: `portland-union-station-go-by-train`
   > street and evergreen hills in the haze. Tabletop miniature look, shallow depth of field,
   > slightly oversaturated, visible scenery texture. 3:2 landscape.
 
-## Tale No. 21 — The Empire Builder: How One Man's Vision Created America's Most Enduring Train (1929)
+## Tale No. 21 — The Empire Builder: The Train That Carried a Dead Man's Nickname into the Amtrak Age (1929)
 slug: `empire-builder-americas-enduring-train`
 
 - [ ] **hero** → `empire-builder-americas-enduring-train-hero.png` (png)

@@ -1,0 +1,290 @@
+{
+  "post": "stories/city-of-destiny-vs-emerald-city.html",
+  "question": "What did the 1873 wire say, how did Seattle respond, and how did the Seattle and Tacoma railroad rivalry actually play out by 1906?",
+  "researched": "2026-12-15",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "The Puget Sound Dispatch of Thursday, July 17, 1873 printed a Kalama dispatch dated July 14, 1873 reading 'We have located terminus on Commencement Bay,' signed R. D. Rice and J. C. Ainsworth, Commissioners, under the headline 'The Land Ring Triumphant.'",
+      "source": "Puget Sound Dispatch (Seattle), July 17, 1873, p. 2",
+      "url": "https://www.loc.gov/resource/sn84022793/1873-07-17/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"The Land Ring Triumphant. The following dispatch was received here at 2 o'clock to-day: KALAMA, July 14, 1873. We have located terminus on Commencement Bay. R. D. Rice, J. C. Ainsworth, Commissioners.\" (OCR cleaned: the commissioners' names read 'R. D. 11101-2' and 'J. C. Arsnvort'ra' in the scan.)",
+      "conflicts": "The paper says the dispatch 'was received here at 2 o'clock to-day' while the dispatch is dated July 14 and the paper July 17; Bagley dates its receipt July 14. Wording differs slightly from Bagley's ('the terminus')."
+    },
+    {
+      "id": 2,
+      "claim": "Bagley says that on July 14, 1873, Arthur A. Denny received a telegram from Kalama signed by Rice and Ainsworth, commissioners: 'We have located the terminus on Commencement Bay.'",
+      "source": "Clarence B. Bagley, History of Seattle (1916), vol. 1, pp. 244-245",
+      "url": "https://archive.org/details/historyofseattle01bagl",
+      "tier": 2,
+      "evidence": "\"For a year the matter dragged along, until on July 14, 1873, Arthur A. Denny received a momentous telegram. It read: 'Kalama, July 14, 1873. A. A. Denny, Seattle: We have located the terminus on Commencement Bay. R. D. Rice, J. C. Ainsworth, Commissioners.'\" (OCR cleaned.)",
+      "conflicts": "Bagley wrote in 1916 as a participant in Seattle's early history, not from a document; but the telegram text matches the 1873 newspaper."
+    },
+    {
+      "id": 3,
+      "claim": "In the summer of 1872 a committee of the railroad's directors cruised Puget Sound for a week on the steamer North Pacific taking bids; the list was narrowed to Seattle, Tacoma and Mukilteo; Seattle offered 7,500 town lots, 3,000 acres, $50,000 in cash, $200,000 in bonds and the use of a considerable part of the waterfront.",
+      "source": "Bagley, History of Seattle, vol. 1, p. 244",
+      "url": "https://archive.org/details/historyofseattle01bagl",
+      "tier": 2,
+      "evidence": "\"In the summer of 1872 a committee of directors of the road visited Puget Sound... Seattle offering 7,500 town lots, 3,000 acres of land, $50,000 in cash, $200,000 in bonds and the use of a considerable portion of the water front for terminal tracks and depot purposes... The committee cruised around the Sound for a week on the steamer North Pacific... reduced the list of contenders to three, Seattle, Tacoma and Mukilteo.\" (OCR cleaned.)",
+      "conflicts": "HistoryLink essay 922 repeats the same figures. No contemporary primary record of the offer's terms was found; the Dispatch of July 24, 1873 gives a different total (claim 4)."
+    },
+    {
+      "id": 4,
+      "claim": "The Dispatch of July 24, 1873 said Seattle had pledged, in cash, lands and real property values, the sum of $717,000; a large meeting at the Pavilion on Thursday evening (July 17) adopted a plan to incorporate a company to build a railroad to the Columbia River to connect with the Walla Walla and Wallula railroad; the capital stock was fixed at $10,000,000 in 10,000 shares of $100.",
+      "source": "Puget Sound Dispatch, July 24, 1873, p. 1, 'Seattle's Opportunity'",
+      "url": "https://www.loc.gov/resource/sn84022793/1873-07-24/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"The largest and most earnest meeting of citizens ever assembled in this town, convened at the Pavilion on Thursday evening to consider the situation of Seattle in view of the fact that the terminus Railroad had been located at Tacoma, after this town had been invited by the locating Commissioners to propose terms... and had pledged in cash, lands and real property values, the sum of $717,000 for that purpose... a railroad from this city to the Columbia river to connect with the Walla Walla and Wallula railroad now in the course of construction... The capital stock of the Company was fixed at $10,000,000, divided into 10,000 shares of $100 each.\" (OCR cleaned.)",
+      "conflicts": "The two accounts of Seattle's bid ($717,000 pledged in values; Bagley's lots, acres, cash and bonds) differ, and I cannot tell whether they describe one offer or two made a year apart; the page says so. 'Thursday evening' is not dated in the paper; July 17 is an inference from the issue date. The paper's board-of-trustees count is garbled in the scan (thirteen members, a list of seven names) and the page does not use it; Bagley's list of nine trustees is used instead."
+    },
+    {
+      "id": 5,
+      "claim": "Seattle's weekly paper called the dispatch 'the miserable farce' ending, accused the commissioners of acting for a 'land ring' and compared it to the Credit Mobilier.",
+      "source": "Puget Sound Dispatch, July 17, 1873, p. 2",
+      "url": "https://www.loc.gov/resource/sn84022793/1873-07-17/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"This ends the miserable farce played upon the people of Seattle and all others who confided in the honesty of the Commissioners, under the false pretence that the Northern Pacific Railroad Co. was not owned, controlled and run exclusively in the interest of the land ring, a combination more corrupt and more false to the trust reposed in them for the public benefit than the Credit Mobilier of infamous notoriety.\" (OCR cleaned.)",
+      "conflicts": "Editorial opinion from a partisan Seattle paper; the page uses it to show Seattle's temper, not as proof of any act by the commissioners."
+    },
+    {
+      "id": 6,
+      "claim": "HistoryLink says a crowd gathered at Yesler Mill to hear Arthur Denny read the telegram; Bagley says only that Denny received it.",
+      "source": "HistoryLink.org essay 922; Bagley (claim 2)",
+      "url": "https://historylink.org/File/922",
+      "tier": 3,
+      "evidence": "HistoryLink: \"an expectant crowd gathers at Yesler Mill in Seattle to hear Arthur Denny read a telegram... Denny opens the telegram and reads, 'We have located the terminus on Commencement Bay.'\" Bagley: \"Arthur A. Denny received a momentous telegram... Picture, if you can, the little town clustered around Yesler's mill; one day strong in the conviction that its future was assured... the next cast down by the news.\"",
+      "conflicts": "Neither the Dispatch nor Bagley describes a reading aloud. The page tells it as tradition; the old page told it as fact."
+    },
+    {
+      "id": 7,
+      "claim": "HistoryLink says Rice and Ainsworth chose Tacoma because it was closer to the Columbia and required the least track, and delayed the announcement until they secretly bought as much land at Commencement Bay as they could, some distance from McCarver's Tacoma City; the railroad called its settlement New Tacoma.",
+      "source": "HistoryLink.org essay 922",
+      "url": "https://historylink.org/File/922",
+      "tier": 3,
+      "evidence": "\"Ainsworth and Rice, charged with locating the terminus, decided on Tacoma, because it was closer to the Columbia River and required the least amount of track to be laid. They delayed making the announcement until they secretly purchased as much of the land at Commencement Bay as they could, some distance from McCarver's Tacoma City. The Northern Pacific called its settlement New Tacoma.\"",
+      "conflicts": "Tier 3; HistoryLink cites later histories (Morgan, Snowden, Bagley 1929). No primary record of the purchases was found; the page states it as a charge with its source. The Dispatch makes a 'land ring' charge in editorial form (claim 5)."
+    },
+    {
+      "id": 8,
+      "claim": "Morton McCarver (1807-1875) platted 'Tacoma City' in 1868; the Northern Pacific built its depot two miles south of Tacoma City and called it New Tacoma.",
+      "source": "HistoryLink.org essay 5055 (Tacoma thumbnail); King Street Station essay (claim 17)",
+      "url": "https://www.historylink.org/file/5055",
+      "tier": 3,
+      "evidence": "\"It took the arrival in 1868 of developer ('boomer' in the lexicon of the time) Morton McCarver (1807-1875) to start things rolling. Carr sold most of his claim to McCarver, who platted 'Tacoma City.'\"",
+      "conflicts": "HistoryLink's essay 922 calls him 'Matthew McCarver'; the Tacoma thumbnail essay says Morton. The old page said Matthew. The depot sentence in HistoryLink 5055 is: 'The company built its depot on a spot two miles south of Tacoma City and dubbed it New Tacoma.'"
+    },
+    {
+      "id": 9,
+      "claim": "The nickname 'City of Destiny' is often credited to George Francis Train, who visited Tacoma in 1869 and popularized the slogan in a column; the old page's claim that Tacoma took it 'from that day on' (July 1873) has no support.",
+      "source": "KNKX, 'Why one eccentric man named Tacoma the City of Destiny' (2016)",
+      "url": "https://www.knkx.org/other-news/2016-04-23/why-one-eccentric-man-named-tacoma-the-city-of-destiny",
+      "tier": 2,
+      "evidence": "\"George Francis Train is often credited with naming Tacoma the 'City of Destiny.' At the very least, he popularized the slogan, using it over and over in his bombastic syndicated newspaper column.\" (HistoryLink 5055 also says 'George Francis Train came up with \"City of Destiny\" to promote the city.')",
+      "conflicts": "KNKX says 'often credited'; HistoryLink says he 'came up with' it. The page states the Train credit only in the record box, as 'often credited'. The 1869 visit date is from my research notes and is not used on the page."
+    },
+    {
+      "id": 10,
+      "claim": "The Dispatch of July 24, 1873 ran two separate pieces signed T. H. The first urged the town to put its faith and money in the new railroad and 'let the Will-o-the-wisp of a Land Ring terminus dance about the swamps wherever it will'; the second, headed 'No Mongolians,' urged that the Seattle and Walla Walla employ only American or European labor so money would not be 'shipped off to Hong Kong.'",
+      "source": "Puget Sound Dispatch, July 24, 1873, p. 2",
+      "url": "https://www.loc.gov/resource/sn84022793/1873-07-24/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"Put your faith and your money in it, and let the Will-o-the-wisp of a Land Ring terminus dance about the swamps wherever it will. T. H.\" \"No Mongolians. It is to be hoped that the management of the Seattle and Walla Walla Railroad Company will from the very start adopt the rule of employing only American or European labor in the construction of the road... the money will get into circulation and will be kept in circulation at home, and not be hoarded away and finally shipped off to Hong Kong.\" (OCR cleaned.)",
+      "conflicts": "Two separate reader pieces, not editorials; the paper's own view is not shown. The period term 'Mongolians' appears in the letter's heading; the page does not repeat it."
+    },
+    {
+      "id": 11,
+      "claim": "Bagley lists the trustees of the Seattle & Walla Walla Railroad & Transportation Company: A. A. Denny, John Collins, Franklin Matthias, Angus Mackintosh, H. L. Yesler, James McNaught, J. J. McGilvra, Dexter Horton and J. M. Colman.",
+      "source": "Bagley, History of Seattle, vol. 1, p. 245",
+      "url": "https://archive.org/details/historyofseattle01bagl",
+      "tier": 2,
+      "evidence": "\"A company was organized, the Seattle & Walla Walla Railroad & Transportation Company, and the stock rapidly subscribed. The trustees of the company were A. A. Denny, John Collins, Franklin Matthias, Angus Mackintosh, H. L. Yesler, James McNaught, J. J. McGilvra, Dexter Horton and J. M. Colman.\" (OCR cleaned.)",
+      "conflicts": "The old page named only Denny, Yesler and Horton. HistoryLink 922 gives the same nine names."
+    },
+    {
+      "id": 12,
+      "claim": "On May 1, 1874 the entire population of Seattle went to Steele's Landing on the Duwamish and began grading by hand; the men and boys worked all day, women served a noon meal, and each man agreed to give one day a week until the road topped the mountains.",
+      "source": "Bagley, History of Seattle, vol. 1, p. 245",
+      "url": "https://archive.org/details/historyofseattle01bagl",
+      "tier": 2,
+      "evidence": "\"...they decided to do the work themselves, and wrote May 1, 1874, in large letters into the history of Seattle. On that day the entire population of Seattle moved to Steele's Landing on the Duwamish River and with its own hands commenced to build the road. All day the men and boys worked, encouraged at noon with a tremendous meal prepared and served by the women... each man giving one day a week until the road topped the mountain and dropped down on the other side.\" (OCR cleaned.)",
+      "conflicts": "Bagley wrote in 1916 and tells it as a communal story; no 1874 newspaper account was found. 'Entire population' is his phrase and is not literal; HistoryLink 1686 says 'Much of the town turned out on May 1, 1874... Almost all able-bodied men volunteered.' Bagley also says 'Voluntary work was kept up in a desultory manner,' and the road was then built through arrangements and contractors (claim 13)."
+    },
+    {
+      "id": 13,
+      "claim": "In 1875 five miles of the road were completed to the Renton coal mines; early in 1876 James M. Colman was asked to take charge and got fifteen miles operating at a profit; the extension to Newcastle came under him; one of the contractors who helped build the road was Chin Gee Hee, who was popular with all who knew him.",
+      "source": "Bagley, History of Seattle, vol. 1, pp. 246-247",
+      "url": "https://archive.org/details/historyofseattle01bagl",
+      "tier": 2,
+      "evidence": "\"In 1875 arrangements were made with Messrs. Renton and Talbot by which a section of five miles of the road was completed from Steele's Landing on the Duwamish to their coal mines at Renton... Early in 1876 his fellow directors asked him to take charge... Mr. Colman did not rest until he had fifteen miles of the road operating at a profit... One of the contractors who helped construct the road was Chin Gee Hee, a Chinaman, who was popular with all those who knew him... the next extension to the mines at Newcastle was made under the energetic supervision of Mr. Colman.\" (OCR cleaned; period term omitted in the page.)",
+      "conflicts": "HistoryLink 1686 captions a photograph 'First trip of Seattle & Walla Walla Railroad, March 7, 1877' and says the line was pushed five miles to the Renton mines; Bagley dates the Renton arrangement to 1875. The page says only that Bagley dates it to 1875. The page says 'five miles... by arrangement in 1875' as Bagley has it. HistoryLink 23547 (see the Chinese-workers tale's ledger) says Chin Gee Hee became a contractor on the Seattle & Walla Walla after Colman reorganized it in 1876."
+    },
+    {
+      "id": 14,
+      "claim": "The railroad never got near Walla Walla; Villard's Oregon Improvement Company acquired the Seattle & Walla Walla and its holdings; Bagley gives the price as $250,000, and HistoryLink dates the acquisition to 1880 and says it became the Columbia & Puget Sound.",
+      "source": "Bagley, History of Seattle, vol. 1, p. 247; HistoryLink.org essay 1686",
+      "url": "https://www.historylink.org/file/1686",
+      "tier": 3,
+      "evidence": "Bagley: \"His action, though, in acquiring the Seattle & Walla Walla Railroad and all its holdings through his Oregon Improvement Company gave Seattle great hope and plunged Tacoma into corresponding despair. The price paid for the road was $250,000.\" HistoryLink 1686: the road was reorganized as the Columbia & Puget Sound after the 1880 sale.",
+      "conflicts": "Bagley places the sale after Villard's 1881 NP presidency and 1883 visit in his narrative but gives no date; HistoryLink says 1880. No contemporary primary record read. The page says 'HistoryLink dates the sale to 1880.'"
+    },
+    {
+      "id": 15,
+      "claim": "Bagley says anyone going from Seattle to Portland had to stay overnight in Tacoma because the Northern Pacific controlled the Sound steamers and scheduled them to favor Tacoma, and that Seattle was discriminated against in freight rates until, after sixteen years of struggle, the railroad conceded the points at issue.",
+      "source": "Bagley, History of Seattle, vol. 1, p. 247",
+      "url": "https://archive.org/details/historyofseattle01bagl",
+      "tier": 2,
+      "evidence": "\"Anyone going from this city to Portland had to stay over night in Tacoma both going and coming, as the Northern Pacific controlled the steamers on the Sound and arranged their schedules with a view of forcing every possible point... in favor of Tacoma... Seattle was discriminated against in freight rates from the opening of the Northern Pacific until the growing importance of the city and its very independence of the railroad forced the great corporation to lay down its arms... But this was only after sixteen years of struggle.\" (OCR cleaned.)",
+      "conflicts": "One long-memory source with an obvious Seattle slant; the page gives it as 'Bagley says.'"
+    },
+    {
+      "id": 16,
+      "claim": "The railroad's Pacific Division from Kalama reached New Tacoma in late November 1873, was dedicated December 16, 1873, and began scheduled service on January 5, 1874.",
+      "source": "HistoryLink.org essay 7408",
+      "url": "https://www.historylink.org/file/7408",
+      "tier": 3,
+      "evidence": "\"On January 5, 1874, scheduled service on the Pacific Division of Northern Pacific Railroad (NP) begins between New Tacoma and Kalama... The 2 percent grade reached New Tacoma and the first train chuffed into town in late November... The Pacific Division was officially dedicated on December 16, 1873.\"",
+      "conflicts": "Tier 3. HistoryLink 11124 says the NP 'finally reached Tacoma in 1883' with tracks up from Oregon and trains barged across the Columbia: that refers to the through route from the East (claim 18), not the first train."
+    },
+    {
+      "id": 17,
+      "claim": "The railroad's federal charter required service to Seattle. The through route from the East came in 1883 by way of Oregon with trains barged across the Columbia; from 1884 until mid-1887 the NP grudgingly operated a poorly run branch to Seattle called the 'Orphan Road'; in 1887 the tracks crossed the Cascades at Stampede Pass on switchbacks; the 1.8-mile tunnel was completed May 27, 1888; King Street Station, built 1904-1906, was financed by James J. Hill, who controlled both the Great Northern and the Northern Pacific.",
+      "source": "HistoryLink.org essay 11124 (King Street Station)",
+      "url": "https://www.historylink.org/file/11124",
+      "tier": 3,
+      "evidence": "\"When the Northern Pacific finally reached Tacoma in 1883, its tracks came up from Oregon and trains had to be barged across the Columbia River... from 1884 until mid-1887 it grudgingly operated a branch line north that was so poorly run that it was dubbed the 'Orphan Road'... In 1887 the NP's tracks finally struggled across the Cascade Mountains at Stampede Pass... On May 27, 1888, the railroad completed a 1.8-mile tunnel... The imposing concrete, granite, and brick structure was financed by James J. Hill, who controlled both the Great Northern Railway... and the Northern Pacific Railway Company.\"",
+      "conflicts": "The old page said the NP drove its transcontinental line through to Tacoma 'in 1887, fourteen years after that telegram' and that Hill 'struck a deal to share' the station; both are corrected. HistoryLink says the railroad's federal charter required it to provide service to Seattle (the page repeats this). The first sentence also notes King Street Station was built 1904-1906."
+    },
+    {
+      "id": 18,
+      "claim": "In early June 1887 the Northern Pacific's president announced that the switchback across the Cascades was completed and that, after finishing touches, 'by the middle of June we will have a through line of railroad of our own from the great lakes at Duluth to tidewater at Tacoma on Puget sound'; a celebration was to be held at Tacoma on July 4.",
+      "source": "Great Falls Tribune, June 8, 1887, p. 1 (cross-reference: ledger/stampede-pass.json claim 3)",
+      "url": "https://www.loc.gov/resource/sn86075239/1887-06-08/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"On the day before yesterday the switchback across the Cascade mountains was completed by the rails at the two ends of track being joined. There are some finishing touches to be added before traffic is accepted, but by the middle of June we will have a through line of railroad of our own from the great lakes at Duluth to tidewater at Tacoma on Puget sound. The occasion will be celebrated with a great demonstration at Tacoma on July 4.\"",
+      "conflicts": "The through line is the president's forecast in the future tense, not an accomplished fact on June 8; the page says so. The Stampede Pass ledger (claim 3) records the same passage."
+    },
+    {
+      "id": 19,
+      "claim": "The 1890 census counted 42,837 people in Seattle (rank 70) and 36,006 in Tacoma (rank 84).",
+      "source": "Campbell Gibson, Population of the 100 Largest Cities... 1790 to 1990, Table 12 (1890), U.S. Census Bureau",
+      "url": "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab12.txt",
+      "tier": 1,
+      "evidence": "Table 12 lists '70 Seattle city, WA ... 42,837' and '84 Tacoma city, WA ... 36,006.'",
+      "conflicts": "A Census Bureau working paper compiling decennial counts. The old page said 'near enough neck and neck... close enough that a betting man wouldn't have called it either way'; 42,837 against 36,006 puts Seattle about 19 percent ahead."
+    },
+    {
+      "id": 20,
+      "claim": "In 1900 Seattle had 80,671 people (rank 48), and Tacoma was not among the 100 largest cities, the last of which, number 100, had 38,307.",
+      "source": "Gibson, Table 13 (1900)",
+      "url": "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab13.txt",
+      "tier": 1,
+      "evidence": "Table 13: '48 Seattle city, WA ... 80,671'; '100 Little Rock city, AR ... 38,307'; Tacoma does not appear among the 100 largest.",
+      "conflicts": "Tacoma's absence means it counted fewer than 38,307 (its actual 1900 count is not given here). HistoryLink 5055 independently says Tacoma grew from 1,098 in 1880 to 36,006 in 1890."
+    },
+    {
+      "id": 21,
+      "claim": "On July 18, 1897 a Seattle dispatch said excitement over the Klondike mines was increasing and hundreds of people were preparing to sail for Alaska; the steamer Portland had brought down gold.",
+      "source": "Daily Kennebec Journal (Augusta, Me.), July 20, 1897, p. 2",
+      "url": "https://www.loc.gov/resource/sn82014248/1897-07-20/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"Bound for Alaska Gold Mines. Seattle, Wash., July 18. The excitement over the Klondike mines is on the increase and hundreds of people are preparing to sail for Alaska. The steamer Portland, which brought down over [amount garbled] in gold on her return trip, will be crowded to her utmost capacity.\" (OCR cleaned; the gold amount reads '000,000' in the scan and is not used.)",
+      "conflicts": "Scanned text is poor; the dispatch is one paragraph."
+    },
+    {
+      "id": 22,
+      "claim": "A New York paper on July 26, 1897 ran the headline '900 for the Klondike: Miners Sail from San Francisco and Seattle', with the subhead 'Six More Vessels Leave Seattle with Passengers This Week.'",
+      "source": "The Sun (New York), July 26, 1897, p. 1",
+      "url": "https://www.loc.gov/resource/sn83030272/1897-07-26/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"900 FOR THE KLONDIKE; MINERS SAIL FROM SAN FRANCISCO AND SEATTLE... Six More Vessels Leave Seattle with Passengers This Week.\" (OCR cleaned.)",
+      "conflicts": "Headline only; the text I read was mostly the San Francisco dispatch."
+    },
+    {
+      "id": 23,
+      "claim": "King Street Station opened to the public in May 1906, was designed by Reed and Stem (who designed Grand Central Terminal), has a clock tower modeled on the San Marco bell tower of Venice, was placed on the National Register in 1973, and is used by more than 2.7 million passengers a year for Amtrak, Sounder and Amtrak Thruway bus services.",
+      "source": "City of Seattle, King Street Station",
+      "url": "https://seattle.gov/transportation/projects-and-programs/programs/transit-program/king-street-station",
+      "tier": 2,
+      "evidence": "\"King Street Station first opened to the public in May 1906. Reed and Stem, the architectural firm responsible for New York City's historic Grand Central Terminal, designed the station. The San Marco bell tower of Venice, Italy, served as the model for the building's familiar clock tower. The structure was placed on the National Register of Historic Places in 1973.\" \"Today, over 2.7 million passengers a year use King Street Station.\"",
+      "conflicts": "The city page does not give the construction dates; HistoryLink 11124 says built 1904-1906."
+    }
+  ],
+  "leads_not_used": [
+    {
+      "item": "Denny reading the wire aloud at Yesler's mill.",
+      "status": "Told by HistoryLink; not in Bagley or in the Dispatch. Told on the page as tradition."
+    },
+    {
+      "item": "Tacoma 'lit up with the kind of celebration a town throws once in its life.'",
+      "status": "No source found. Cut."
+    },
+    {
+      "item": "Tacoma took the name City of Destiny 'from that day on.'",
+      "status": "Contradicted by KNKX (George Francis Train, 1869). Cut."
+    },
+    {
+      "item": "Rice and Ainsworth buying Commencement Bay land before announcing the terminus.",
+      "status": "Secondary only (HistoryLink citing Morgan and others) and the Dispatch's editorial charge; no primary record found. Stated as a charge."
+    },
+    {
+      "item": "'Tacoma thought the Klondike noise beneath a City of Destiny.'",
+      "status": "No source found. Cut."
+    },
+    {
+      "item": "Seattle 'hollered about itself in every newspaper east of the Rockies' and 'outfitted every fool with a pickaxe.'",
+      "status": "Not sourced beyond the July 1897 papers on the page. Cut and replaced with the dispatches."
+    },
+    {
+      "item": "Villard 'blind pool' and the acquisition price and date for the Seattle & Walla Walla.",
+      "status": "Bagley says $250,000; HistoryLink says 1880; see the Villard tale's ledger. No primary record of the sale read."
+    },
+    {
+      "item": "Chin Gee Hee's Seattle & Walla Walla work (HistoryLink 23547: contractor after Colman's 1876 reorganization).",
+      "status": "Used via Bagley, who names him; the HistoryLink biography is cited in the sister tale (Gee Hee/Chin Gee Hee identification is an inference there)."
+    },
+    {
+      "item": "Clinton Snowden, History of Washington vol. 4 (1909); Murray Morgan, Puget's Sound (1979).",
+      "status": "Cited by HistoryLink for the terminus story; not read."
+    },
+    {
+      "item": "Photographs of Seattle at the time of the wire or of the May 1, 1874 grading (MOHAI, UW Libraries).",
+      "status": "Not retrieved; rights unchecked. The hero is a diorama illustration."
+    }
+  ],
+  "period_photos": [
+    {
+      "item": "MOHAI/UW Special Collections photographs of Seattle's waterfront, 1870s, and the 1874 grading at Steele's Landing.",
+      "status": "Not retrieved or licensed; none used."
+    }
+  ],
+  "verification": {
+    "checker": "independent subagent (separate from the writer); opened every claim's source",
+    "rounds": [
+      {
+        "round": 1,
+        "date": "2026-12-15",
+        "result": "FAIL",
+        "fails": [
+          "Rewrite the '$717,000 vs Bagley's figures are two ways of counting one bid' sentence: unsupported, and contradicts ledger claim 4.",
+          "Fix the T. H. paragraph: two separate pieces, not one letter with two parts.",
+          "Attribute 'the whole town... grading by hand' to Bagley and remove 'picks and shovels' from the meta description.",
+          "Change 'Seattle's wharves full' to what the papers say.",
+          "Adjust the h1 (drop or explain 'Emerald City'; 'changed Northwest History' is rhetoric) and tighten the dek.",
+          "Minor: 'When the road went through' (it did not), 'giving... a through line' vs Harris's future tense, and the stale ledger note on the charter requirement."
+        ]
+      },
+      {
+        "round": 2,
+        "date": "2026-12-16",
+        "result": "PASS",
+        "fails": [
+          "Apply the replacement h1/title and dek to the HTML and stories.json (old versions are still there).",
+          "Optional ledger tidy: move HL 1686's 'much of the town' and Bagley's 'desultory' into claim 12's claim text."
+        ]
+      }
+    ],
+    "headline": "2026-12-16: Kevin approved the new h1/title: 'Seattle, Tacoma, and the 1873 Wire That Named Commencement Bay'."
+  }
+}

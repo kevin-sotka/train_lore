@@ -1,0 +1,370 @@
+{
+  "post": "stories/james-j-hill-empire-builder.html",
+  "question": "Who was James J. Hill, how did he build the Great Northern, and how did it come through the Panic of 1893?",
+  "researched": "2026-12-14",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Hill was born September 16, 1838, in a log house near Rockwood, Eramosa township, in what was later Wellington County, Upper Canada.",
+      "source": "Joseph Gilpin Pyle, The Life of James J. Hill, vol. 1 (1917), authorized biography",
+      "url": "https://archive.org/details/lifeofjamesjhill01pyleuoft",
+      "tier": 2,
+      "evidence": "\"Rockwood ... It is in the township of Eramosa\"; the grandfather \"settled with his family on a section of land near Guelph, in what was subsequently the county of Wellington\"; \"The young couple lived in a log house\"; \"Here were born, in the little log house, the four children, of whom James Jerome Hill was the third.\"; \"James J. Hill, the second child of these parents, was born into this environment September 16, 1838.\"",
+      "conflicts": "Pyle contradicts himself on birth order (third of four, and 'the second child'); the tale gives no birth order. Pyle ties 'the county of Wellington' to the grandfather's land near Guelph and puts the family in Eramosa township, near Rockwood; HistoryLink 8115 (tier 3) gives 'a log house in Rockwood, County of Wellington' and September 16, 1838; MNHS: 'Born in southern Ontario on September 16, 1838'."
+    },
+    {
+      "id": 2,
+      "claim": "His father intended him to be a doctor; an arrow accident in boyhood cost him the sight of one eye; his father's death interrupted his studies.",
+      "source": "Joseph Gilpin Pyle, The Life of James J. Hill, vol. 1 (1917), authorized biography",
+      "url": "https://archive.org/details/lifeofjamesjhill01pyleuoft",
+      "tier": 2,
+      "evidence": "\"His father had always intended that he should be a doctor ... But the accidental stroke of an arrow in boyhood deprived him of the sight of one eye. This was as serious an obstacle to the plan as was the death of his father and the consequent interruption of his studies.\"",
+      "conflicts": "MNHS: bow-and-arrow injury at age nine, right eye."
+    },
+    {
+      "id": 3,
+      "claim": "Hill's father died December 25, 1852.",
+      "source": "Joseph Gilpin Pyle, The Life of James J. Hill, vol. 1 (1917), authorized biography",
+      "url": "https://archive.org/details/lifeofjamesjhill01pyleuoft",
+      "tier": 2,
+      "evidence": "\"James Hill died December 25, 1852, and his wife survived him until December 18, 1876.\"",
+      "conflicts": null
+    },
+    {
+      "id": 4,
+      "claim": "He arrived at St. Paul July 21, 1856, and began work as a 17-year-old clerk on the levee, for J. W. Bass & Co., agents of the Dubuque & St. Paul Packet Company's steamboats.",
+      "source": "Minnesota Historical Society, James J. Hill House: James J. Hill; Joseph Gilpin Pyle, The Life of James J. Hill, vol. 1 (1917), authorized biography",
+      "url": "https://www.mnhs.org/hillhouse/learn/james-j-hill",
+      "tier": 2,
+      "evidence": "MNHS: \"He began his career in transportation in 1856 as a 17-year-old clerk on the St. Paul levee.\" Pyle: \"arrived at St. Paul, July 21, 1856\"; \"he became a clerk for J. W. Bass & Co., agents for the Dubuque & St. Paul Packet Company's line of Mississippi River steamboats.\"",
+      "conflicts": "Pyle loosely calls him \"the boy of eighteen\"; by his birth date (Sept. 16, 1838) he was 17 in July 1856. Old tale said eighteen; corrected to seventeen."
+    },
+    {
+      "id": 5,
+      "claim": "In 1878 Hill and partners George Stephen, Donald Smith and Norman Kittson bought the (nearly) bankrupt St. Paul & Pacific and reorganized it as the St. Paul, Minneapolis & Manitoba.",
+      "source": "HistoryLink.org Essay 8115, Hill, James J. (1838-1916); Minnesota Historical Society, James J. Hill House: James J. Hill",
+      "url": "https://www.historylink.org/file/8115",
+      "tier": 3,
+      "evidence": "HistoryLink: \"in partnership with George Stephen, Donald Smith, and Norman Kittson, James J. Hill purchased the financially troubled St. Paul & Pacific Railroad in 1878, reorganizing the line under the name St. Paul, Minneapolis, and Manitoba Railway Company.\" MNHS (tier 2): \"Hill and several other investors purchased the nearly bankrupt St. Paul and Pacific Railroad in 1878.\"",
+      "conflicts": "PBS gives 1879 for the takeover and calls the road 'bankrupt'; MNHS says 'nearly bankrupt'. Tale says 1878 and 'gone bankrupt' (the road was in receivership; Pyle mentions 'the receivers' debentures')."
+    },
+    {
+      "id": 6,
+      "claim": "The St. Paul & Pacific property came with a Minnesota land grant: in 1877 it included 1,584,104 acres of unsold lands, and new lines had to be built to save the land grant.",
+      "source": "Joseph Gilpin Pyle, The Life of James J. Hill, vol. 1 (1917), authorized biography",
+      "url": "https://archive.org/details/lifeofjamesjhill01pyleuoft",
+      "tier": 2,
+      "evidence": "\"the money necessary to build additional lines to save the land grant ... the property so to be transferred will consist of 552 miles of road ... 1,584,104 acres of unsold lands\"",
+      "conflicts": "Supports the correction of the old claim that Hill built 'without a nickel of the public's money'."
+    },
+    {
+      "id": 7,
+      "claim": "Hill built in stages, making lines profitable before expanding, avoiding excessive debt; his companies sold homesteads to immigrants, advertised in European newspapers, furnished the trains, and helped bring wheat to market at Minneapolis.",
+      "source": "Minnesota Historical Society, James J. Hill House: Great Northern Railway (adapted from MNopedia)",
+      "url": "https://www.mnhs.org/hillhouse/learn/great-northern-railway",
+      "tier": 2,
+      "evidence": "\"Hill built in stages, creating profitable lines first before undertaking further expansion, thus avoiding excessive debt. His companies sold homesteads to immigrants and furnished the trains by which they would reach their new homes. They solicited further immigration by advertising in European newspapers\"; \"helped bring wheat harvests to market at Minneapolis\"",
+      "conflicts": null
+    },
+    {
+      "id": 8,
+      "claim": "The immigrants Hill carried and settled came mainly from Norway and Sweden.",
+      "source": "PBS American Experience, James J. Hill",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/streamliners-hill/",
+      "tier": 2,
+      "evidence": "\"he allowed immigrants, who arrived mainly from Norway and Sweden, to travel across the country on his railroad for $10, provided that they agreed to settle on the route\"",
+      "conflicts": "Old tale said 'Germans and Scandinavians'; Germans not supported in sources used, cut."
+    },
+    {
+      "id": 9,
+      "claim": "The Great Northern Railway was created September 18, 1889, and assumed control of the Manitoba road and Hill's other companies February 1, 1890 (tale: 'In 1889 and 1890 he gathered his roads into a new company').",
+      "source": "Minnesota Historical Society, James J. Hill House: Great Northern Railway (adapted from MNopedia)",
+      "url": "https://www.mnhs.org/hillhouse/learn/great-northern-railway",
+      "tier": 2,
+      "evidence": "\"On September 18, 1889, James J. Hill created the Great Northern Railway ... On February 1, 1890, the Great Northern assumed control of his other railroad companies, among them the Montana Central Railway and the St. Paul, Minneapolis and Manitoba.\"",
+      "conflicts": "MNHS Hill page says 'Renamed the Great Northern Railway in 1890'; HistoryLink says 1889; PBS says 1890. Tale uses both years."
+    },
+    {
+      "id": 10,
+      "claim": "Critics derided the western extension as 'Hill's Folly' because it was built without government land grants or financial concessions through country thought empty of people.",
+      "source": "PBS American Experience, James J. Hill; New York Times obituary, May 30, 1916, quoted in HistoryLink 8115",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/streamliners-hill/",
+      "tier": 2,
+      "evidence": "PBS: \"Because no other company had tried building on such a massive scale without government land grants or financial concessions, critics derided the scheme as 'Hill's Folly.'\" NYT 1916 (via HistoryLink): \"skeptics regarded his plans as impossible of successful completion, and the extension ... became known as 'Hill's Folly' ... Critics said that he was building through a country barren of people\"",
+      "conflicts": "Old tale said 'the newspapers' coined it; sources say critics/skeptics. Corrected."
+    },
+    {
+      "id": 11,
+      "claim": "The Northern Pacific was built on a federal land grant, public land signed over to get the rails laid.",
+      "source": "Helena Weekly Herald, April 14, 1881, p. 4; HistoryLink 8115",
+      "url": "https://www.loc.gov/resource/sn84036143/1881-04-14/ed-1/?sp=4",
+      "tier": 1,
+      "evidence": "Helena Herald: \"The govemmenment land grant is expected to build the road\"; \"the government subsidy of seventy-five millions worth of land\". HistoryLink: \"the massive (68,750 square miles) federal land grant the Northern Pacific had received\"",
+      "conflicts": "OCR spelling as printed."
+    },
+    {
+      "id": 12,
+      "claim": "The Great Northern's push west to Puget Sound was made without the federal assistance other railroads had received.",
+      "source": "PBS American Experience, James J. Hill",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/streamliners-hill/",
+      "tier": 2,
+      "evidence": "\"Hill was determined to find the straightest, shortest distance across the Northwest, even without the federal assistance other railroads had received.\"",
+      "conflicts": "Consistent with ledger/john-stevens-marias-pass.json claim 1. The predecessor's Minnesota land grant is noted in claim 6."
+    },
+    {
+      "id": 13,
+      "claim": "Hill required a route with short mileage and low grades for economical operation.",
+      "source": "Hidy & Hidy, Minnesota History 41:8 (1969)",
+      "url": "https://storage.googleapis.com/mnhs-org-support/mn_history_articles/41/v41i08p345-361.pdf",
+      "tier": 2,
+      "evidence": "\"his requirement of a route that promised short mileage, low grades, and other characteristics which would facilitate economical railroad operation and thus attract bulky freight\"",
+      "conflicts": null
+    },
+    {
+      "id": 14,
+      "claim": "Chief engineer Elbridge Beckler sent John F. Stevens west in late 1889; Stevens reached Marias Pass December 11, 1889, and tramped all night on the summit at about 40 below.",
+      "source": "Hidy & Hidy, \"John Frank Stevens: Great Northern Engineer,\" Minnesota History 41:8 (1969) (cites GN records and Stevens' Recollections)",
+      "url": "https://storage.googleapis.com/mnhs-org-support/mn_history_articles/41/v41i08p345-361.pdf",
+      "tier": 2,
+      "evidence": "\"Beckler sent engineer Charles Frederick Beals Haskell to travel east from Flathead Lake and directed John Frank Stevens to go from Fort Assiniboine, a military reservation not far from the present Havre, Montana, west toward the summit\"; \"He made a reconnaissance through Marias Pass on December 11, 1889, going far enough to observe that the course of water was west. On the summit he tramped all night to survive the 40-degree-below temperature.\"",
+      "conflicts": "Old tale said Hill himself sent Stevens; corrected to his chief engineer."
+    },
+    {
+      "id": 15,
+      "claim": "Beckler gave Marias Pass's elevation as 5,214 feet, 'lower than any pass I have heard of in the range crossed by a Railroad'.",
+      "source": "Hidy & Hidy, \"John Frank Stevens: Great Northern Engineer,\" Minnesota History 41:8 (1969) (cites GN records and Stevens' Recollections)",
+      "url": "https://storage.googleapis.com/mnhs-org-support/mn_history_articles/41/v41i08p345-361.pdf",
+      "tier": 2,
+      "evidence": "\"satisfied with this elevation of only '5,214 ft. which is lower than any pass I have heard of in the range crossed by a Railroad.'\"",
+      "conflicts": null
+    },
+    {
+      "id": 16,
+      "claim": "The Great Northern first crossed the Cascades at Stevens Pass on switchbacks, later replaced by a tunnel (opened 1900).",
+      "source": "Stevens Pass Historic District NRHP nomination (see ledger/the-switchback-era.json claims 5, 6, 16)",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/ccbfa180-5efc-4616-aeb1-1d1668004a6d",
+      "tier": 2,
+      "evidence": "\"ready for service early in 1893 and was used until 1900\"",
+      "conflicts": "PBS wrongly says the GN reached Puget Sound in January 1893 'with the completion of a tunnel'; not used."
+    },
+    {
+      "id": 17,
+      "claim": "The last spike was driven January 6, 1893, on the western slope below the summit of Stevens Pass; it was iron, not golden, and so quietly done that laborers ten rods away did not know (pull quote).",
+      "source": "\"Last Spike Driven,\" The Helena Independent, Jan. 7, 1893, p. 1",
+      "url": "https://www.loc.gov/resource/sn83025308/1893-01-07/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"The last spike on the Great Northern track laying was driven this evening, thirteen miles below the summit of Stevens pass on the western slope of the Cascades ... It was not golden, but only iron. So unpretentiously was it done that the laborers ten rods away were not aware of it\"",
+      "conflicts": "Evidence as verified in ledger/the-switchback-era.json claim 4."
+    },
+    {
+      "id": 18,
+      "claim": "Official completion of the Great Northern was at Scenic, Washington, January 6, 1893.",
+      "source": "Minnesota Historical Society, James J. Hill House: Great Northern Railway (adapted from MNopedia)",
+      "url": "https://www.mnhs.org/hillhouse/learn/great-northern-railway",
+      "tier": 2,
+      "evidence": "\"Official completion was at Scenic, Washington, on January 6, 1893.\"",
+      "conflicts": "Old tale said the line ran into Seattle the next day (HistoryLink gives Jan. 7, 1893 for reaching Seattle); cut as not needed and not confirmed in a period record."
+    },
+    {
+      "id": 19,
+      "claim": "Receivers were appointed for the Northern Pacific on August 15, 1893.",
+      "source": "\"Receiver for the N. P.,\" The Helena Independent, Aug. 16, 1893, p. 1",
+      "url": "https://www.loc.gov/resource/sn83025308/1893-08-16/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"NEW YORK, Aug. 15.-Thomas F. Oakes, of New York, W. H. Payne, of Milwaukee, and Henry C. Rouse ... were this afternoon appointed receivers for the Northern Pacific railroad in the United States court in this city.\"",
+      "conflicts": "OCR spelling of names cleaned (printed 'Oshas', 'Rouse')."
+    },
+    {
+      "id": 20,
+      "claim": "Receivers were appointed for the Union Pacific in October 1893 (Oct. 13).",
+      "source": "\"Receivers Selected,\" Omaha Daily Bee, Oct. 14, 1893, p. 1",
+      "url": "https://www.loc.gov/resource/sn99021999/1893-10-14/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"RECEIVERS SELECTED. Union Pacific Railway System in the Hands of the Courts\"; \"Judge Elmer S. Dundy of the federal court appointed Messrs. S. H. H. Clark, Oliver W. Mink and E. Ellery Anderson receivers\"",
+      "conflicts": "OCR cleaned."
+    },
+    {
+      "id": 21,
+      "claim": "The Atchison, Topeka & Santa Fe was placed in the hands of receivers December 23, 1893.",
+      "source": "\"The Receivers Get It,\" The Helena Independent, Dec. 24, 1893, p. 1",
+      "url": "https://www.loc.gov/resource/sn83025308/1893-12-24/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"The Atchison, Topeka & Santa Fe and the St. Louis & San Francisco railroads and their branches, comprising the Santa Fe system proper, have been placed in the hands of three receivers ... at 5:30 this evening.\"",
+      "conflicts": "Dispatch datelined Little Rock, Dec. 23; OCR cleaned. Tale: 'just before Christmas'."
+    },
+    {
+      "id": 22,
+      "claim": "After these 1893 failures the Great Northern was the only solvent transcontinental; building in stages had kept its debt down.",
+      "source": "HistoryLink.org Essay 8115, Hill, James J. (1838-1916); Minnesota Historical Society, James J. Hill House: Great Northern Railway (adapted from MNopedia)",
+      "url": "https://www.historylink.org/file/8115",
+      "tier": 3,
+      "evidence": "HistoryLink: \"During 1893 the Northern Pacific Railroad ..., the Union Pacific, and the Atchison, Topeka, & Santa Fe all went bankrupt, leaving the Great Northern the only solvent transcontinental line.\" MNHS: \"Hill built in stages, creating profitable lines first ... thus avoiding excessive debt.\"",
+      "conflicts": "Consistent with ledger/john-stevens-marias-pass.json claim 14. No source found stating outright that the GN never entered receivership between 1890 and 1970 (searched 2026-12-14; Malone's biography and Hidy et al., The Great Northern Railway: A History (1988), are likely sources but were not available). The h1/title 'Never Went Broke' rests on this claim plus claim 23; a softer headline is proposed to the coordinator. The prose claims only that the GN came through 1893 solvent."
+    },
+    {
+      "id": 23,
+      "claim": "The Great Northern weathered economic downturns, ran until its 1970 merger into the Burlington Northern, and Amtrak still runs the Empire Builder.",
+      "source": "Minnesota Historical Society, James J. Hill House: Great Northern Railway (adapted from MNopedia)",
+      "url": "https://www.mnhs.org/hillhouse/learn/great-northern-railway",
+      "tier": 2,
+      "evidence": "\"the Great Northern weathered economic downturns and proved to be a profitable railroad for most of the 20th century ... merged with the Great Northern in 1970 to form the Burlington Northern ... Amtrak continues to offer service on the Empire Builder passenger train.\"",
+      "conflicts": null
+    },
+    {
+      "id": 24,
+      "claim": "Hill paid a price in labor: the 1893-94 wage cuts and the 1894 strike (cross-reference).",
+      "source": "ledger/great-northern-strike-1894.json",
+      "url": "ledger/great-northern-strike-1894.json",
+      "tier": 2,
+      "evidence": "See that ledger: Debs testified the Great Northern reduction amounted to '$146,500 a month, according to the figures of President Hill.'",
+      "conflicts": null
+    },
+    {
+      "id": 25,
+      "claim": "Hill, his friends and J. P. Morgan were the largest holders of the Northern Pacific, which Morgan had reorganized; Hill was its largest stockholder by 1901.",
+      "source": "\"Jacob Schiff and the Northern Pacific Corner,\" American Heritage; Joseph Gilpin Pyle, The Life of James J. Hill, vol. 2 (1917), authorized biography (quotes Hill's and Morgan's own statements)",
+      "url": "https://www.americanheritage.com/jacob-schiff-and-northern-pacific-corner",
+      "tier": 2,
+      "evidence": "American Heritage: \"James J. Hill, who controlled the Great Northern Railroad and was the largest stockholder in the Northern Pacific\". Pyle quoting Hill: \"with what myself and friends held at that time and what Morgan & Company held, we would have somewhere in the neighbourhood of 35 or 40 millions of the stock out of a total of 155 millions\"; Morgan: \"We had reorganized the Northern Pacific.\"",
+      "conflicts": null
+    },
+    {
+      "id": 26,
+      "claim": "In May 1901 the fight for the Northern Pacific sent the stock to $1,000 a share (eight years after 1893) and set off a short, sharp panic.",
+      "source": "The St. Louis Republic, May 10, 1901, p. 2 (see ledger/empire-builder-vs-railroad-king.json)",
+      "url": "https://www.loc.gov/resource/sn84020274/1901-05-10/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"It was just after this that the stock sold 'cash' for $1,000 a share.\"; \"It was the shortest and worst panic that the street has ever known.\"",
+      "conflicts": "See ledger/empire-builder-vs-railroad-king.json claims 13-14. The $1,000 was a 300-share cash sale to a cornered short; the regular-market high was $700."
+    },
+    {
+      "id": 27,
+      "claim": "Hill passed the GN presidency to his son Louis in 1907 (chairman until 1912) but reported to the office every day until the week before he died.",
+      "source": "PBS American Experience, James J. Hill; HistoryLink.org Essay 8115, Hill, James J. (1838-1916)",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/streamliners-hill/",
+      "tier": 2,
+      "evidence": "PBS: \"In 1907 Hill passed the presidency of the Great Northern on to his son\"; \"Until the week before he died in 1916, the man known as the Empire Builder reported to the office for work every day.\" HistoryLink: \"In 1907 Louis Hill succeeded his father as president ... James J. Hill remained chairman of the board, retiring from that position in 1912.\"",
+      "conflicts": "Old tale: 'He held the reins until he died'; reworded."
+    },
+    {
+      "id": 28,
+      "claim": "Hill died at his Summit Avenue residence in St. Paul at 9:30 a.m. on May 29, 1916.",
+      "source": "\"James J. Hill Dies at His Home,\" Evening Star (Washington, D.C.), May 29, 1916, p. 1",
+      "url": "https://www.loc.gov/resource/sn83045462/1916-05-29/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"ST. PAUL, Minn., May 29.-James J. Hill, railroad builder, capitalist and most widely known figure of the northwest, died at his Summitt avenue residence at 9:30 o'clock this morning\"",
+      "conflicts": null
+    },
+    {
+      "id": 29,
+      "claim": "Appraisers valued Hill's estate subject to probate in Minnesota at about $51.18 million (April 1917).",
+      "source": "\"James Hill's Estate Valued at $51,000,000,\" The Daily Missoulian, Apr. 26, 1917, p. 8",
+      "url": "https://www.loc.gov/resource/sn83025316/1917-04-26/ed-1/?sp=8",
+      "tier": 1,
+      "evidence": "\"St. Paul, April 25.-The estate of the late James J. Hill, subject to probate in Minnesota, is valued at $51,179,8x9.58, according to a report of the appraisers filed here today.\"",
+      "conflicts": "One digit illegible in OCR. An Oct. 1916 report (Harlem Enterprise) gave Louis Hill's inventory as 'more than $52,000,000', not including out-of-state property. Old tale's 'sixty-three million' is not supported by these records; corrected."
+    },
+    {
+      "id": 30,
+      "claim": "The Great Northern put the Empire Builder into service June 10, 1929, between Chicago and the Pacific coast, named to perpetuate the memory of James J. Hill (tale: 'the passenger train they named for him in 1929').",
+      "source": "\"Empire Builder New G. N. Train,\" The Wolf Point Herald, June 14, 1929, p. 1",
+      "url": "https://www.loc.gov/resource/sn86075272/1929-06-14/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"the Great Northern on June 10th put into service a new through train ... between Chicago and the Pacific coast to be known as the 'Empire Builder.' ... The name was chosen by way of perpetuating the memory of James J. Hill, who, in the latter part of his illustrious career was known as the Empire Builder.\"",
+      "conflicts": null
+    },
+    {
+      "id": 31,
+      "claim": "Amtrak's Empire Builder still runs the northern route, daily between Chicago and Seattle (tale: 'still runs the northern route today').",
+      "source": "Amtrak, Empire Builder timetable",
+      "url": "https://content.amtrak.com/content/timetable/Empire%20Builder.pdf",
+      "tier": 1,
+      "evidence": "Timetable (generated Monday, December 14, 2026): \"Empire Builder\"; \"Daily\"; \"Chicago, IL - Union Station (CHI)\"; \"Seattle, WA - King Street Station (SEA)\"",
+      "conflicts": "Same timetable as ledger/columbia-gorge-two-railroads.json claim 16; re-read 2026-12-14."
+    },
+    {
+      "id": 32,
+      "claim": "Wellington (96 dead, 1910) was on the Great Northern; the Rogers Pass dead (58, March 4, 1910) were on the Canadian Pacific line.",
+      "source": "HistoryLink.org Essay 10705 (via ledger/conquering-the-cascade-tunnel.json claim 1); Parks Canada (via ledger/rogers-pass-twin-avalanche.json claims 2 and 4)",
+      "url": "https://www.historylink.org/file/10705",
+      "tier": 3,
+      "evidence": "HistoryLink 10705: \"On March 1, 1910, an avalanche at Wellington destroyed two Great Northern trains and killed 96 people.\" Rogers Pass ledger (Parks Canada): \"On March 4, 58 railworkers are killed by an avalanche at the summit of Rogers Pass\"; \"since 1885 when CP completed the transcontinental railway through Rogers Pass\"",
+      "conflicts": "Old tale implied the Rogers Pass men worked for Hill; corrected to 'up on the Canadian line'."
+    }
+  ],
+  "leads_not_used": [
+    {
+      "item": "Estate of 'something like sixty-three million dollars'.",
+      "status": "Not found in period records; 1917 Minnesota probate appraisal was about $51.2 million. Corrected."
+    },
+    {
+      "item": "Line 'ran into Seattle the next day' (Jan. 7, 1893).",
+      "status": "HistoryLink only (tier 3); cut."
+    },
+    {
+      "item": "Settlers 'Germans and Scandinavians mostly'.",
+      "status": "PBS says mainly Norway and Sweden; Germans cut."
+    },
+    {
+      "item": "'He did not lay a mile of track west until the mile behind it was paying.'",
+      "status": "Overstated; softened to MNHS 'built in stages, creating profitable lines first'."
+    },
+    {
+      "item": "'Other men built railroads to sell stock.'",
+      "status": "Unsourced generalization; cut."
+    },
+    {
+      "item": "'A land-grant road could take a wretched alignment and make the loss up in acreage.'",
+      "status": "Unsourced; replaced by Hidy's short-mileage, low-grade requirement."
+    },
+    {
+      "item": "St. Paul & Pacific 'gone belly-up in the panic of '73'; 'rusting iron, sinking grade'.",
+      "status": "Not confirmed in sources used; cut to 'gone bankrupt'."
+    },
+    {
+      "item": "Hill quote 'When we are all dead and gone, the sun will still shine...' (MNHS).",
+      "status": "Undated in source; not used."
+    },
+    {
+      "item": "New York Times obituary, May 30, 1916 ('The Career of James J. Hill').",
+      "status": "Seen only as quoted by HistoryLink; original not checked."
+    },
+    {
+      "item": "A source stating the GN never entered receivership, 1890-1970.",
+      "status": "Not found online 2026-12-14 (web search; Oregon Encyclopedia and other pages did not load). Headline left unchanged pending coordinator decision."
+    },
+    {
+      "item": "'Checkerboard' pattern of the NP land grant.",
+      "status": "Not in sources gathered; word cut."
+    }
+  ],
+  "period_photos": [
+    {
+      "item": "Great Northern Railway and James J. Hill papers, Minnesota Historical Society (portraits; Scenic last-spike site)",
+      "status": "Rights unchecked."
+    }
+  ],
+  "verification": {
+    "checker": "independent subagent (separate from the writer); opened every claim's source",
+    "rounds": [
+      {
+        "round": 1,
+        "date": "2026-12-14",
+        "result": "FAIL",
+        "fails": [
+          "Claim 30: evidence was copied from the Amtrak timetable (columbia-gorge claim 16) and is not on the cited Wolf Point Herald page. Rewrite the claim as 'GN put the Empire Builder into service June 10, 1929, named to perpetuate Hill's memory', using the page's actual quote. That also backs the record box's June 10, 1929 date and the prose's 'named for him in 1929'.",
+          "Headline/title 'The Railroad That Never Went Broke': no ledgered source supports the absolute 'never'. Add one (GN never in receivership, 1890-1970) or soften the headline.",
+          "Minor: 'checkerboard' land grant detail is unledgered. Ledger it or cut it.",
+          "Advisory (not blocking): the sources list omits The St. Louis Republic, May 10, 1901 (claim 26), Pyle vol. 2 (claim 25), HistoryLink 10705 (claim 32) and Parks Canada (via the Rogers Pass ledger). Claim 31's evidence should be an actual quoted line."
+        ]
+      },
+      {
+        "round": 2,
+        "date": "2026-12-14",
+        "result": "PASS",
+        "fails": []
+      }
+    ],
+    "headline": "2026-12-15: Kevin approved changing the h1/title from '...the Railroad That Never Went Broke' (unsourced) to '...the Railroad That Rode Out 1893', which claims 22-23 support."
+  }
+}

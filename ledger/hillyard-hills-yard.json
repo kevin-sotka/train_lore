@@ -1,0 +1,395 @@
+{
+  "post": "stories/hillyard-hills-yard.html",
+  "question": "Who named Hillyard, why did Hill fight its incorporation, and what did its shops build and how did they end?",
+  "researched": "2026-12-16",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Jim Hill is the one-eyed Empire Builder who ran the Great Northern across the top of the country (cross-reference).",
+      "source": "ledger/james-j-hill-empire-builder.json claims 2, 9 and 18",
+      "url": "https://www.mnhs.org/hillhouse/learn/great-northern-railway",
+      "tier": 2,
+      "evidence": "See that ledger: Hill lost the sight of one eye in a boyhood arrow accident (claim 2); the Great Northern's line was completed to the coast January 6, 1893 (claim 18).",
+      "conflicts": null
+    },
+    {
+      "id": 2,
+      "claim": "The first Great Northern train rolled into Spokane in May 1892.",
+      "source": "The Spokesman-Review, \"Then and Now: Great Northern Rail Yard,\" May 12, 2014",
+      "url": "https://spokesman.com/then-and-now/2014/may/12/great-northern-rail-yard",
+      "tier": 2,
+      "evidence": "\"The first GN train rolled into to Spokane in May of 1892, starting a long association between the company and Spokane.\" (the \"to\" is a typo in the source)",
+      "conflicts": "Same date in The Spokesman-Review, \"Then and Now: Great Northern Railroad,\" April 8, 2019: \"The first Great Northern train rolled into Spokane in May 1892.\""
+    },
+    {
+      "id": 3,
+      "claim": "The ground Hill picked for his yards was a wide flat prairie about five miles northeast of Spokane, called Wild Horse Prairie, a name the nomination credits to the Indian tribes who first lived there.",
+      "source": "Hillyard Historic Business District, National Register of Historic Places Registration Form (Linda Yeomans, April 1, 2002), National Park Service",
+      "url": "https://npgallery.nps.gov/GetAsset/f332538b-65ed-4493-a760-3ee09e95a6d7",
+      "tier": 1,
+      "evidence": "\"the land on which Hillyard was platted was called Wild Horse Prairie ... the wide, flat prairie ... located only five miles northeast of the city.\" And: \"In the mid-1880s, the land on which Hillyard was platted was called Wild Horse Prairie, named by Indian tribes who originally inhabited the area.\"",
+      "conflicts": "The nomination says tribes named it Wild Horse Prairie; HistoryLink 8406 says Hudson's Bay fur traders called it Horse Plains or Wild Horse Prairie. The tale gives only the name Wild Horse Prairie and cuts the fur-trader claim. The Spokesman-Review (Jan. 5, 1995) also says \"In 1892, the Great Northern rails were laid to Wild Horse Prairie.\" The old page said 'the old-timers called' it; the nomination attributes the name to the tribes, so the tale now says so."
+    },
+    {
+      "id": 4,
+      "claim": "The site lay outside Spokane's city limits and so outside the city's taxes, which Hill valued.",
+      "source": "Hillyard Historic Business District, National Register of Historic Places Registration Form (Linda Yeomans, April 1, 2002), National Park Service",
+      "url": "https://npgallery.nps.gov/GetAsset/f332538b-65ed-4493-a760-3ee09e95a6d7",
+      "tier": 1,
+      "evidence": "\"the land was located outside Spokane's city limits and was exempt from local ordinances and taxes.\" Spokane Historical item 637: \"James J. Hill strategically chose the location for his workshops northeast of the city of Spokane to avoid taxation.\"",
+      "conflicts": "Spokane Historical is an Eastern Washington University student project (tier 2); the nomination is the base source."
+    },
+    {
+      "id": 5,
+      "claim": "Hill called his railway center East Spokane.",
+      "source": "Hillyard Historic Business District, National Register of Historic Places Registration Form (Linda Yeomans, April 1, 2002), National Park Service",
+      "url": "https://npgallery.nps.gov/GetAsset/f332538b-65ed-4493-a760-3ee09e95a6d7",
+      "tier": 1,
+      "evidence": "\"he built the center without the benefit of federal land grants, and called it East Spokane.\"",
+      "conflicts": null
+    },
+    {
+      "id": 6,
+      "claim": "On October 25, 1892, Leland and Kate Westfall platted a town beside Hill's yards, laid out for 5,000 people, and named it Hillyard in honor of Hill and his yard, against his wishes.",
+      "source": "Hillyard Historic Business District, National Register of Historic Places Registration Form (Linda Yeomans, April 1, 2002), National Park Service",
+      "url": "https://npgallery.nps.gov/GetAsset/f332538b-65ed-4493-a760-3ee09e95a6d7",
+      "tier": 1,
+      "evidence": "\"Leland and Kate Westfall purchased land adjacent to Hill's newly constructed railroad facility and platted a town on October 25, 1892. The original townsite was planned for 5000 people ... Giving credit to Hill, but against his wishes, the Westfalls changed the town's name from East Spokane to 'Hillyard' in honor of its founder.\" Spokane Historical item 637: \"Citizens ... honored Hill, over his objections, in naming their city Hillyard (Hill's yard).\"",
+      "conflicts": "The old page said the workers coined the name. The nomination credits the Westfalls; Spokane Historical says citizens. Hill's objection is stated by both. HistoryLink (tier 3) says the town was platted in 1892 and named \"literally, Hill's Yard.\" The Spokane Register/Westfall detail is only in the nomination."
+    },
+    {
+      "id": 7,
+      "claim": "By 1895 Hillyard had nearly 500 people, most of them employed by the Great Northern.",
+      "source": "Hillyard Historic Business District, National Register of Historic Places Registration Form (Linda Yeomans, April 1, 2002), National Park Service",
+      "url": "https://npgallery.nps.gov/GetAsset/f332538b-65ed-4493-a760-3ee09e95a6d7",
+      "tier": 1,
+      "evidence": "\"By 1895, Hillyard had grown to nearly 500 people and was noted as a 'company town' and a 'railroad town' because most of the residents were employed by Hill's Great Northern Railroad.\"",
+      "conflicts": "HistoryLink 8406 (tier 3) says 486 residents in 1895, with only 40 men employed at the shops then; the tale does not repeat the 40."
+    },
+    {
+      "id": 8,
+      "claim": "The Great Northern's Hillyard shops included a twenty-stall engine house and shops to repair engines and cars.",
+      "source": "The Spokesman-Review, \"Then and Now: Great Northern Rail Yard,\" May 12, 2014",
+      "url": "https://spokesman.com/then-and-now/2014/may/12/great-northern-rail-yard",
+      "tier": 2,
+      "evidence": "\"The yard would grow to be the biggest rail shop west of the Mississippi, including a 20-stall engine house and shops to repair engines and rail cars of all kinds.\"",
+      "conflicts": "HistoryLink dates the 20-stall engine house to 1895 (citing the Spokesman-Review, not seen). The tale gives no date."
+    },
+    {
+      "id": 9,
+      "claim": "In 1900 the Reverend Jonathan Edwards, a Spokane church leader, observed that the shops were \"the most important and completely equipped shops between St. Paul and the [west] coast.\"",
+      "source": "Hillyard Historic Business District, National Register of Historic Places Registration Form (Linda Yeomans, April 1, 2002), National Park Service",
+      "url": "https://npgallery.nps.gov/GetAsset/f332538b-65ed-4493-a760-3ee09e95a6d7",
+      "tier": 1,
+      "evidence": "\"In 1900, one of Spokane's church leaders, the Reverend Jonathan Edwards, observed, 'The Great Northern machine shops...are the most important and completely equipped shops between St. Paul and the [west] coast, and capable of turning out first-class work.'\"",
+      "conflicts": "Quoted second-hand in the nomination; Edwards's original text was not located. The tale says 'church leader', the nomination's wording; 'minister' was an inference and is dropped."
+    },
+    {
+      "id": 10,
+      "claim": "In 1912 the Great Northern raised larger shops costing close to a million dollars, fitted to overhaul 200 locomotives a year.",
+      "source": "Hillyard Historic Business District, National Register of Historic Places Registration Form (Linda Yeomans, April 1, 2002), National Park Service",
+      "url": "https://npgallery.nps.gov/GetAsset/f332538b-65ed-4493-a760-3ee09e95a6d7",
+      "tier": 1,
+      "evidence": "\"Great Northern operations grew in 1912, with the massive overhaul and erection of expanded shops ... With a cost close to one million dollars, the new shops were fully equipped to repair and rebuild 200 locomotives a year.\"",
+      "conflicts": null
+    },
+    {
+      "id": 11,
+      "claim": "Hillyard voted to incorporate in 1895 by a single vote, 45 to 44.",
+      "source": "HistoryLink.org, \"Spokane Neighborhoods: Hillyard -- Thumbnail History\"",
+      "url": "https://www.historylink.org/File/8406",
+      "tier": 3,
+      "evidence": "\"in 1895 an incorporation measure was passed by the narrowest of margins: 45 in favor and 44 against. However, incorporation did not last long.\"",
+      "conflicts": "Tier 3 only, repeated by the Discovery School timeline (https://discoveryrobots.org/spokanehistory/hillyard.html), which garbles it (it says Hill threatened April 1, 1896). A Reardan history wiki page (not loadable) reportedly says state records show incorporation August 12, 1895. The prose says \"so one history has it.\""
+    },
+    {
+      "id": 12,
+      "claim": "Hill objected to paying taxes to keep up a town government; in March 1896 a Spokane dispatch said Hillyard had ceased to be a municipal corporation.",
+      "source": "\"Town Disincorporated,\" Spokane dispatch of March 17, The Daily Morning Astorian (Astoria, Ore.), March 18, 1896, p. 1",
+      "url": "https://www.loc.gov/resource/sn96061150/1896-03-18/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"TOWN DISINCORPORATED. Spokane, March 17. President Hill, of the Great Northern, has had his way, and Hillyard has ceased to be a municipal corporation. The car shops of the Great Northern are located there, five miles from Spokane. Their location built the town. When the place took on airs and voted to incorporate, Hill fought the move, but was beaten. He objected to paying taxes to keep up the town government.\" (OCR cleaned: \"ha had\" to \"has had\", \"airs\", \"municl pal\".)",
+      "conflicts": "OCR of the 1896 page is poor in places; the passage was read from the page's text layer and cleaned. HistoryLink quotes a Spokesman-Review item of 1896 (\"Stir at Hillyard\") that Hill said incorporation \"must be vacated\"; the original was not found online."
+    },
+    {
+      "id": 13,
+      "claim": "Hill sent word that unless Hillyard was disincorporated he would remove the shops; the city government was legally ended in the courts (dispatch of March 17, 1896).",
+      "source": "\"Town Disincorporated,\" The Daily Morning Astorian, March 18, 1896, p. 1",
+      "url": "https://www.loc.gov/resource/sn96061150/1896-03-18/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"A short time ago he sent word to the town that unless it was disincorporated he would remove the shops. After many preliminaries the city government was legally killed today in the courts.\" The Anaconda Standard, March 28, 1896, p. 7 (https://www.loc.gov/resource/sn84036012/1896-03-28/ed-1/?sp=7) refers to \"President James J. Hill's announcement that the Great Northern shops would positively be removed from Hillyard.\" (OCR garbled in places.)",
+      "conflicts": "Wire dispatch, not an eyewitness account. The dispatch does not say the town yielded; the old prose 'the town gave in' is replaced with the dispatch's own fact."
+    },
+    {
+      "id": 14,
+      "claim": "In October 1899 Hill wrote to J. W. Withrow of Spokane that \"if it is decided to incorporate the town of Hillyard we will at once move our shops from that point.\"",
+      "source": "\"The town of Hillyard, Wash., must remain dry,\" Spokane Chronicle reprinted in The Anaconda Standard, October 14, 1899, p. 11",
+      "url": "https://www.loc.gov/resource/sn84036012/1899-10-14/ed-1/?sp=11",
+      "tier": 1,
+      "evidence": "\"St. Paul, Minn., Oct. 5.--To J. W. Withrop [Withrow], Esq., Spokane--Dear Sir: I am in receipt of your letter of the 2d inst., in regard to the proposition to incorporate the town of Hillyard. ... I may say that if it is decided to incorporate the town of Hillyard we will at once move our shops from that point. This we can very readily do at comparatively small expense; and if the agitation for incorporation continues we may very likely move the shops in any event. Yours truly, James J. Hill.\" (OCR cleaned; the addressee's name reads \"Withcrop\" in the OCR and \"Withrow\" is the likely reading.)",
+      "conflicts": "The addressee's name is an OCR reading. The letter is reprinted from the Spokane Chronicle, which was not seen directly."
+    },
+    {
+      "id": 15,
+      "claim": "The promoters of incorporation offered to leave the car shops outside the proposed limits, but Hill refused, fearing the limits would later be changed to take them in.",
+      "source": "The Anaconda Standard, October 14, 1899, p. 11",
+      "url": "https://www.loc.gov/resource/sn84036012/1899-10-14/ed-1/?sp=11",
+      "tier": 1,
+      "evidence": "\"The promoters of incorporation had hoped to secure Mr. Hill's consent by omitting the car shops from the limits of the proposed town; but it is now stated positively that he is decidedly opposed to this plan, believing that if the town is established the limits would soon be changed to include the car shops.\"",
+      "conflicts": null
+    },
+    {
+      "id": 16,
+      "claim": "By October 26, 1899 wire stories said the Great Northern had won its fight to prevent incorporation; the Topeka story framed the fight as one over saloons the company had kept out of its town.",
+      "source": "\"Wanted Saloons,\" Topeka State Journal, October 26, 1899, p. 8",
+      "url": "https://www.loc.gov/resource/sn82016014/1899-10-26/ed-1/?sp=8",
+      "tier": 1,
+      "evidence": "\"St. Paul, Minn., Oct. 26. It is announced here that the Great Northern has won in its fight to prevent the incorporation of the town of Hillyard, near Spokane.\" \"The sale of liquor has been rigidly forbidden. However, the outside population, which has floated in has clamored for saloons, which the better element and the railroad opposed.\" Headline \"Wanted Saloons.\" (OCR cleaned: 'ot' to 'of', 'posed' read as 'opposed'.)",
+      "conflicts": "The 2002 nomination lists saloons on Market Street in the 1895 city directory, so the wire story's framing may be partial. The tale reports it as 'the Topeka paper told it'. The Anaconda 'must remain dry' headline noted earlier could not be re-found in the OCR, so it is not used. The same story frames the dispute as outsiders wanting saloons against the railroad (\"The sale of liquor has been rigidly forbidden\") and calls Hillyard \"a town established and owned by the company.\" The 2002 nomination lists saloons on Market Street in the 1895 city directory, so that framing is not repeated."
+    },
+    {
+      "id": 17,
+      "claim": "Hillyard was incorporated in 1907.",
+      "source": "Hillyard Historic Business District, National Register of Historic Places Registration Form (Linda Yeomans, April 1, 2002), National Park Service",
+      "url": "https://npgallery.nps.gov/GetAsset/f332538b-65ed-4493-a760-3ee09e95a6d7",
+      "tier": 1,
+      "evidence": "\"In 1907, Hillyard was incorporated and legally recognized as a municipal township with increased boundaries to Crestline Street to the west, and north and south to Francis and Rich Avenues.\" The Hillyard High School nomination (https://npgallery.nps.gov/GetAsset/dc265d65-3366-41c9-8479-dc4a741e1946): the school district operated \"from 1907, when the town was incorporated, until 1924.\"",
+      "conflicts": "CONFLICT. HistoryLink 8406 (tier 3): \"In 1904 ... They incorporated the town of Hillyard -- but left the massive rail yards and shops outside of the incorporation.\" The Spokane city neighborhood profile (not loadable, 403) reportedly says 1907. The Reardan wiki page says local records usually date it 1905. The tale says 1907 per the two federal nominations and notes the dispute in the record box. That the yards stayed outside the limits: Spokesman-Review 2014 (\"placement of the extensive rail yard outside the city limits to avoid city taxes\") and HistoryLink. CUT from prose per checker: the parenthetical that the yards stayed outside the line rests only on HistoryLink (tier 3, dating it 1904); neither nomination says it, and the Spokesman 2014 line is about Spokane's limits. The page no longer says it."
+    },
+    {
+      "id": 18,
+      "claim": "Hill died in 1916 (eight years before the 1924 annexation).",
+      "source": "ledger/james-j-hill-empire-builder.json claim 28",
+      "url": "https://www.loc.gov/resource/sn83045462/1916-05-29/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "See that ledger: Hill died at his Summit Avenue residence in St. Paul at 9:30 a.m. on May 29, 1916.",
+      "conflicts": null
+    },
+    {
+      "id": 19,
+      "claim": "Hillyard was annexed to Spokane on October 5, 1924, after Spokane's suburbs had reached and passed it and Hillyard faced bills for streetlights, fire protection, water, paving, schools and sewers.",
+      "source": "Hillyard Historic Business District, National Register of Historic Places Registration Form (Linda Yeomans, April 1, 2002), National Park Service",
+      "url": "https://npgallery.nps.gov/GetAsset/f332538b-65ed-4493-a760-3ee09e95a6d7",
+      "tier": 1,
+      "evidence": "\"Finally, after years of internal debate, Hillyard was annexed to Spokane on October 5, 1924, increasing Spokane's population by 4,500.\" Also: \"The expensive need for streetlights, fire protection, less costly water, paved roads, schools and sewer upgrades led to Hillyard's annexation to Spokane.\" The Spokesman-Review (Aug. 11, 2023, 'first steps toward Hillyard's eventual annexation') confirms Hillyard voted for annexation in 1924.",
+      "conflicts": "HistoryLink and the Discovery School timeline give the vote as 808 to 681 in September 1924 (a March 1924 vote failed 600 to 595); the City of Spokane neighborhood profile reportedly says the same but was not loadable. No period newspaper count was found, so the tale gives no numbers."
+    },
+    {
+      "id": 20,
+      "claim": "After annexation Spokane renamed most Hillyard streets, and letters postmarked as late as the 1980s still arrived at the post office with the town written as 'Hillyard'.",
+      "source": "Hillyard Historic Business District, National Register of Historic Places Registration Form (Linda Yeomans, April 1, 2002), National Park Service",
+      "url": "https://npgallery.nps.gov/GetAsset/f332538b-65ed-4493-a760-3ee09e95a6d7",
+      "tier": 1,
+      "evidence": "\"The names for Market and Everett Streets were not changed, but all other street names in Hillyard were changed. ... letters postmarked as late as the 1980s continued to arrive at the post office with the town written as 'Hillyard.'\"",
+      "conflicts": "HistoryLink says the unchanged streets were Market and Diamond, the nomination says Market and Everett (and that Crown became Diamond). The tale does not name them."
+    },
+    {
+      "id": 21,
+      "claim": "Alex B. Colville, general foreman at Hillyard, convinced the company it could save over $100,000 by building its giant Mallet locomotives at Hillyard, though neither he nor his men had ever been inside a locomotive works. The nomination dates the 'golden era' of the operation to the last half of the 1920s.",
+      "source": "Hillyard Historic Business District, National Register of Historic Places Registration Form (Linda Yeomans, April 1, 2002), National Park Service",
+      "url": "https://npgallery.nps.gov/GetAsset/f332538b-65ed-4493-a760-3ee09e95a6d7",
+      "tier": 1,
+      "evidence": "\"After Jim Hill's death in 1916, local railroad man, Alex B. Colville, assumed leadership as general foreman of the Hillyard rail yards. He convinced the company that they could save over $100,000 if the proposed construction of the giant 'Mallet' locomotive could be built at the Hillyard yards. Neither Colville nor any of his employees, however, had ever been inside a locomotive works.\" The nomination also says the 'golden era' of the Hillyard operation 'started in the last half of the 1920s.'",
+      "conflicts": "HistoryLink 8406 gives a similar quote from an unnamed Hillyard foreman (\"none of us at Hillyard had even been inside a locomotive works\"), citing Perrin; HistoryLink adds that no engine had yet been built completely new in any American railroad shop, a boast the tale cuts."
+    },
+    {
+      "id": 22,
+      "claim": "The first Mallet rolled out of the Hillyard shops for its test run in the autumn of 1927.",
+      "source": "Hillyard Historic Business District, National Register of Historic Places Registration Form (Linda Yeomans, April 1, 2002), National Park Service",
+      "url": "https://npgallery.nps.gov/GetAsset/f332538b-65ed-4493-a760-3ee09e95a6d7",
+      "tier": 1,
+      "evidence": "\"on October 4, 1927, the Mallet ... rolled out of the Hillyard shops for its test run.\"",
+      "conflicts": "CONFLICT. HistoryLink: \"The first behemoth, called a class R-1 Mallet, steamed out of the Hillyard shops in November 1927.\" Spokane Historical item 636: \"In 1927 the employees of Great Northern completed engine No. 2034.\" The tale says only autumn 1927."
+    },
+    {
+      "id": 23,
+      "claim": "Between 1927 and 1930 the Hillyard shops turned out twenty-six of these big articulated Mallets: ten of the R-1 class (2034-2043, 1927-1928) and sixteen of the R-2 class (2044-2059, 1929-1930).",
+      "source": "American-Rails.com, \"Great Northern Steam Locomotives\"; The Spokesman-Review, May 12, 2014",
+      "url": "https://www.american-rails.com/greatsteam.html",
+      "tier": 2,
+      "evidence": "American-Rails: \"Baldwin built the first four R-1s, 2030-2033, in 1925, and the Great Northern shops built ten more, 2034-2043, in 1927 and 1928. ... The R-2s, 2044-2059, came out of the Hillyard shops in Spokane in 1929 and 1930.\" Spokesman-Review: \"Between 1927 and 1930, 26 were built there.\" Spokane Historical item 636: \"Great Northern 2051: This class R-2 articulated steam locomotive was built in the Hillyard shops in 1929.\"",
+      "conflicts": "The old page said \"at least twenty-six\" R-1s; they were 10 R-1 and 16 R-2 (26 total). The Pacific Northwest Railroad Archive caption (atom.pnrarchive.org, photograph CRAGNMISC005) says 16 Mallets were produced at Hillyard 1927 to 1930, which matches the R-2 count only. HistoryLink says \"at least 26\" R-1s, which conflates the classes. The tale trusts American-Rails with the Spokesman total. American-Rails is a hobby site (tier 2); builder rosters were not seen."
+    },
+    {
+      "id": 24,
+      "claim": "The Mallets were meant for heavy freight over the Rockies and Cascades.",
+      "source": "Hillyard Historic Business District, National Register of Historic Places Registration Form (Linda Yeomans, April 1, 2002), National Park Service",
+      "url": "https://npgallery.nps.gov/GetAsset/f332538b-65ed-4493-a760-3ee09e95a6d7",
+      "tier": 1,
+      "evidence": "\"The behemoth engine ... was designed to haul the country's heaviest loads like timber, grain, or iron ore over the Cascade and Rocky Mountain ranges.\" American-Rails: \"Simple 2-8-8-2s replaced the Mikados and Santa Fes on the mountain freight between 1925 and 1930.\"",
+      "conflicts": "HistoryLink says Rocky Mountain passes only. The old page's Stampede and switchback references are cut."
+    },
+    {
+      "id": 25,
+      "claim": "For a brief time in the 1920s the Hillyard-built Mallets were the biggest and most powerful of their kind before another builder's engine passed them.",
+      "source": "Kara Briggs, \"Tracking an Era,\" The Spokesman-Review, January 5, 1995",
+      "url": "https://spokesman.com/stories/1995/jan/05/tracking-an-era-local-history-buffs-are-trying-to",
+      "tier": 2,
+      "evidence": "\"For a brief time in the 1920s, Hillyard workers made the longest, most powerful locomotive, but it was quickly surpassed in size and power by one made elsewhere.\"",
+      "conflicts": "The nomination says \"largest locomotive steam engine in the world for that time\"; American-Rails (citing Drury) calls the R-2 \"the most powerful simple articulateds in the world.\" The tale uses the qualified Spokesman wording."
+    },
+    {
+      "id": 26,
+      "claim": "Percy Achre hired on as a switchman in 1940 and rose to yardmaster and then terminal superintendent for the whole Spokane area; he recalled that every car ran down the yard's grade with a switchman on the handbrake \"so the cars wouldn't hit too hard,\" and that too many men died or lost legs.",
+      "source": "Kara Briggs, \"Tracking an Era,\" The Spokesman-Review, January 5, 1995",
+      "url": "https://spokesman.com/stories/1995/jan/05/tracking-an-era-local-history-buffs-are-trying-to",
+      "tier": 2,
+      "evidence": "\"Achre started as a switchman on the railroad in 1940. ... 'Hillyard was on a descending grade. Every car had a handbrake with a switchman attending it so the cars wouldn't hit too hard,' he said. 'Many of these were hazardous jobs. ... Too many died to talk about. Some lost legs.' In time, Achre was promoted to yard master, and eventually terminal superintendent for the whole Spokane area.\"",
+      "conflicts": "Recollection recorded in 1995; no period record of his career was sought. Source is a 1995 piece by staff writer Kara Briggs; the tale says 'a newspaper reporter'."
+    },
+    {
+      "id": 27,
+      "claim": "A 1995 Spokesman-Review story said about 6,000 workers made their living at the Hillyard yard at its peak, and a Hillyard museum president repeated the figure in 2009.",
+      "source": "Kara Briggs, \"Tracking an Era,\" The Spokesman-Review, January 5, 1995",
+      "url": "https://spokesman.com/stories/1995/jan/05/tracking-an-era-local-history-buffs-are-trying-to",
+      "tier": 2,
+      "evidence": "\"At its peak 6,000 workers made their livings on the Hillyard yard.\" The Spokesman-Review, Aug. 6, 2009 (https://www.spokesman.com/stories/2009/aug/06/showing-off-hillyard-history/): Tom Heckler, \"In its prime, the railroad employed 6,000 workers.\"",
+      "conflicts": "Briggs (1995) gives the figure unattributed; Tom Heckler, identified in the 2009 story as president of the Hillyard Fire and Rail Museum, repeats it. No payroll record found. Spokane Historical says 1,300+ employees in the 1950s. The old page said 'local historians say'; the tale now attributes it to the newspaper and the museum president."
+    },
+    {
+      "id": 28,
+      "claim": "In 1954 Great Northern announced a modernization program to bring the Hillyard yard into the diesel era, and in those years the railroad counted more than 1,300 employees there.",
+      "source": "Spokane Historical, \"Great Northern Railway\" (item 636), Eastern Washington University",
+      "url": "https://spokanehistorical.org/items/show/636",
+      "tier": 2,
+      "evidence": "\"In 1954 they announced a modernization program to bring the Hillyard rail yard into the diesel-era. ... During this time Great Northern employed more than 1,300 people in Hillyard and the annual wage bill added up to more than $6,000,000.\" Cites \"Hillyard and the Great Northern Railway 1892-1954,\" a pamphlet for the opening of the new diesel shops, Nov. 19-20, 1954 (not seen).",
+      "conflicts": "HistoryLink (tier 3) and the Spokesman-Review (1995: the shop \"was converted to a diesel repair shop,\" never again with its steam-era status) agree in outline."
+    },
+    {
+      "id": 29,
+      "claim": "The Great Northern merged into the Burlington Northern in 1970 and work drained away from Hillyard.",
+      "source": "ledger/james-j-hill-empire-builder.json claim 23; The Spokesman-Review, April 8, 2019",
+      "url": "https://spokesman.com/stories/2019/apr/08/great-northern-railroad",
+      "tier": 2,
+      "evidence": "Spokesman-Review 2019: \"The Great Northern merged with the Northern Pacific Railway, the Chicago, Burlington and Quincy Railroad and the Spokane, Portland & Seattle Railway to become the Burlington Northern in 1970.\" Kara Briggs 1995: Burlington Northern lines \"didn't include Hillyard\"; \"By 1980, Hillyard lacked the industry that had been its reason for existence.\"",
+      "conflicts": "Spokesman 2014 and HistoryLink say 1968 for the merger; 1970 is the effective date (see the James J. Hill ledger)."
+    },
+    {
+      "id": 30,
+      "claim": "The Hillyard shops officially closed on October 4, 1982.",
+      "source": "Spokane Historical, \"Great Northern Railway\" (item 636), Eastern Washington University",
+      "url": "https://spokanehistorical.org/items/show/636",
+      "tier": 2,
+      "evidence": "\"The shops officially closed on October 4, 1982 ushering in a new era for Hillyard.\"",
+      "conflicts": "HistoryLink: \"the closing of the last remnants of the rail yards in 1982.\" Kara Briggs 1995 says workers were in the yard \"from 1890 to 1980.\" Tier 2 single source for the exact day. The Yardley relocation (Wikipedia only) is cut."
+    },
+    {
+      "id": 31,
+      "claim": "From the yards' first season (1892) to the shops' closing (1982) is ninety years.",
+      "source": "Arithmetic from claims 6 and 30",
+      "url": "https://npgallery.nps.gov/GetAsset/f332538b-65ed-4493-a760-3ee09e95a6d7",
+      "tier": 1,
+      "evidence": "The nomination: \"The huge rail yard was constructed in 1892, the same year Hillyard was planned and platted.\" Closing: claim 30.",
+      "conflicts": null
+    },
+    {
+      "id": 32,
+      "claim": "The Hillyard Historic Business District on North Market Street was added to the National Register of Historic Places in 2002.",
+      "source": "National Park Service, NPGallery, Hillyard Historic Business District, NRIS 02000860",
+      "url": "https://npgallery.nps.gov/AssetDetail/NRIS/02000860",
+      "tier": 1,
+      "evidence": "\"Hillyard Historic Business District; National Register Information System ID: 02000860; Date Published: 8/9/2002; Spokane; N. 4912-5220 Market St., E. 3108-3117 Olympia Ave.\"",
+      "conflicts": "The tale says 2002; the NPS record's date (Aug. 9, 2002) is the listing record date."
+    },
+    {
+      "id": 33,
+      "claim": "The Kehoe Building at Market and Olympic was built in 1907 by Thomas Kehoe, a saloonkeeper who settled in Hillyard after a cousin found him work with the Great Northern, and his wife Agnes; the Kehoe name is on its facade.",
+      "source": "Spokane Historical, \"Agnes and Thomas Kehoe: Hillyard's First Couple\" (item 638), Eastern Washington University",
+      "url": "https://spokanehistorical.org/items/show/638",
+      "tier": 2,
+      "evidence": "\"Thomas left first ... settled in Hillyard upon meeting up with a cousin who found him work with the Great Northern Railroad station. ... The success of the saloon allowed the Kehoes to build their own building on the corner of Market and Olympic in 1907. ... The building still stands, look up and you can see the Kehoe name on the lintel.\" The 2002 nomination names the Kehoe block among the 1907 buildings.",
+      "conflicts": "Not checked on the ground in 2026. Spokane Historical says the name is on the lintel; the 2002 nomination (tier 1) describes 'a center, diamond-shaped parapet with the word \"KEHOE\" in relief' and the tale says only 'facade'. Kehoe 'headed for Seattle' per Spokane Historical; the tale says he settled after a cousin found him work."
+    },
+    {
+      "id": 34,
+      "claim": "Murals in the business district depict the rail yards; one, painted in 1994, includes a portrait of James J. Hill.",
+      "source": "Spokane Historical, \"Hillyard Murals: Painting Hillyard's Past\" (item 640), Eastern Washington University",
+      "url": "https://spokanehistorical.org/items/show/640",
+      "tier": 2,
+      "evidence": "\"In the summer of 1994, they hired Tom Quinn to complete a mural on the corner of Wellesley and Market ... The 16 by 53-foot piece of art depicts the former rail yards and a portrait of James J. Hill.\" \"Hillyard now has over 10 official murals and 13 total located throughout the business district.\"",
+      "conflicts": "Tier 2 page of unknown date (accessed 2026-12-16); not confirmed on the ground."
+    },
+    {
+      "id": 35,
+      "claim": "As of 2014 the former shop area was heavily contaminated with lead and other heavy metals, and Burlington Northern entered it in Washington's voluntary cleanup program in 2004.",
+      "source": "The Spokesman-Review, \"Then and Now: Great Northern Rail Yard,\" May 12, 2014",
+      "url": "https://spokesman.com/then-and-now/2014/may/12/great-northern-rail-yard",
+      "tier": 2,
+      "evidence": "\"The former shop area is heavily contaminated with lead and other heavy metals from years of industrial activity. Burlington Northern entered the property into Washington State's voluntary cleanup program in 2004.\"",
+      "conflicts": "As of 2014; current status not checked. 'Vacant' was dropped from the prose; Briggs 1995 ('the vacant fields and that old black water tower') is the only source for it."
+    }
+  ],
+  "leads_not_used": [
+    {
+      "item": "Hillyard shops 'ninety years' (dek): Great Northern repaired engines there ninety years.",
+      "status": "Rephrased: yards built 1892, shops closed Oct 4, 1982; shops were cut back to local service after the 1970 merger per HistoryLink, so 'ninety years' is the span, not continuous full operation."
+    },
+    {
+      "item": "'Fur traders called it Horse Plains' (HistoryLink: Hudson's Bay fur traders).",
+      "status": "Tier 3 only; the NRHP nomination says tribes named Wild Horse Prairie. Cut."
+    },
+    {
+      "item": "'By 1900 about 350 men drew Great Northern pay' and 'by 1916 some 4,000 souls'.",
+      "status": "HistoryLink only (tier 3); cut. The nomination's 4,500 added to Spokane at annexation is not used either."
+    },
+    {
+      "item": "The first locomotive completely built in an American railroad shop (Hillyard).",
+      "status": "Only a Pacific Northwest Railroad Archive photo caption and a foreman's recollection in HistoryLink; cut."
+    },
+    {
+      "item": "Work moved to Yardley when the shops closed.",
+      "status": "Only Wikipedia; cut."
+    },
+    {
+      "item": "Spokane city Hillyard neighborhood profile PDF (annexation vote, 1907 incorporation).",
+      "status": "Returned HTTP 403 to automated fetch; not circumvented; not cited."
+    },
+    {
+      "item": "Spokesman-Review 1896 'Stir at Hillyard', Oct 6 1897 article, 1895 'prosperous suburb' article.",
+      "status": "Spokane papers are not in Chronicling America; quoted only second-hand in HistoryLink and the nomination."
+    },
+    {
+      "item": "Spokane Press and Spokane Daily Chronicle coverage of the 1904/1907 incorporation and 1924 vote.",
+      "status": "Not reachable as searchable text; incorporation year left in conflict."
+    },
+    {
+      "item": "Hillyard Fire and Rail Museum / Hillyard Heritage Museum current hours.",
+      "status": "Open Saturdays and by appointment in 2009 (Spokesman-Review); current status unverified; not mentioned in the prose."
+    }
+  ],
+  "period_photos": [
+    {
+      "item": "Spokane Public Library Northwest Room, Libby Studios and Washington State Digital Archives photos of Hillyard shops and R-2 No. 2051 (1929)",
+      "status": "Seen as listings only; rights unchecked; none selected."
+    }
+  ],
+  "verification": {
+    "checker": "independent subagent (separate from the writer); opened every claim's source",
+    "rounds": [
+      {
+        "round": 1,
+        "date": "2026-12-16",
+        "result": "FAIL",
+        "fails": [
+          "Claim 17: 'yards stayed outside the line' is supported only by HistoryLink (tier 3, 1904); cut it or attribute it. Spokesman 2014 line is about Spokane's limits.",
+          "Prose: 'The town gave in' is an inference, not in the dispatch.",
+          "Prose: Wild Horse Prairie was named by tribes, not 'old-timers'; Edwards is a 'church leader' not 'minister'; Kehoe 'first came for a GN job' misstates his story; 'newspaperman' should be 'reporter'; lintel vs parapet disagreement.",
+          "Present-tense 'old shop ground is vacant' rests on 1995/2014 sources; hedge or verify.",
+          "Current h1 ('Built by an Empire Builder') and current dek ('shops built and mended the engines for ninety years') overstate; see meta_and_dek.",
+          "Meta description 'built giant Mallets in 1927' narrows 1927 to 1930.",
+          "Sources box: American-Rails (hobby site) and newspaper pieces sit under 'Scholarly and institutional'; HistoryLink label is honest ('used as a lead')."
+        ]
+      },
+      {
+        "round": 2,
+        "date": "2026-12-16",
+        "result": "PASS",
+        "fails": [
+          "PENDING, not a prose error: stories/hillyard-hills-yard.html still has the old h1 and <title> ('Built by an Empire Builder'), and stories.json still has the OLD dek ('...for ninety years its shops built and mended the engines...'). The coordinator described the final dek, but stories.json (checked now) has not been updated. Apply the proposed h1 and dek before shipping.",
+          "Ledger housekeeping (optional): claim 16 conflicts field says the Anaconda 'must remain dry' headline could not be re-found; it is on the claim-14 page."
+        ]
+      }
+    ],
+    "headline": "approved by Kevin 2026-12-17, applied: Hillyard: The Railroad Town That Wore Jim Hill's Name"
+  }
+}

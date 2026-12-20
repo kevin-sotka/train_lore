@@ -93,7 +93,7 @@
           "label2": "96 killed"
         },
         {
-          "at": "two hundred miles north",
+          "at": "up north across the line in British Columbia",
           "year": "March 4",
           "label": "Rogers Pass, British Columbia",
           "label2": "58 killed"
@@ -102,7 +102,7 @@
     },
     {
       "type": "photo",
-      "at": "It was the same storm, near enough.",
+      "at": "It was the same run of storms, near enough.",
       "src": "hermit-range-1880s.jpg",
       "credit": "The Selkirks above the C.P.R. station at Glacier, 1880s · Notman & Son",
       "kb": [
@@ -120,7 +120,7 @@
     },
     {
       "type": "photo",
-      "at": "until the slopes above Rogers Pass",
+      "at": "until the slopes above the pass",
       "src": "pass-carroll-1887.jpg",
       "credit": "Rogers Pass and Mount Carroll on the C.P.R., 1887 · William McFarlane Notman",
       "kb": [
@@ -139,7 +139,7 @@
     {
       "type": "lower",
       "layer": "over",
-      "at": "until the slopes above Rogers Pass",
+      "at": "until the slopes above the pass",
       "until": "had thought to build.",
       "name": "Rogers Pass",
       "role": "Selkirk Mountains, British Columbia · Canadian Pacific Railway"
@@ -225,16 +225,16 @@
       ]
     },
     {
-      "type": "stat",
+      "type": "lower",
       "layer": "over",
-      "at": "Two hundred Japanese laborers",
+      "at": "Japanese and English, Irish and Scots",
       "until": "dropped a great deal.",
-      "big": "200",
-      "small": "laborers spent their winters clearing the pass"
+      "name": "The section crews",
+      "role": "Japanese, English, Irish, Scots, Swedes, Danes and Poles"
     },
     {
       "type": "photo",
-      "at": "Some winters the snow fell deeper",
+      "at": "Railroad men didn't sugar it",
       "src": "glacier-house-1909.jpg",
       "credit": "Glacier House and the Illecillewaet Glacier, 1909 · William McFarlane Notman",
       "kb": [
@@ -252,37 +252,45 @@
     },
     {
       "type": "quote",
-      "at": "They sent the living up the mountain",
-      "until": "On the night of the fourth",
-      "src": "slide-1910.jpg",
-      "text": "They sent the living up the mountain to dig out the dead ground, and the mountain, not being finished, took the diggers too."
+      "at": "The portion of the line immediately east",
+      "until": "Late on the afternoon",
+      "src": "glacier-station-1887.jpg",
+      "text": "The portion of the line immediately east of Rogers Pass is admitted by railroad men to be about the most dangerous piece of track in the whole mountain division."
+    },
+    {
+      "type": "lower",
+      "layer": "over",
+      "at": "The portion of the line immediately east",
+      "until": "Late on the afternoon",
+      "name": "The Spokane Press",
+      "role": "March 5, 1910"
     },
     {
       "type": "datecard",
-      "at": "On the night of the fourth of March",
+      "at": "Late on the afternoon of the fourth of March",
       "src": "slide-1910.jpg",
       "eyebrow": "Rogers Pass, British Columbia · Canadian Pacific Railway",
       "date": "March 4, 1910",
-      "line": "Night. A slide buries the line near the summit, and a crew goes up to dig it out."
+      "line": "Afternoon. A slide off Mount Cheops buries the line at the summit, and a crew goes up to dig it out."
     },
     {
       "type": "cut",
-      "at": "buried the track under a great cold wall",
-      "title": "ROGERS PASS · NIGHT OF MARCH 4, 1910",
+      "at": "buried the main line at the summit",
+      "title": "ROGERS PASS · MARCH 4, 1910",
       "first": {
-        "at": "buried the track under a great cold wall"
+        "at": "buried the main line at the summit"
       },
       "plow": {
-        "at": "A rotary plow came up"
+        "at": "A rotary plow bit a trench"
       },
       "crew": {
-        "at": "and a crew of laborers came behind it"
+        "at": "and a crew of laborers worked down inside that trench"
       },
       "dark": {
         "at": "They worked into the dark"
       },
       "second": {
-        "at": "And then the second slide came."
+        "at": "And then, near midnight, the second slide came."
       },
       "bury": {
         "at": "It buried the rotary plow."
@@ -303,7 +311,7 @@
     },
     {
       "type": "photo",
-      "at": "Here is the part the record handles poorly",
+      "at": "Here is the part a tale has to get right.",
       "src": "slide-1910.jpg",
       "credit": "Digging out a slide at snow shed 14, Rogers Pass, March 5, 1910 · Revelstoke Museum & Archives",
       "kb": [
@@ -320,8 +328,16 @@
       ]
     },
     {
+      "type": "stat",
+      "layer": "over",
+      "at": "Thirty-two of the fifty-eight dead",
+      "until": "When the first list",
+      "big": "32",
+      "small": "of the 58 dead were Japanese laborers"
+    },
+    {
       "type": "photo",
-      "at": "They had crossed an ocean",
+      "at": "When the first list of the missing",
       "src": "glacier-station-1887.jpg",
       "credit": "Glacier House and the C.P.R. station below Rogers Pass, 1887 · William McFarlane Notman",
       "kb": [
@@ -339,10 +355,36 @@
     },
     {
       "type": "quote",
-      "at": "Wellington is remembered with a passenger list.",
-      "until": "That is the quiet cruelty",
-      "src": "wellington-town.jpg",
-      "text": "Wellington is remembered with a passenger list. Rogers Pass is remembered with an estimate."
+      "at": "25 white men and 10 Japanese",
+      "until": "and even the count was wrong.",
+      "src": "slide-1910.jpg",
+      "text": "25 white men and 10 Japanese"
+    },
+    {
+      "type": "photo",
+      "at": "Their names came three days later",
+      "src": "hermit-range-1880s.jpg",
+      "credit": "The Selkirks above the C.P.R. station at Glacier, 1880s · Notman & Son",
+      "kb": [
+        [
+          1.12,
+          40,
+          70
+        ],
+        [
+          1.0,
+          50,
+          50
+        ]
+      ]
+    },
+    {
+      "type": "lower",
+      "layer": "over",
+      "at": "On the eighth of March",
+      "until": "each man had come from.",
+      "name": "Tairiku Nippo",
+      "role": "Vancouver · March 8, 1910 · printed all 32 names"
     },
     {
       "type": "photo",
@@ -418,32 +460,6 @@
     },
     {
       "type": "photo",
-      "at": "Later still they drove the Mount Macdonald Tunnel",
-      "src": "connaught-west.jpg",
-      "credit": "The Connaught Tunnel, west portal, about 1918 · photographer unknown",
-      "kb": [
-        [
-          1.0,
-          50,
-          60
-        ],
-        [
-          1.12,
-          50,
-          72
-        ]
-      ]
-    },
-    {
-      "type": "lower",
-      "layer": "over",
-      "at": "the Mount Macdonald Tunnel",
-      "until": "longer yet.",
-      "name": "Mount Macdonald Tunnel",
-      "role": "Opened 1988 · 9.1 miles under the Selkirks"
-    },
-    {
-      "type": "photo",
       "at": "The pass that had eaten section crews",
       "src": "pass-carroll-1887.jpg",
       "credit": "Rogers Pass and Mount Carroll on the C.P.R., 1887 · William McFarlane Notman",
@@ -476,14 +492,19 @@
       "src": "pass-carroll-1887.jpg",
       "items": [
         {
-          "at": "Wikipedia's history",
-          "t": "1910 Rogers Pass avalanche",
-          "by": "Wikipedia"
+          "at": "The Spokane Press and other newspapers",
+          "t": "The Spokane Press and other newspapers, March 1910",
+          "by": "Chronicling America, Library of Congress"
         },
         {
-          "at": "And The Inlander",
-          "t": "The Inlander",
-          "by": "Spokane, Washington"
+          "at": "Overwhelmed, from the Revelstoke",
+          "t": "Overwhelmed: Remembering the March 4, 1910 Avalanche",
+          "by": "Revelstoke Museum & Archives"
+        },
+        {
+          "at": "And the Japanese Canadian Citizens",
+          "t": "March 4, 1910 Rogers Pass Avalanche",
+          "by": "JCCA Bulletin"
         }
       ],
       "more": "Full source list with the tale at meatbagmade.com"

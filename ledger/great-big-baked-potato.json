@@ -1,0 +1,360 @@
+{
+  "post": "stories/great-big-baked-potato.html",
+  "question": "Where did the Great Big Baked Potato come from, who made it famous, and how much of the origin story can be traced to its own time?",
+  "researched": "2026-12-17",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Hazen J. Titus became the Northern Pacific's superintendent of dining cars in 1908; in July 1908 he was the assistant to the dining service's superintendent, F. M. Finch.",
+      "source": "The Billings Gazette (Billings, Mont.), July 10, 1908, p. 5, via Chronicling America, Library of Congress",
+      "url": "https://www.loc.gov/resource/sn84036008/1908-07-10/ed-1/?sp=5",
+      "tier": 1,
+      "evidence": "\"F. M. Finch, formerly superintendent of the Montana division of the Northern Pacific and who is now superintendent of the dining service of that road, arrived in the city yesterday with his assistant superintendent, Mr. Titus.\" By November 27, 1908 the same paper calls \"H. J. Titus, superintendent of the service.\"",
+      "conflicts": "Chronicling America OCR is garbled; quotation cleaned of OCR errors, words unchanged. Tacoma Tales says he was 'named superintendent of dining cars' in 1908; the July 1908 item shows him still an assistant that summer, so 'new to the job' in fall 1908 is consistent."
+    },
+    {
+      "id": 2,
+      "claim": "The usual story puts Titus on a first trip over the line on the North Coast Limited in the fall of 1908, where he overheard two Yakima Valley farmers complain that no one wanted their 2-pound potatoes, and he ordered a bushel.",
+      "source": "Paul Dorpat, \"Potato On Parade,\" The Seattle Times, January 23, 1994",
+      "url": "https://archive.seattletimes.com/archive/?date=19940123&slug=1891001",
+      "tier": 2,
+      "evidence": "\"Titus, Northern Pacific Railroad's new superintendent of dining cars, became the P.T. Barnum of tubers while on his inaugural trip aboard the North Coast Limited. He overheard two Yakima Valley potato farmers complain that no one wanted their 2-pound spuds. Titus ordered a bushel and the rest is history. ... The superintendent made his trip in the fall of 1908.\"",
+      "conflicts": "Retellings differ: Key, Lock & Lantern says 'late 1908', 'two passengers ... involved in the farming business ... discussing the recent potato crop in Washington' and that he arranged to buy 'a supply'; the Northwest Railway Museum says 'several bushels'. No 1908 to 1915 newspaper found tells the overheard-conversation story; the 1915 Tacoma Times gives a different account (claim 5). The page says 'the way it is usually told'."
+    },
+    {
+      "id": 3,
+      "claim": "The overheard-conversation story comes from late retellings (1994 and after), and no period newspaper found tells it.",
+      "source": "Paul Dorpat, \"Potato On Parade,\" The Seattle Times, January 23, 1994 ; David Hamilton, \"Hazen Titus Makes a Silk Purse from a Sow's Feed,\" Key, Lock & Lantern no. 180 (Northern Pacific Railway Historical Association / KL&L magazine), pp. 10-13",
+      "url": "https://archive.seattletimes.com/archive/?date=19940123&slug=1891001",
+      "tier": 2,
+      "evidence": "Dorpat's 1994 column and Hamilton's KL&L article are the earliest tellings found; the 1915 Tacoma Times feature (claim 5) and the 1917 Tacoma Times items (claims 23 and 24) call Titus the originator of the Great Big Baked Potato but never mention an overheard conversation.",
+      "conflicts": "This is a statement about the searches made (Chronicling America full-text searches 1908 to 1917, Billings Gazette, Tacoma Times, Spokane Press, Wenatchee Daily World). Washington state newspaper archives and Seattle papers were not searched exhaustively. TODO for book: Seattle Times archive 1909, Railway Age Gazette 1914."
+    },
+    {
+      "id": 4,
+      "claim": "In 1908 the Northern Pacific dining service used several hundred tons of potatoes a year, and in November 1908 Titus, then its superintendent, recommended that the company buy a 40-acre tract near Billings to grow potatoes, vegetables and poultry for the dining cars.",
+      "source": "\"To Raise Spuds\" / farm item, The Billings Gazette (Billings, Mont.), November 27, 1908, p. 6, via Chronicling America, Library of Congress",
+      "url": "https://www.loc.gov/resource/sn84036008/1908-11-27/ed-1/?sp=6",
+      "tier": 1,
+      "evidence": "\"It is highly probable that the dining car service of the Northern Pacific railway system will acquire a 40 acre tract of land near Billings for the raising of potatoes, vegetables of all kinds, and that they will go into the poultry business for consumption on the dining cars of that road. The acquiring of such a tract has been recommended to the company by H. J. Titus, superintendent of the service ... Several hundred tons of potatoes are consumed each year in the dining car service.\"",
+      "conflicts": "Chronicling America OCR is garbled; quotation cleaned of OCR errors, words unchanged. Headline and column partly garbled; text read from the Chronicling America OCR. No later item found confirming the farm was bought. The Nov. 27 item says only that the service consumes several hundred tons a year; the Dec. 4, 1908 Gazette says Titus had just begun buying Billings potatoes (see claim 6). No paper shows Titus buying potatoes 'by the ton' in summer 1908, so the page heading was changed to 'A Man Thinking About Potatoes in Bulk'."
+    },
+    {
+      "id": 5,
+      "claim": "The Tacoma Times said in 1915 that Titus was the son of a Chicago newspaperman, that the idea of using the Great Big Baked Potato as an advertising stunt seized him in 1909, that he had to wait a long time before it was appreciated, and that he got farmers to raise big potatoes by refusing to buy small ones.",
+      "source": "\"Increased Size of Potato Eight Times,\" The Tacoma Times (Tacoma, Wash.), May 12, 1915, p. 8, via Chronicling America, Library of Congress",
+      "url": "https://www.loc.gov/resource/sn88085187/1915-05-12/ed-1/?sp=8",
+      "tier": 1,
+      "evidence": "\"Hazen J. Titus, now head of the Northern Pacific dining car department, increased the weight of potatoes by indirection, it is true. That is, he compelled the farmers to raise that kind by refusing to buy the small, weazened variety. ... He is the son of a Chicago newspaperman. In 1909 the big idea seized him, the idea of utilizing 'The Great Big Baked Potato' as an advertising stunt for the Northern Pacific. At that, he had to wait around a long time before his idea was appreciated.\"",
+      "conflicts": "Chronicling America OCR is garbled; quotation cleaned of OCR errors, words unchanged. The OCR reads 'weaz ened' across a line break; I read it as the period spelling 'weazened' (a variant of 'wizened') and the page prints it that way, but I did not view the page image to confirm. Light-hearted wire feature; a figure ('over 4,000,000') for his previous year's buying is too garbled to use. The paper says the potato went 'from five or six ounces to 32' and 'a 2-pound spud', which is a promotional exaggeration of 'eight times' for the whole Northwest crop."
+    },
+    {
+      "id": 6,
+      "claim": "Big potatoes in the dining service also came from Montana: in November 1908 Titus took one of the big potatoes from a Billings exhibit and put it in the observation car of No. 1 with a sign reading 'Raised in the Yellowstone Valley, near Billings, Montana.'",
+      "source": "\"To Raise Spuds\" / farm item, The Billings Gazette (Billings, Mont.), November 27, 1908, p. 6, via Chronicling America, Library of Congress",
+      "url": "https://www.loc.gov/resource/sn84036008/1908-11-27/ed-1/?sp=6",
+      "tier": 1,
+      "evidence": "\"Mr. Titus took one of the big potatoes from the local exhibit and placed it in the observation car of No. 1, going east, with a sign on it which read, 'Raised in the Yellowstone Valley, near Billings, Montana.'\" And on Dec. 4, 1908 (Billings Gazette): \"The entire crop of one rancher has been purchased and Mr. Titus is desirous of getting several cars of Billings potatoes.\"",
+      "conflicts": "Chronicling America OCR is garbled; quotation cleaned of OCR errors, words unchanged."
+    },
+    {
+      "id": 7,
+      "claim": "Sources disagree on where the potatoes were grown: Streamliner Memories says around Yakima and Montana, 'not (contrary to popular belief) in Idaho'; Key, Lock & Lantern says that by 1915 farms in Washington, Idaho, Montana and Alaska's Matanuska Valley all contributed giant spuds; the 1908 Billings papers show Yellowstone Valley potatoes (claim 6).",
+      "source": "\"The Great Big Baked Potato,\" Streamliner Memories ; David Hamilton, \"Hazen Titus Makes a Silk Purse from a Sow's Feed,\" Key, Lock & Lantern no. 180 (Northern Pacific Railway Historical Association / KL&L magazine), pp. 10-13",
+      "url": "https://streamlinermemories.info/?p=3700",
+      "tier": 3,
+      "evidence": "\"The potatoes themselves weren't grown there [at the NP's Kent farms] but further east around Yakima and (according to yesterday's brochure) somewhere in Montana, but not (contrary to popular belief) in Idaho.\" (Streamliner Memories.) Hamilton, KL&L #180 p. 13: \"It was reported that two million potatoes were sought by the Northern Pacific commissary to supply trains during 1915... Farms in Washington, Idaho, and Montana, and the Matanuska Valley region of Alaska all contributed giant spuds to the cause.\"",
+      "conflicts": "Tier 3 hobbyist site, citing an undated brochure it does not name. Corroborated for Montana by the 1908 Billings Gazette (claim 6) and for the Yakima Valley by Dorpat and Hamilton. Hamilton (Tier 2) names Idaho among the 1915 supplying areas, so the old subtitle's Idaho is not simply false for later years, but no period source found puts the first Great Big Baked Potatoes there and Streamliner Memories (Tier 3, citing an unnamed brochure) says not Idaho. The page reports the disagreement and does not pick. The 'popular belief' in Idaho is attested only by Streamliner Memories' parenthetical."
+    },
+    {
+      "id": 8,
+      "claim": "Potatoes over two pounds baked partly raw or tough; the commissary chefs found that baking them slowly for two hours in an oven with a pan of water cooked them evenly.",
+      "source": "David Hamilton, \"Hazen Titus Makes a Silk Purse from a Sow's Feed,\" Key, Lock & Lantern no. 180 (Northern Pacific Railway Historical Association / KL&L magazine), pp. 10-13",
+      "url": "http://www.klnl.org/magazine/kllpotato.pdf",
+      "tier": 2,
+      "evidence": "\"The main problem encountered when cooking a potato that weighed over two pounds was that it would invariably turn out partially undercooked or tough. The chefs of the Northern Pacific commissary went right to work, and soon discovered that by slowly baking the giant spuds for two hours in an oven containing a pan of water, the resulting product was evenly cooked and delicious.\"",
+      "conflicts": "CONFLICT: the Northwest Railway Museum says 'a metal kebob to distribute low heat evenly through the whole potato' and Rails to Trails says a baking rack with a metal spike; the old page said spike. The page says accounts differ and does not pick. Hamilton (KL&L) cites no source for the pan of water. No period recipe found."
+    },
+    {
+      "id": 9,
+      "claim": "The ideal potato weighed about two pounds.",
+      "source": "\"Increased Size of Potato Eight Times,\" The Tacoma Times (Tacoma, Wash.), May 12, 1915, p. 8, via Chronicling America, Library of Congress",
+      "url": "https://www.loc.gov/resource/sn88085187/1915-05-12/ed-1/?sp=8",
+      "tier": 1,
+      "evidence": "\"by demanding a 2-pound spud from the farmers hereabouts he has caused the potato crop of the Northwest to increase its size eight times.\" Also: Dorpat (1994): '2-pound spuds'.",
+      "conflicts": "The Northwest Railway Museum says the farmers' potatoes ran '2 to 5 pounds' (page uses two pounds and says some ran larger); Hamilton says potatoes 'over two pounds' were the problem. Hubbard (1915, as quoted by Hamilton) described them as 'nine inches long and four inches in diameter'. The old page's 'five-pound monsters' as the usual size is cut."
+    },
+    {
+      "id": 10,
+      "claim": "The first Great Big Baked Potato was served beginning February 9, 1909, as 'Netted Gem Bakers' aboard the 47 dining cars of the North Coast Limiteds between Seattle and St. Paul, for 10 cents.",
+      "source": "Paul Dorpat, \"Potato On Parade,\" The Seattle Times, January 23, 1994",
+      "url": "https://archive.seattletimes.com/archive/?date=19940123&slug=1891001",
+      "tier": 2,
+      "evidence": "\"Beginning the following Feb. 9, the first of these 'Netted Gem Bakers' was served aboard the 47 dining cars of the North Coast Limiteds between Seattle and St. Paul, Minn. The price was 10 cents.\"",
+      "conflicts": "Hamilton (KL&L): 'In February of 1909'. No 1909 menu or newspaper confirming the exact day was found. The old page's 'about $3.25 today' is unsourced (Streamliner Memories says about $2.50; the Northwest Railway Museum says roughly $3.50) and is cut."
+    },
+    {
+      "id": 11,
+      "claim": "A song about the potato, whose verses toast 'Doctor Spud', says it 'only cost ten cents', served with a spoon and butter, on the North Coast train.",
+      "source": "Kim Davenport, \"The Great Big Baked Potato Song,\" Tales of Tacoma, Tacoma Historical Society, February 4, 2023",
+      "url": "https://tacomatales.org/2023/02/04/the-great-big-baked-potato-song/",
+      "tier": 2,
+      "evidence": "\"Then wandered into dinner and there met Doctor Spud. Twas laying on a platter sure something just immense, Served with a spoon and butter and it only cost ten cents.\"",
+      "conflicts": "Lyrics as transcribed by the Tacoma Historical Society from the sheet music. The sheet music itself (University of Colorado library copy) was not opened. The old page named three authors (N. R. Streeter, H. Caldwell, Oliver George); I could not confirm that and the names are cut."
+    },
+    {
+      "id": 12,
+      "claim": "The potato was served with a large silver spoon and a pat of butter.",
+      "source": "Paul Dorpat, \"Potato On Parade,\" The Seattle Times, January 23, 1994",
+      "url": "https://archive.seattletimes.com/archive/?date=19940123&slug=1891001",
+      "tier": 2,
+      "evidence": "Titus \"came up with silver-plated spoons, letter openers, inkwells, blotters, lucky medallions, mechanical pencils, pennants, statuettes, aprons, sheet music, menus and a platoon of postcards all of which featured a giant tuber split down the middle, crowned with a huge pat of butter and served with a large silver spoon.\" (Dorpat, quoting William McKenzie, Dining Car Line to the Pacific)",
+      "conflicts": "Second-hand through McKenzie's book, which I did not read. Streamliner Memories describes 'the same spoon (with the NP logo) and pat of butter as in other Great Big Baked Potato ads.'"
+    },
+    {
+      "id": 13,
+      "claim": "Top Northern Pacific officials doubted a potato should be the center of advertising until an official, on a trip east on the Pennsylvania Railroad, overheard a diner wish he could order 'one of those Great Big Baked Potatoes', and the slogan 'The Route of the Great Big Baked Potato' got the green light.",
+      "source": "David Hamilton, \"Hazen Titus Makes a Silk Purse from a Sow's Feed,\" Key, Lock & Lantern no. 180 (Northern Pacific Railway Historical Association / KL&L magazine), pp. 10-13",
+      "url": "http://www.klnl.org/magazine/kllpotato.pdf",
+      "tier": 2,
+      "evidence": "\"At first, some of the top brass of the Northern Pacific had their doubts about using something as foolish as a potato as the centerpiece of a promotional effort. However, on a trip east on the Pennsylvania Railroad, one official overheard a dining car patron mention to his companion that he wished he could order 'one of those Great Big Baked Potatoes' that were served on the Northern Pacific ... the green light was given to advertise the Northern Pacific Railway as 'The Route of the Great Big Baked Potato.'\"",
+      "conflicts": "Single secondary telling (Hamilton), no date and no source given. The page tells it as that article's story. The date the slogan first appeared was not found."
+    },
+    {
+      "id": 14,
+      "claim": "A Northern Pacific advertisement of July 3, 1912 promoted its famous dining car service, eggs, milk and cream from its own poultry and dairy farms, and 'those Great Big Baked Potatoes'.",
+      "source": "Northern Pacific advertisement, The Tacoma Times (Tacoma, Wash.), July 3, 1912, p. 8, via Chronicling America, Library of Congress",
+      "url": "https://www.loc.gov/resource/sn88085187/1912-07-03/ed-1/?sp=8",
+      "tier": 1,
+      "evidence": "\"...with dining cars and Northern Pacific Famous Dining Car Service, with Eggs, Milk and Cream from Our Own Poultry and Dairy Farms; the Choicest Meats and ... the Best Markets' and those GREAT BIG BAKED POTATOES.\"",
+      "conflicts": "Chronicling America OCR is garbled; quotation cleaned of OCR errors, words unchanged. Middle of the ad is garbled; only the words quoted are used. This is the earliest period use of the phrase found; the slogan 'Route of the Great Big Baked Potato' itself was not found in a period source."
+    },
+    {
+      "id": 15,
+      "claim": "Titus's merchandise included silver-plated spoons, letter openers, inkwells, blotters, lucky medallions, mechanical pencils, pennants, statuettes, aprons, sheet music, menus and postcards, and he organized a 'Great Big Baked Potato Booster Club'.",
+      "source": "Paul Dorpat, \"Potato On Parade,\" The Seattle Times, January 23, 1994",
+      "url": "https://archive.seattletimes.com/archive/?date=19940123&slug=1891001",
+      "tier": 2,
+      "evidence": "\"Titus even organized a 'Great Big Baked Potato Booster Club.'\" and the McKenzie list quoted in claim 12.",
+      "conflicts": "Second-hand through McKenzie. The Booster Club's membership coins (old page) and Garnet-pattern china were not found in any source and are cut."
+    },
+    {
+      "id": 16,
+      "claim": "A steaming Great Big Baked Potato float went down First Avenue in Seattle in the 1912 Potlatch Days parade.",
+      "source": "Paul Dorpat, \"Potato On Parade,\" The Seattle Times, January 23, 1994",
+      "url": "https://archive.seattletimes.com/archive/?date=19940123&slug=1891001",
+      "tier": 2,
+      "evidence": "\"Hazen Titus' steaming Great Big Baked Potato parading its way south on First Avenue. The potato reached the intersection of University Street ... moments after it was photographed here just south of Union Street during the 1912 Potlatch Days parade.\"",
+      "conflicts": "Photograph caption; the photograph itself was not seen."
+    },
+    {
+      "id": 17,
+      "claim": "A 40-foot-long lighted potato topped the Northern Pacific's Seattle commissary, which opened in 1914; its eyes blinked and the butter 'glowed intermittently', per a Railway Age Gazette report.",
+      "source": "David Hamilton, \"Hazen Titus Makes a Silk Purse from a Sow's Feed,\" Key, Lock & Lantern no. 180 (Northern Pacific Railway Historical Association / KL&L magazine), pp. 10-13",
+      "url": "http://www.klnl.org/magazine/kllpotato.pdf",
+      "tier": 2,
+      "evidence": "\"When the Northern Pacific's new commissary building in Seattle opened in 1914, it was adorned with a giant potato replica on the roof, which measured 40 feet long and 18 feet in diameter. According to a report in the Railway Age Gazette, the potato was electrically lighted so that its eyes would blink on and off, and the huge cube of butter would 'glow intermittently.'\"",
+      "conflicts": "I could not find the Railway Age Gazette item itself; page uses 'a report said'. Dorpat says '40-foot-long, 18-foot-tall cutout' that 'for decades lit up the roof line' of the commissary on Third Avenue. Sizes disagree on the second dimension, so the page gives only '40 feet long'. TrailLink says the potato 'may be gone'."
+    },
+    {
+      "id": 18,
+      "claim": "The sign for decades lit the roofline of the commissary on Third Avenue, south of Royal Brougham Way.",
+      "source": "Paul Dorpat, \"Potato On Parade,\" The Seattle Times, January 23, 1994",
+      "url": "https://archive.seattletimes.com/archive/?date=19940123&slug=1891001",
+      "tier": 2,
+      "evidence": "\"Many people remember another of Titus' variations, the 40-foot-long, 18-foot-tall cutout baked potato that for decades lit up the roof line of Northern Pacific's commissary on Third Avenue, south of Royal Brougham Way.\"",
+      "conflicts": "Written 1994, so the location is as remembered by Dorpat. 'For decades' is not documented."
+    },
+    {
+      "id": 19,
+      "claim": "There was sheet music for a song, 'Great Big Baked Potato', that Rails to Trails dates to 1913; the cover shows the potato, and the sheet music also carries ten photographs of NP dining car specialties.",
+      "source": "\"The Great Big Baked Potato,\" Streamliner Memories ; \"The Great Big Baked Potato,\" TrailLink, Rails to Trails Conservancy (story developed with Rails to Trails magazine)",
+      "url": "https://streamlinermemories.info/?p=3700",
+      "tier": 3,
+      "evidence": "\"Besides the Great Big Baked Potato on the cover, the sheet music also has ten photos of NP dining car specialties.\" (Streamliner Memories). TrailLink caption: \"the sheet music used for the image on the left dates to 1913. Image Courtesy University of Colorado, Music Library.\"",
+      "conflicts": "Tier 3 for the date. The sheet music was not seen directly. The source does not say where the ten photographs appear (an earlier draft said 'on the back'; cut). The song's lyrics (claim 11) name 'Doctor Spud' and the NP's farm at Paradise."
+    },
+    {
+      "id": 20,
+      "claim": "Dr. Harvey Wiley, who had left the federal government for the Good Housekeeping Institute, endorsed the Northern Pacific's food in 1913, as 'a model for every railroad and hotel in America.'",
+      "source": "David Hamilton, \"Hazen Titus Makes a Silk Purse from a Sow's Feed,\" Key, Lock & Lantern no. 180 (Northern Pacific Railway Historical Association / KL&L magazine), pp. 10-13",
+      "url": "http://www.klnl.org/magazine/kllpotato.pdf",
+      "tier": 2,
+      "evidence": "\"In 1913, he [Titus] obtained the endorsement of Dr. Harvey Wiley, who had recently resigned as Commissioner of the U.S. Food and Drug Administration to join the Good Housekeeping Institute. Dr. Wiley praised the Northern Pacific's food as 'a model for every railroad and hotel in America.'\"",
+      "conflicts": "Second-hand through Hamilton (the original is a 1913 NP ink blotter). The page avoids 'head of the FDA'; Wiley led the Bureau of Chemistry, which preceded the FDA. A 1917 Tacoma Times editorial (claim 23) also quotes Wiley praising Titus."
+    },
+    {
+      "id": 21,
+      "claim": "Porterfield, a historian of railroad dining, says the Great Northern answered with a Baked Wenatchee Apple.",
+      "source": "\"The Great Big Baked Potato,\" TrailLink, Rails to Trails Conservancy (story developed with Rails to Trails magazine)",
+      "url": "https://www.traillink.com/historic-places/the-great-big-baked-potato",
+      "tier": 3,
+      "evidence": "\"The Great Northern Railway, a competitor to the NP, 'was not to be outdone,' said Porterfield. 'They answered with a Baked Wenatchee Apple,' featuring fruit grown in the eponymous Wenatchee Valley.\"",
+      "conflicts": "Tier 3, second-hand (Rails to Trails quoting James D. Porterfield, Dining by Rail). No Great Northern menu or period source found; the old page's 'Rome Beauty' and 'two and a half times larger than a McIntosh' are not repeated."
+    },
+    {
+      "id": 22,
+      "claim": "In April 1917 Titus, 'superintendent of the N. P. dining car department and originator of the Great Big Baked Potato,' announced war gardens, with potatoes in particular, along the Northern Pacific.",
+      "source": "\"N. P. To Grow Big Potatoes,\" The Tacoma Times, April 30, 1917, p. 8, via Chronicling America, Library of Congress",
+      "url": "https://www.loc.gov/resource/sn88085187/1917-04-30/ed-1/?sp=8",
+      "tier": 1,
+      "evidence": "\"War potatoes, instead of fine lawns and flower beds, will be raised at all stations along the line of the Northern Pacific railway, it was announced Monday by Hazen J. Titus, superintendent of the N. P. dining car department and originator of the 'Great Big Baked Potato.' Spuds in particular will be raised, but beans, corn, onions and other vegetables will also be grown during war time.\"",
+      "conflicts": "Chronicling America OCR is garbled; quotation cleaned of OCR errors, words unchanged."
+    },
+    {
+      "id": 23,
+      "claim": "A May 1917 Tacoma Times editorial said Titus, 'famous for years as the man who brought forth the great big baked potato,' was being considered for a major's post in the Army quartermaster's corps, and quoted Dr. Harvey Wiley saying no one could fill the job as well.",
+      "source": "\"The Man For the Job\" (editorial), The Tacoma Times, May 1, 1917, p. 4, via Chronicling America, Library of Congress",
+      "url": "https://www.loc.gov/resource/sn88085187/1917-05-01/ed-1/?sp=4",
+      "tier": 1,
+      "evidence": "\"Hazen J. Titus, famous for years as the man who brought forth the 'great, big baked potato' for one of the northwest railways, a man who has made dining car service an art, is being considered for the appointment of major in the quartermaster's corps. ... to repeat the words of Dr. Harvey Wiley, the eminent food specialist, 'there is no one in the country who can fill the position in the quartermaster's corps as well as Mr. Titus.'\"",
+      "conflicts": "Chronicling America OCR is garbled; quotation cleaned of OCR errors, words unchanged. The Apr. 30 item (claim 22) and this May 1 editorial are one day apart. The editorial says only that he was 'being considered'; whether he was appointed was not found."
+    },
+    {
+      "id": 24,
+      "claim": "On May 8, 1917 the Tacoma Times reported the Great Big Baked Potato had gone from the Northern Pacific's dining cars to cut waste.",
+      "source": "\"Great Big Baked Potato Will Go,\" The Tacoma Times, May 8, 1917, p. 5, via Chronicling America, Library of Congress",
+      "url": "https://www.loc.gov/resource/sn88085187/1917-05-08/ed-1/?sp=5",
+      "tier": 1,
+      "evidence": "\"The famous 'Great Big Baked Potato' has gone from the dining cars of the N. P. railroad, the dining car department announces. The road has decided to cut down waste. Parts of the potatoes are nearly always left.\"",
+      "conflicts": "Chronicling America OCR is garbled; quotation cleaned of OCR errors, words unchanged. Dakota Datebook (Prairie Public, 2017/2022) reports the NP announced on April 6, 1917 it would cut luxuries including the giant baked potato, with Titus as the man who introduced it, at the start of the U.S. war effort."
+    },
+    {
+      "id": 25,
+      "claim": "The potato was back by 1937: a Northern Pacific magazine ad of that year shows a child examining the Great Big Baked Potato, which is as big as her head.",
+      "source": "Northern Pacific advertisement, 1937, unidentified magazine (collector scan on the Internet Archive, 'Northern Pacific -1937A')",
+      "url": "https://archive.org/details/NorthernPacific1937A",
+      "tier": 1,
+      "evidence": "Archive description: \"here's a smiling child examining the Great Big Baked Potato, which is as big as her head. Head west in air-conditioned comfort; go riding or see cowboys (picture). Published in an unidentified magazine in 1937.\"",
+      "conflicts": "The description is a collector's, from an eBay seller's scan; the magazine is unidentified, so the year is the scanner's attribution. TrailLink also dates Minnesota Historical Society photos of the potato to c. 1930 and 1962."
+    },
+    {
+      "id": 26,
+      "claim": "A brochure said to date from the late 1930s reported 14 tons of coffee, 27 tons of butter, 50 tons of poultry and 265 tons of potatoes a year.",
+      "source": "\"The Great Big Baked Potato,\" TrailLink, Rails to Trails Conservancy (story developed with Rails to Trails magazine)",
+      "url": "https://www.traillink.com/historic-places/the-great-big-baked-potato",
+      "tier": 3,
+      "evidence": "\"A brochure estimated to be from the late 1930s proudly noted that each year the line went through some 14 tons of coffee, 27 tons of butter, 50 tons of poultry, and 265 tons of potatoes.\"",
+      "conflicts": "Tier 3, second-hand; I have not seen the brochure, and I could not tell whether the figures are for the whole railroad or only for certain trains. The page says so. The source text has a dash after 'poultry'; replaced with a comma here. For scale: in 1908 the Billings Gazette said the service used 'several hundred tons of potatoes' a year (claim 4)."
+    },
+    {
+      "id": 27,
+      "claim": "The Northern Pacific merged with the Great Northern and the Burlington to become Burlington Northern in 1970.",
+      "source": "\"Great Northern, Northern Pacific, and Chicago, Burlington & Quincy merge to become the Burlington Northern Railroad on March 3, 1970,\" HistoryLink.org Essay 7532",
+      "url": "https://www.historylink.org/file/7532",
+      "tier": 3,
+      "evidence": "\"On March 3, 1970, the Great Northern Railway, the Northern Pacific Railroad, and the Chicago Burlington & Quincy Railroad merge to become the Burlington Northern Railroad.\"",
+      "conflicts": "Tier 3. Other sources give March 2, 1970. The page says only 'in 1970'. TrailLink also says the NP survived 'until merging with other lines in 1970'."
+    },
+    {
+      "id": 28,
+      "claim": "The Northern Pacific Railway Museum in Toppenish, Washington, preserves an NP depot built in 1911 and railroad collection, with a regular season of May 1 through October 15.",
+      "source": "Northern Pacific Railway Museum, Toppenish, Wash., website",
+      "url": "https://nprymuseum.org",
+      "tier": 2,
+      "evidence": "\"Regular season · May 1st–October 15th. Closed for the season, open for Toy Train Christmas!\" ... \"Explore our 1911 depot and railroad collection.\"",
+      "conflicts": "As of December 17, 2026 (when the page was read; the source has a dash after 'season', replaced here with a comma); hours and seasons can change. The museum's home, visit, depot, about and collection pages did not mention the potato when checked December 17, 2026. The Northwest Railway Museum in Snoqualmie holds a souvenir 'Great Big Baked Potato' letter opener in its collection (its blog, claim 29); whether it is on display was not found."
+    },
+    {
+      "id": 29,
+      "claim": "A souvenir Great Big Baked Potato letter opener is in the Northwest Railway Museum's collection.",
+      "source": "\"A Spectacular Spud Travels the Rails,\" Northwest Railway Museum (Snoqualmie, Wash.)",
+      "url": "https://trainmuseum.org/a-spectacular-spud-travels-the-rails/",
+      "tier": 2,
+      "evidence": "Photo caption on the museum's blog: \"Souvenir 'Great Big Baked Potato' letter opener. NRM Collection, 2025.002.002.\"",
+      "conflicts": "Collection holding only; no information on display. Blog also says the potatoes weighed '2 to 5 pounds' and that Titus 'ordered several bushels', which differs from Dorpat's 'a bushel'."
+    },
+    {
+      "id": 30,
+      "claim": "The light-up potato on the commissary roof 'may be gone' (Rails to Trails' hedge); what became of the building was not found.",
+      "source": "\"The Great Big Baked Potato,\" TrailLink, Rails to Trails Conservancy (story developed with Rails to Trails magazine)",
+      "url": "https://www.traillink.com/historic-places/the-great-big-baked-potato",
+      "tier": 3,
+      "evidence": "\"The light-up spud atop the NP's commissary may be gone, and its fine dining cars are no more, but traces of the NP's past can be found in museum depots.\"",
+      "conflicts": "Tier 3. 'May be gone' is the source's hedge; the fate of the commissary building was not found. The page says 'may be gone', matching the source."
+    }
+  ],
+  "leads_not_used": [
+    {
+      "item": "Railway Age Gazette (1914) description of the Seattle commissary and the 40-foot potato.",
+      "status": "Item not found online (searches of Internet Archive and the web); used only as reported by Hamilton (KL&L)."
+    },
+    {
+      "item": "Elbert Hubbard, A Little Journey to the Yellowstone (1915), 'spud superbus' passage and J. W. Stewart in The Poster, both as quoted by Hamilton.",
+      "status": "Hubbard's 1915 booklet checked in the Internet Archive scan (littlejourneytoy334hubb) and no potato or Titus passage was found; the Montana History Portal copy would not download. Not used."
+    },
+    {
+      "item": "Lillian Russell 1915 promotional postcard (Wikimedia Commons file, source an eBay listing).",
+      "status": "Tier 3 only; cut from the page."
+    },
+    {
+      "item": "Fort Dearborn Hotel, Chicago, 1916 serving the potatoes with an NP label (old page).",
+      "status": "Mentioned by Hamilton (KL&L #180 p. 13: served in the Fort Dearborn Hotel dining room with an NP label) without a cited source; no primary record found; not used."
+    },
+    {
+      "item": "'Every line between Chicago and Minneapolis made the trip in the same 400 minutes' (Porterfield, via Rails to Trails).",
+      "status": "Second-hand, implausible for the distance and not specific to the NP; cut."
+    },
+    {
+      "item": "Booster Club membership coins on eBay; Garnet-pattern china.",
+      "status": "Garnet-pattern china is mentioned by Streamliner Memories as the plate in NP ads, and collectibles appear on auction sites and in Hamilton's photo credits (Railroad Memories Auctions); coins and the rest were not confirmed from a primary source; not used."
+    },
+    {
+      "item": "Song authors N. R. Streeter, H. Caldwell, Oliver George (old page).",
+      "status": "Not confirmed; the sheet music (University of Colorado Music Library) was not opened. TODO for book: get the Colorado digital copy."
+    },
+    {
+      "item": "Library of Congress Bain photograph c. 1912 of Titus with Dr. Harvey Wiley, A. D. Charlton and Dr. George Ainslee (LC-B2-2693-4, per Hamilton).",
+      "status": "Catalog record not located by the search tool. TODO: pull from loc.gov Prints & Photographs (Bain Collection)."
+    },
+    {
+      "item": "Hamilton's figures: 365,000 potatoes in the first year, nearly 790,000 by 1913, two million sought in 1915; farms in Washington, Idaho, Montana and Alaska's Matanuska Valley (KL&L).",
+      "status": "Hamilton's Idaho and Alaska supply areas are now reported in claim 7 as a source disagreement; the other figures are not used."
+    }
+  ],
+  "period_photos": [
+    {
+      "item": "Northern Pacific ad, 1937, child with the Great Big Baked Potato (Internet Archive scan of an unidentified magazine).",
+      "url": "https://archive.org/details/NorthernPacific1937A",
+      "rights": "Collector scan; copyright not checked; do not reuse without clearing."
+    },
+    {
+      "item": "1912 Potlatch Days parade photograph of the potato float on First Avenue (described in Dorpat's 1994 column; photographer not named).",
+      "url": "https://archive.seattletimes.com/archive/?date=19940123&slug=1891001",
+      "rights": "Not located; check the Seattle Times and MOHAI."
+    }
+  ],
+  "verification": {
+    "checker": "independent subagent",
+    "rounds": [
+      {
+        "round": 1,
+        "date": "2026-12-17",
+        "result": "FAIL",
+        "fails": [
+          "Idaho: sources disagree, not 'no source'",
+          "claim 4 and heading overstated Titus buying by the ton",
+          "'on the back' of sheet music unsupported",
+          "claim 30 'is gone' vs 'may be gone'",
+          "Fort Dearborn and Garnet china wording",
+          "next day not next month; weazened; unsourced superlative"
+        ]
+      },
+      {
+        "round": 2,
+        "date": "2026-12-17",
+        "result": "PASS",
+        "fails": []
+      },
+      {
+        "round": "lead fix",
+        "date": "2026-12-17",
+        "result": "fixed by lead, not re-checked",
+        "fails": [
+          "'put the potatoes in the Yellowstone Valley' reworded to 'show Titus buying and displaying Yellowstone Valley potatoes'"
+        ]
+      }
+    ],
+    "headline": "approved by Kevin 2026-12-17, applied: The Great Big Baked Potato"
+  }
+}

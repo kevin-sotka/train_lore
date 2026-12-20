@@ -1,0 +1,380 @@
+{
+  "post": "stories/great-northern-strike-1894.html",
+  "question": "How did the American Railway Union win the April 1894 strike on James J. Hill's Great Northern, and how did that lead into the Pullman boycott?",
+  "researched": "2026-12-14",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Hill pushed the Great Northern to salt water without a federal land grant and it came through the Panic of 1893 solvent, while the NP, UP and Santa Fe went into receivership.",
+      "source": "ledger/james-j-hill-empire-builder.json claims 12 and 18-22",
+      "url": "https://www.historylink.org/file/8115",
+      "tier": 3,
+      "evidence": "HistoryLink 8115: \"During 1893 the Northern Pacific ..., the Union Pacific, and the Atchison, Topeka, & Santa Fe all went bankrupt, leaving the Great Northern the only solvent transcontinental line.\" Receiverships confirmed in Helena Independent Aug. 16 and Dec. 24, 1893, and Omaha Daily Bee Oct. 14, 1893 (see that ledger).",
+      "conflicts": null
+    },
+    {
+      "id": 2,
+      "claim": "By April 1894 the Great Northern faced an imminent wage cut, the third in less than eight months; the pending cut threatened to reduce average monthly pay to $40 when the cheapest lodging in Butte was $26 a month.",
+      "source": "Tamara C. Truer, \"Eugene V. Debs, James J. Hill and the Great Northern Railway's Strike of 1894,\" Ramsey County History, Spring 1990",
+      "url": "https://rchs.com/wp-content/uploads/2015/11/RCHS_Spring1990_Truer.pdf",
+      "tier": 2,
+      "evidence": "\"Deteriorating working conditions and an imminent wage cut, the third in less than eight months, were creating tremendous dissatisfaction among the workers. The pending cut threatened to reduce the average worker's monthly pay to $40 at a time when the cheapest lodging in Butte, Montana, (a major layover station for workers) was $26 a month.\"",
+      "conflicts": "ILHS dates three completed cuts to August 1893, January 1894 and March 1894. The Globe's award text says common labor had been paid the reduced rate 'since November 1893'. The tale avoids exact dates and the record box notes the disagreement."
+    },
+    {
+      "id": 3,
+      "claim": "The reduction amounted to $146,500 a month according to Hill's figures; the ARU combined all classes of employees and won its restoration; 'Practically everything was conceded.'",
+      "source": "Testimony of Eugene V. Debs, U.S. Strike Commission, Aug. 1894, in Report on the Chicago Strike (GPO, 1895) (transcription)",
+      "url": "https://www.marxists.org/archive/debs/works/1894/940825-debs-testimonytostrikecommission.pdf",
+      "tier": 1,
+      "evidence": "\"A reduction of wages amounting to $146,500 a month, according to the figures of President Hill, was made there. The American Railway Union organized and combined within its organization all classes of employees, and it made a stand for the restoration of that $146,500 a month ... Practically everything was conceded, and the board of arbitration itself, composed of representative business men of the cities of St. Paul and Minneapolis\"",
+      "conflicts": "Debs is an interested party. In the same answer he says the restoration came 'on the 1st day of May' and then 'on the 1st day of September'; the latter is evidently a slip. The Globe's report of the settlement (claim 28) says Hill 'could not restore at once the full wages paid to the other classes of help'; Truer: 'not as complete as Debs desired'; MNHS: Hill accepted 'most' of the demands. The tale says 'most' and presents Debs's 'practically everything' as his own claim."
+    },
+    {
+      "id": 4,
+      "claim": "The craft brotherhoods were separate by trade; many workers were represented, if at all, by separate craft unions; Debs founded the ARU in 1893 to unify all railroad workers.",
+      "source": "Tamara C. Truer, \"Eugene V. Debs, James J. Hill and the Great Northern Railway's Strike of 1894,\" Ramsey County History, Spring 1990",
+      "url": "https://rchs.com/wp-content/uploads/2015/11/RCHS_Spring1990_Truer.pdf",
+      "tier": 2,
+      "evidence": "\"the diverse number of job classifications, not all treated or paid equally, and all represented, if at all, by separate craft unions or brotherhoods, such as the Brotherhood of Locomotive Firemen. Recognizing this as a basic problem, Debs founded the American Railway Union in 1893. The union was intended to replace the brotherhoods and abolish craft divisions in order to unify all railroad workers\"",
+      "conflicts": null
+    },
+    {
+      "id": 5,
+      "claim": "Debs, of Terre Haute, Indiana, had been ARU president since it was instituted June 20, 1893 (ten months before April 1894).",
+      "source": "Testimony of Eugene V. Debs, U.S. Strike Commission, Aug. 1894, in Report on the Chicago Strike (GPO, 1895) (transcription)",
+      "url": "https://www.marxists.org/archive/debs/works/1894/940825-debs-testimonytostrikecommission.pdf",
+      "tier": 1,
+      "evidence": "\"Eugene V. Debs, 38; Terre Haute, Indiana; am at present President of the American Railway Union\"; \"Ever since it was instituted, June 20, 1893.\"",
+      "conflicts": null
+    },
+    {
+      "id": 6,
+      "claim": "Great Northern workers contacted the ARU about their conditions.",
+      "source": "Tamara C. Truer, \"Eugene V. Debs, James J. Hill and the Great Northern Railway's Strike of 1894,\" Ramsey County History, Spring 1990",
+      "url": "https://rchs.com/wp-content/uploads/2015/11/RCHS_Spring1990_Truer.pdf",
+      "tier": 2,
+      "evidence": "\"Some of the workers contacted the American Railway Union about the conditions.\"",
+      "conflicts": null
+    },
+    {
+      "id": 7,
+      "claim": "On April 13, 1894, the men demanded that General Manager Case restore wages in effect before the first cut, and the strike began; at Helena the men quit at noon ('At the stroke of 12 the men all left their posts', pull quote).",
+      "source": "The Anaconda Standard, Apr. 14, 1894, p. 7 (Helena dispatch, Apr. 13)",
+      "url": "https://www.loc.gov/resource/sn84036012/1894-04-14/ed-1/?sp=7",
+      "tier": 1,
+      "evidence": "Demand to \"General Manager Case\": \"unless the wages, schedule, and rules of all classes of employes that were in effect prior to the first cut ... are restored ... all classes of employes will quit work at 12 o'clock, noon, this 13th day of April\"; \"The strike on the Great Northern system was inaugurated here at noon. At the stroke of 12 the men all left their posts\"",
+      "conflicts": "OCR cleaned. Truer says Case was told on April 13 that a strike would begin 'the next day'; the Anaconda Standard reports the walkout at noon on April 13."
+    },
+    {
+      "id": 8,
+      "claim": "W. J. Riker, chairman of the Great Northern board of adjustment, told the Anaconda Standard at Great Falls that the entire road from St. Paul to the Pacific coast was tied up.",
+      "source": "The Anaconda Standard, Apr. 14, 1894, p. 7 (Great Falls report)",
+      "url": "https://www.loc.gov/resource/sn84036012/1894-04-14/ed-1/?sp=7",
+      "tier": 1,
+      "evidence": "\"W. J. Riker, chairman of the board of adjustment of the Great Northern system, called at the Standard office this evening and in response to inquiries said\"; \"The entire road from St. Paul to the Pacific coast is now tied up.\"",
+      "conflicts": "OCR cleaned. Riker spoke in person; the old wording 'wired' was corrected."
+    },
+    {
+      "id": 9,
+      "claim": "The strike shut the Great Northern down completely for 18 days; workers joined the ARU at about 2,000 a day.",
+      "source": "Illinois Labor History Society, Gene Debs and the American Railway Union; Tamara C. Truer, \"Eugene V. Debs, James J. Hill and the Great Northern Railway's Strike of 1894,\" Ramsey County History, Spring 1990",
+      "url": "http://www.illinoislaborhistory.org/labor-history-articles/gene-debs-and-the-american-railway-union",
+      "tier": 2,
+      "evidence": "ILHS: \"The Great Northern was completely shut down for 18 days, and wages were restored as a result of an arbitration award. Workers were joining the ARU at the rate of 2,000 a day!\" Truer: \"The strike had lasted only eighteen days.\"",
+      "conflicts": "Globe May 2: 'two weeks and two days of weary waiting' (counted differently)."
+    },
+    {
+      "id": 10,
+      "claim": "At Helena strikers uncoupled the mail car to send it east, since it was 'no part of the strikers' plan to stop the United States mail'; the superintendent ordered the train not to leave.",
+      "source": "The Anaconda Standard, Apr. 14, 1894, p. 7",
+      "url": "https://www.loc.gov/resource/sn84036012/1894-04-14/ed-1/?sp=7",
+      "tier": 1,
+      "evidence": "\"two men, delegated for that purpose, uncoupled the mail car from the coaches ... for it was no part of the strikers' plan to stop the United States mail\"; \"the superintendent had given express orders that the train should not leave the station\"",
+      "conflicts": "OCR cleaned. Old tale said the mails moved because the men chose not to fight the government; corrected."
+    },
+    {
+      "id": 11,
+      "claim": "Hill offered a reward for men who stayed on the job; the brotherhoods asked their men to return to work, but the ARU held the workers.",
+      "source": "Tamara C. Truer, \"Eugene V. Debs, James J. Hill and the Great Northern Railway's Strike of 1894,\" Ramsey County History, Spring 1990",
+      "url": "https://rchs.com/wp-content/uploads/2015/11/RCHS_Spring1990_Truer.pdf",
+      "tier": 2,
+      "evidence": "\"At this point Hill acted, offering a reward for men who remained on the job.\"; \"though the Brotherhoods complied with Hill and made a plea for their men to return to work, it was the new union that held the greater interest of the workers.\"",
+      "conflicts": null
+    },
+    {
+      "id": 12,
+      "claim": "Hill asked President Cleveland for federal troops; Cleveland refused.",
+      "source": "Tamara C. Truer, \"Eugene V. Debs, James J. Hill and the Great Northern Railway's Strike of 1894,\" Ramsey County History, Spring 1990",
+      "url": "https://rchs.com/wp-content/uploads/2015/11/RCHS_Spring1990_Truer.pdf",
+      "tier": 2,
+      "evidence": "\"Hill, who had heavily supported Grover Cleveland's presidential campaign, begged the president for federal troops to crush the strike, but Cleveland refused.\"",
+      "conflicts": "Single tier 2 source; not found in period papers read."
+    },
+    {
+      "id": 13,
+      "claim": "In Butte two of the largest mining companies (Boston & Montana, 700 men; Butte & Boston, 300) shut down; Butte merchants and shippers wrote Hill that they were 'sustaining great losses' from the strike since the 13th.",
+      "source": "Saint Paul Daily Globe, May 2, 1894, p. 2",
+      "url": "https://www.loc.gov/resource/sn90059522/1894-05-02/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"In Butte city two of the largest mining companies were compelled to close down. The Boston & Montana company, employing 700 men, and the Butte & Boston company, with a force of 300 men, are now lying still\"; \"causing a strike since the 13th of the present month\"; \"We, the merchants and shippers of Butte, are being seriously inconvenienced and are sustaining great losses\"",
+      "conflicts": "OCR cleaned."
+    },
+    {
+      "id": 14,
+      "claim": "Debs arrived in St. Paul April 18, 1894, and Hill met Debs on April 25.",
+      "source": "Tamara C. Truer, \"Eugene V. Debs, James J. Hill and the Great Northern Railway's Strike of 1894,\" Ramsey County History, Spring 1990",
+      "url": "https://rchs.com/wp-content/uploads/2015/11/RCHS_Spring1990_Truer.pdf",
+      "tier": 2,
+      "evidence": "\"When Debs arrived in St. Paul on April 18, 1894\"; \"On April 25, Hill met with Debs in Room No. 27 of the Great Northern Building in St. Paul.\"",
+      "conflicts": null
+    },
+    {
+      "id": 15,
+      "claim": "The St. Paul Chamber of Commerce demanded arbitration before a committee headed by Charles Pillsbury of Minneapolis; the committee granted nearly all the wage demands.",
+      "source": "Tamara C. Truer, \"Eugene V. Debs, James J. Hill and the Great Northern Railway's Strike of 1894,\" Ramsey County History, Spring 1990; Saint Paul Daily Globe, May 2, 1894, p. 1",
+      "url": "https://rchs.com/wp-content/uploads/2015/11/RCHS_Spring1990_Truer.pdf",
+      "tier": 2,
+      "evidence": "Truer: \"brought back a demand by the Chamber that Hill and Debs come to arbitration before a select committee headed by Charles Pillsbury of Minneapolis\"; \"granted them nearly all of their wage demands\". Globe: \"Chairman Pillsbury\".",
+      "conflicts": null
+    },
+    {
+      "id": 16,
+      "claim": "The committee's findings were accepted by company and employees at 10:30 p.m. on May 1, 1894; Debs estimated the settlement covered nineteen-twentieths of the men.",
+      "source": "Saint Paul Daily Globe, May 2, 1894, p. 1",
+      "url": "https://www.loc.gov/resource/sn90059522/1894-05-02/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"After two weeks and two days of weary waiting the Great Northern strike is at an end. The findings of the arbitration committee were accepted by both company and employes at 10:30 last night.\"; Debs \"estimated that these satisfactory conclusions covered fully nineteen-twentieths of the men\"",
+      "conflicts": "OCR cleaned."
+    },
+    {
+      "id": 17,
+      "claim": "The award recorded common labor at $1.50 a day west of Minot and $1.25 east of Minot (up from $1.25 and $1), effective May 1, a raise the company had already prepared (see claim 29); the trainmen's reductions were not to be enforced; signed by Charles A. Pillsbury and the committee.",
+      "source": "Saint Paul Daily Globe, May 2, 1894, p. 2",
+      "url": "https://www.loc.gov/resource/sn90059522/1894-05-02/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"West of Minot, $1.25 per day; east of Minot, $1 per day\"; \"to $1.50 per day west of Minot, and $1.25 per day east of Minot ... to take effect May 1, 1894\"; trainmen: \"reduction in their wages would not be enforced\"; signed \"Charles A. Pillsbury\"",
+      "conflicts": "OCR cleaned."
+    },
+    {
+      "id": 18,
+      "claim": "Debs's own later words (pull quote): 'Then came the fight on the Great Northern, short sharp, and decisive. The victory was complete'.",
+      "source": "Eugene V. Debs, \"How I Became a Socialist,\" The Comrade, April 1902",
+      "url": "https://www.marxists.org/archive/debs/works/1902/howi.htm",
+      "tier": 1,
+      "evidence": "\"Then came the fight on the Great Northern, short sharp, and decisive. The victory was complete—the only railroad strike of magnitude ever won by an organization in America.\"",
+      "conflicts": "Quoted only up to 'complete' (the source's dash is not reproduced). Punctuation 'short sharp,' as in the source."
+    },
+    {
+      "id": 19,
+      "claim": "The ARU's June 9, 1894 convention delegates represented 465 local unions and about 150,000 employees.",
+      "source": "Testimony of Eugene V. Debs, U.S. Strike Commission, Aug. 1894, in Report on the Chicago Strike (GPO, 1895) (transcription)",
+      "url": "https://www.marxists.org/archive/debs/works/1894/940825-debs-testimonytostrikecommission.pdf",
+      "tier": 1,
+      "evidence": "\"On June 9 the delegates representing the American Railway Union, 465 local unions and about 150,000 employees, in round numbers, met in first quadrennial convention in the city of Chicago.\"",
+      "conflicts": "Old tale: 150,000 'inside of a few weeks, more than all the old craft brotherhoods put together'; the comparison is cut."
+    },
+    {
+      "id": 20,
+      "claim": "Debs testified the officers feared members 'might possibly be flushed with the triumph of that strike' and wanted to keep out of trouble.",
+      "source": "Testimony of Eugene V. Debs, U.S. Strike Commission, Aug. 1894, in Report on the Chicago Strike (GPO, 1895) (transcription)",
+      "url": "https://www.marxists.org/archive/debs/works/1894/940825-debs-testimonytostrikecommission.pdf",
+      "tier": 1,
+      "evidence": "\"at a meeting of the officers of the union we concluded that many of our members might possibly be flushed with the triumph of that strike, and if we were not extremely careful we would be precipitated into other disturbances. We concluded it would be best, if it was possible, to keep out of any trouble whatever\"",
+      "conflicts": null
+    },
+    {
+      "id": 21,
+      "claim": "On June 21 the ARU convention resolved that unless the Pullman grievances were adjusted within five days a boycott of Pullman cars would be declared; the General Managers' Association opposed it.",
+      "source": "Testimony of Eugene V. Debs, U.S. Strike Commission, Aug. 1894, in Report on the Chicago Strike (GPO, 1895) (transcription)",
+      "url": "https://www.marxists.org/archive/debs/works/1894/940825-debs-testimonytostrikecommission.pdf",
+      "tier": 1,
+      "evidence": "\"within five days\"; Commissioner Wright: \"Five days from the 21st of June?\"; (GMA resolutions of June 25 discussed in the same testimony)",
+      "conflicts": "Paraphrase of the resolution as read into testimony."
+    },
+    {
+      "id": 22,
+      "claim": "The government's bill (In re Debs) said each Chicago road was under contract to carry, and was carrying, the U.S. mails; a federal injunction issued against the ARU officers; on December 14, 1894 Debs and the others were found guilty of contempt and sentenced to three to six months in the county jail.",
+      "source": "In re Debs, 158 U.S. 564 (1895)",
+      "url": "https://www.law.cornell.edu/supremecourt/text/158/564",
+      "tier": 1,
+      "evidence": "\"each of the roads was under contract to carry, and in fact carrying, the mails of the United States\"; \"the aforesaid injunction and writ of injunction shall be in force and binding upon such of said defendants\"; \"on December 14th these petitioners were found guilty of contempt, and sentenced to imprisonment in the county jail for terms varying from three to six months\"",
+      "conflicts": null
+    },
+    {
+      "id": 23,
+      "claim": "President Cleveland's July 8, 1894 proclamation said the President 'has employed' federal troops (already in use) to enforce U.S. laws, protect federal property and remove obstructions to the mails.",
+      "source": "Grover Cleveland, Proclamation 366, July 8, 1894",
+      "url": "https://www.presidency.ucsb.edu/documents/proclamation-366-law-and-order-the-state-illinois",
+      "tier": 1,
+      "evidence": "\"for the purpose of enforcing the faithful execution of the laws of the United States and protecting its property and removing obstructions to the United States mails ... the President has employed a part of the military forces of the United States\"",
+      "conflicts": null
+    },
+    {
+      "id": 24,
+      "claim": "Debs served six months at Woodstock, Illinois, where socialist books and pamphlets came by every mail and he began to read.",
+      "source": "Eugene V. Debs, \"How I Became a Socialist,\" The Comrade, April 1902; Illinois Labor History Society, Gene Debs and the American Railway Union",
+      "url": "https://www.marxists.org/archive/debs/works/1902/howi.htm",
+      "tier": 1,
+      "evidence": "\"The Chicago jail sentences were followed by six months at Woodstock and it was here that Socialism gradually laid hold of me\"; \"Books and pamphlets and letters from socialists came by every mail and I began to read and think\". ILHS: \"He was jailed for six months in rural Woodstock, Illinois\"",
+      "conflicts": "Old tale: 'reading political economy'; corrected."
+    },
+    {
+      "id": 25,
+      "claim": "The Pullman boycott collapsed and the ARU was destroyed.",
+      "source": "Illinois Labor History Society, Gene Debs and the American Railway Union",
+      "url": "http://www.illinoislaborhistory.org/labor-history-articles/gene-debs-and-the-american-railway-union",
+      "tier": 2,
+      "evidence": "\"The boycott collapsed and the American Railway Union was destroyed\"",
+      "conflicts": null
+    },
+    {
+      "id": 26,
+      "claim": "The Great Northern ran over Marias Pass and, in 1894, over the Cascade switchbacks (used 1893-1900).",
+      "source": "Stevens Pass Historic District, NRHP nomination form (1976), National Park Service",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/ccbfa180-5efc-4616-aeb1-1d1668004a6d",
+      "tier": 2,
+      "evidence": "\"ready for service early in 1893 and was used until 1900\"",
+      "conflicts": null
+    },
+    {
+      "claim": "At Great Falls, where train No. 2 was held on the acting superintendent's orders, Riker said a telegram would be sent to the governor the next day stating that strikers had not detained the mail.",
+      "source": "The Anaconda Standard, Apr. 14, 1894, p. 7 (Riker's statement, Great Falls)",
+      "url": "https://www.loc.gov/resource/sn84036012/1894-04-14/ed-1/?sp=7",
+      "tier": 1,
+      "evidence": "\"When train No. 2 arrived here to-day I requested the conductor and engineer to proceed to their destination. Mr. Currier, acting superintendent, wired Mr. Kelly, the agent, not to allow any part of the train to go unless it all went.\"; \"A telegram will be sent to Governor Rickards to-morrow stating that no effort has been made on the part of the striking employes to detain or in any way molest the United States mail\"",
+      "conflicts": "OCR cleaned. Future tense: the paper says the telegram 'will be sent'; the tale says he 'said he would wire'.",
+      "id": 27
+    },
+    {
+      "claim": "At the settlement conference Hill said he could not restore at once the full wages of the other classes of help; Debs agreed to leave that to the conference committee.",
+      "source": "Saint Paul Daily Globe, May 2, 1894, p. 1",
+      "url": "https://www.loc.gov/resource/sn90059522/1894-05-02/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"President Hill felt that he could not restore at once the full wages paid to the other classes of help. Mr. Debs declared that he was ready and willing to leave all further matters to the conference committee to decide whether all or any portion should be restored.\"",
+      "conflicts": "OCR cleaned ('re store').",
+      "id": 28
+    },
+    {
+      "claim": "The award found that management had already prepared notice restoring common labor's wages ($1.50 west of Minot, $1.25 east).",
+      "source": "Saint Paul Daily Globe, May 2, 1894, p. 2",
+      "url": "https://www.loc.gov/resource/sn90059522/1894-05-02/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"West of Minot, $1.25 per day; east of Minot, $1 per day, and that the management of the railway company had already prepared notice restoring the wages of such employes to $1.50 per day west of Minot, and $1.25 per day east of Minot\"",
+      "conflicts": "OCR cleaned. So the award recorded a company restoration rather than ordering a raise; the tale says 'a raise the company said it had already prepared'.",
+      "id": 29
+    },
+    {
+      "claim": "Ramsey County History judged the victory 'not as complete as Debs desired'; schedules and classifications were deferred.",
+      "source": "Tamara C. Truer, Ramsey County History, Spring 1990",
+      "url": "https://rchs.com/wp-content/uploads/2015/11/RCHS_Spring1990_Truer.pdf",
+      "tier": 2,
+      "evidence": "\"Although the victory was not as complete as Debs desired, he'd proved that faced with a unified front, corporations could be forced to negotiate.\"; \"the question of creating uniform schedules and job classifications was deferred to a later date\"",
+      "conflicts": null,
+      "id": 30
+    },
+    {
+      "claim": "The Minnesota Historical Society says Hill accepted most of the workers' demands at the end of arbitration.",
+      "source": "Minnesota Historical Society, James J. Hill House: James J. Hill",
+      "url": "https://www.mnhs.org/hillhouse/learn/james-j-hill",
+      "tier": 2,
+      "evidence": "\"at the end of arbitration Hill accepted most the workers' demands\"",
+      "conflicts": "MNHS places the strike in 1893 ('that year'); it was April 1894.",
+      "id": 31
+    },
+    {
+      "claim": "The Pullman Palace Car Company's workers left its service in a dispute in May 1894, before the ARU took up their cause.",
+      "source": "In re Debs, 158 U.S. 564 (1895); Illinois Labor History Society",
+      "url": "https://www.law.cornell.edu/supremecourt/text/158/564",
+      "tier": 1,
+      "evidence": "In re Debs: \"in the month of May, 1894, there arose a difference or dispute between the Pullman Palace Car Company and its employees, as the result of which a considerable portion of the latter left the service of the car company\". ILHS: \"The Pullman shop workers went on a strike of their own (also against wage cuts) in May of 1894.\"",
+      "conflicts": "Old tale placed the works 'outside Chicago'; the town of Pullman had been annexed to Chicago in 1889. The tale now names the company instead of the location.",
+      "id": 32
+    }
+  ],
+  "leads_not_used": [
+    {
+      "item": "'Debs is said to have counseled patience' before the strike.",
+      "status": "Not found; cut. (Debs did testify that officers wanted to avoid trouble before Pullman; used there.)"
+    },
+    {
+      "item": "ARU larger than 'all the old craft brotherhoods put together'.",
+      "status": "Not supported in sources read; cut."
+    },
+    {
+      "item": "Exact dates of three completed wage cuts (Aug. 1893, Jan. 1894, Mar. 1894).",
+      "status": "ILHS only (tier 2); Truer says the third was pending in April. Presented as a disagreement in the record box."
+    },
+    {
+      "item": "MNopedia's figure that about 75 percent of wages were restored.",
+      "status": "Seen only in a search summary; page not fetched. Noted as a conflict."
+    },
+    {
+      "item": "Charles A. Pillsbury described as a flour man.",
+      "status": "Not in sources fetched; descriptor cut."
+    },
+    {
+      "item": "East Side Freedom Library event page (old source).",
+      "status": "An event listing, not a source; removed."
+    },
+    {
+      "item": "Wikipedia and Britannica (old sources).",
+      "status": "Replaced with period records and tier 2 sources."
+    },
+    {
+      "item": "Telegram plan to fire and replace dissatisfied workers (Truer).",
+      "status": "Hill denied knowledge; not used."
+    },
+    {
+      "item": "Grain shipments halted by the strike.",
+      "status": "Not confirmed in sources read; cut."
+    },
+    {
+      "item": "'Banks folded' in the Panic of 1893.",
+      "status": "No source gathered for this tale; cut."
+    },
+    {
+      "item": "'Gave them back nearly all of what he'd taken' (and the dek's 'nearly every dollar').",
+      "status": "Rests only on Debs's testimony and Truer's 'nearly all of their wage demands'; softened to 'most' per the Globe, Truer and MNHS."
+    }
+  ],
+  "period_photos": [
+    {
+      "item": "Minnesota Historical Society photographs of Great Northern shops and crews, 1890s; Debs portraits, Library of Congress",
+      "status": "Rights unchecked; none selected."
+    }
+  ],
+  "verification": {
+    "checker": "independent subagent (separate from the writer); opened every claim's source",
+    "rounds": [
+      {
+        "round": 1,
+        "date": "2026-12-14",
+        "result": "FAIL",
+        "fails": [
+          "Claim 10 FAIL: the governor telegram is W. J. Riker's Great Falls statement, and future tense ('will be sent... to-morrow'). Split the claim, and rewrite the prose that has 'the union men wired the governor' at Helena.",
+          "Change 'A union man at Great Falls wired' to 'said'.",
+          "Record box: troops were not 'sent under' the July 8 proclamation; they were already deployed. Reword.",
+          "'Gave them back nearly all of what he'd taken' and the record box's claim that the award supports this overstate the Globe's award report (Hill would not restore full wages to the other classes at once). Soften.",
+          "Dek in stories.json: 'won back nearly every dollar he had cut' is not supported. Suggest 'won back most of the pay he had cut' or 'won nearly all its wage demands'.",
+          "'Pullman's car works outside Chicago': Pullman was inside Chicago by 1894. Reword and source.",
+          "Minor: 'counted 150,000 members' should be 'represented about 150,000 employees'."
+        ]
+      },
+      {
+        "round": 2,
+        "date": "2026-12-14",
+        "result": "FAIL",
+        "fails": [
+          "Ledger claim 22: restore the In re Debs claim text (Pullman-car roads carried the mails; injunction; Dec. 14, 1894 contempt, three to six months). Put the 'has employed / already in use' proclamation wording into claim 23. The prose needs no change."
+        ]
+      },
+      {
+        "round": 3,
+        "date": "2026-12-14",
+        "result": "PASS",
+        "fails": []
+      }
+    ]
+  }
+}

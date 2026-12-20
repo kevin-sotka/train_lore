@@ -87,36 +87,36 @@ When Hill and Harriman fought for control of Northern Pacific in 1901, the stock
 ### 13. [x] "When Labor Beat the Empire Builder: The 1894 Great Northern Strike"
 Eugene V. Debs and railroad workers achieved a rare labor victory, humbling James J. Hill and winning back $146,500 in monthly wages after just 18 days—a success that led directly to the disastrous Pullman Strike months later.
 
-### 14. [x] "The Builders History Forgot: Chinese Workers of the Northern Pacific"
+### 14. [x] "The Builders the Guest List Left Out"
 An estimated 15,000-17,000 Chinese workers built two-thirds of the Northern Pacific through the Pacific Northwest, earning half the wages of white workers while doing the most dangerous jobs—their contributions marked only by place names like "China Curve" scattered across the region.
 
 **Source:** [Rails to Trails Conservancy](https://railstotrails.org)
 
-### 15. [x] "The Night They Drove Out Chinatown: Seattle's 1886 Anti-Chinese Riots"
+### 15. [x] "The Week Seattle Drove Out Its Chinese Neighbors"
 A mob of 1,500 forcibly rounded up every Chinese person in Seattle for deportation while federal troops rushed to intervene—just months after Tacoma's city-led expulsion became a model for anti-Chinese violence across the West.
 
 ---
 
 ## Impact on Native Communities
 
-### 16. [x] "When the Railroad Came for Yakama Land: Broken Treaties and the Birth of Two Cities"
+### 16. [x] "Yakama Land, Yakima City, and the Depot Four Miles North"
 The Northern Pacific violated the 1855 Treaty with the Yakama Nation, sparked the Yakima Wars, and later moved an entire town four miles when residents refused railroad demands—with two young girls greasing the tracks to try to stop the exodus.
 
 ---
 
 ## Urban Development and Railroad Towns
 
-### 17. [x] "The City of Destiny vs. The Emerald City: How a Telegram Changed Northwest History"
+### 17. [x] "Seattle, Tacoma, and the 1873 Wire That Named Commencement Bay"
 When Northern Pacific chose Tacoma over Seattle as its terminus in 1873, devastated Seattle citizens responded by building their own railroad—and within two decades, the "loser" had outgrown the "chosen one."
 
 **Source:** [HistoryLink.org](https://historylink.org)
 
-### 18. [x] "Hillyard: The Railroad Town Built by an Empire Builder"
+### 18. [x] "Hillyard: The Railroad Town That Wore Jim Hill's Name"
 James J. Hill created a company town northeast of Spokane that workers called "Hill's Yard" (the name stuck despite his objections)—birthplace of the world's most powerful steam locomotives in 1927, now seeking revival after the shops closed in 1982.
 
 **Source:** [Wikipedia](https://wikipedia.org)
 
-### 19. [x] "Cathedral of Steam: King Street Station's $55 Million Resurrection"
+### 19. [x] "Cathedral of Steam: King Street Station and the Ceiling That Came Back"
 Seattle's 1906 station—designed by the architects of Grand Central Terminal—was gutted by 1960s "modernization" that hid its 45-foot ornamental ceilings behind acoustic tiles; the city bought it for $10 in 2008 and spent $55 million revealing its hidden grandeur.
 
 ### 20. [x] "Go By Train: Portland Union Station's 130 Years as Gateway to the Northwest"
@@ -128,12 +128,12 @@ Portland's Romanesque Revival station tells the story of the region through its 
 
 ## Famous Trains and Passenger Service
 
-### 21. [x] "The Empire Builder: How One Man's Vision Created America's Most Enduring Train"
+### 21. [x] "The Empire Builder: The Train That Carried a Dead Man's Nickname into the Amtrak Age"
 James J. Hill's flagship train debuted in 1929—and Amtrak still runs it today on nearly the same route, carrying 338,993 passengers annually with stunning views of Glacier National Park (which Hill lobbied Congress to create).
 
 **Sources:** [Wikipedia](https://wikipedia.org), [American Rails](https://american-rails.com)
 
-### 22. [x] "The Great Big Baked Potato: How Northern Pacific's North Coast Limited Made Culinary History"
+### 22. [x] "The Great Big Baked Potato"
 When a dining car superintendent discovered Yakima Valley farmers were feeding 2-5 pound potatoes to hogs because buyers thought them inedible, he created a sensation—and Northern Pacific built a 40-foot electric potato with winking eyes atop Seattle's commissary.
 
 **Source:** [Wikipedia](https://wikipedia.org)

@@ -1,0 +1,302 @@
+{
+  "post": "stories/columbia-gorge-two-railroads.html",
+  "question": "Why did Hill spend $40 million to build a second railroad through the Columbia Gorge, and how did he beat Harriman to the north bank?",
+  "researched": "2026-12-14",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Rise Portland to Pasco about 307 feet over some 230 miles; steepest grade 0.2 percent.",
+      "source": "\"Another Last Spike Incident,\" Colfax Gazette, Mar. 20, 1908, p. 4",
+      "url": "https://www.loc.gov/resource/sn88085460/1908-03-20/ed-1/?sp=4",
+      "tier": 1,
+      "evidence": "\"the total raise from Portland to Pasco, a distance of 230 miles, is but 307 feet\"; \"the steepest grade is only 2-10 of 1 per cent\"",
+      "conflicts": null
+    },
+    {
+      "id": 2,
+      "claim": "The Gorge is the only place in Washington crossing the Cascades without significant elevation change.",
+      "source": "HistoryLink.org Essay 8740",
+      "url": "https://www.historylink.org/File/8740",
+      "tier": 3,
+      "evidence": "\"the gorge was the only place in the entire state of Washington that offered a way across the Cascades without significant changes in elevation\"",
+      "conflicts": null
+    },
+    {
+      "id": 3,
+      "claim": "OR&N (Oregon Railway & Navigation Co.) completed its all-rail south-bank line Portland to Wallula in November 1882; leased to UP's Oregon Short Line effective January 1, 1887. Renamed Oregon Railroad & Navigation in 1896.",
+      "source": "UtahRails.net, OR&N timeline",
+      "url": "https://utahrails.net/up/orn-owrn-timeline.php",
+      "tier": 2,
+      "evidence": "\"November 1882: ORy&N completed a standard gauge railroad between Portland and Bonneville (40.7 miles) making for an all-railroad connection between Portland and Wallula\"; \"Albina (Portland) to Bonneville (40.67 miles) - November 20, 1882\"; \"OSL's lease of ORy&N took effect on January 1, 1887\"; \"Oregon Railway & Navigation Co. (ORy&N) (1879-1896); Oregon Railroad & Navigation Co. (ORR&N) (1896-1910)\"",
+      "conflicts": "Old version said Harriman's people ran the OR&N 'for a long while'; Harriman bought UP in 1897."
+    },
+    {
+      "id": 4,
+      "claim": "Harriman purchased the Union Pacific in 1897 and the Southern Pacific in 1901.",
+      "source": "HistoryLink.org Essay 8740",
+      "url": "https://www.historylink.org/File/8740",
+      "tier": 3,
+      "evidence": "\"He had purchased the Union Pacific in 1897 and the Southern Pacific in 1901\"",
+      "conflicts": null
+    },
+    {
+      "id": 5,
+      "claim": "NP trains reached Portland by barge across the Columbia at Kalama to Goble, then on Harriman-owned OR&N track.",
+      "source": "HistoryLink.org Essay 8740",
+      "url": "https://www.historylink.org/File/8740",
+      "tier": 3,
+      "evidence": "\"barged across the river to Goble, Oregon. At that point, their only access to Portland was on the ... tracks of the Harriman-owned Oregon Railroad\"",
+      "conflicts": "Old version: Hill 'had to come begging onto Harriman's rails'. Refined."
+    },
+    {
+      "id": 6,
+      "claim": "Rights-of-way quietly bought from as early as 1903; surveyors used NP-marked tools; Portland & Seattle Railway incorporated September 1905.",
+      "source": "HistoryLink.org Essay 8740",
+      "url": "https://www.historylink.org/File/8740",
+      "tier": 3,
+      "evidence": "\"reports as early as 1903 that someone was quietly buying up rights-of-way ... surveyors were using tools clearly marked as belonging to the Northern Pacific ... not until September 1905 that the Portland & Seattle Railway Company was incorporated\"",
+      "conflicts": null
+    },
+    {
+      "id": 7,
+      "claim": "October 1905, at the Lewis & Clark Centennial Exposition, Hill announced GN would join as equal partner with NP.",
+      "source": "HistoryLink.org Essay 8740",
+      "url": "https://www.historylink.org/File/8740",
+      "tier": 3,
+      "evidence": "\"In October 1905 James J. Hill dropped the other shoe, announcing at Portland's Lewis & Clark Centennial Exposition that his Great Northern would join ... as an equal partner with the Northern Pacific\"",
+      "conflicts": "Old version: 'summer of 1905'. Corrected. SPSHS: 'In 1905'."
+    },
+    {
+      "id": 8,
+      "claim": "Renamed Spokane, Portland & Seattle in early 1908, to placate Spokane.",
+      "source": "HistoryLink.org Essay 8740",
+      "url": "https://www.historylink.org/File/8740",
+      "tier": 3,
+      "evidence": "\"Hill announced in early 1908 that the entity incorporated as the Portland & Seattle Railway would in fact be called the Spokane, Portland & Seattle Railway\"; SPSHS: \"to placate the residents of Spokane\"",
+      "conflicts": null
+    },
+    {
+      "id": 9,
+      "claim": "Pull quote: Hill, 'Nature made the pass. Water follows the line of least resistance, and so does commerce.'",
+      "source": "HistoryLink.org Essay 8740",
+      "url": "https://www.historylink.org/File/8740",
+      "tier": 3,
+      "evidence": "\"Hill answered, 'Nature made the pass. Water follows the line of least resistance, and so does commerce' (Pease, 5)\"",
+      "conflicts": "Source: Lute Pease, Pacific Monthly, January 1909 (contemporary), as cited by HistoryLink. 1905 newspaper original not yet found."
+    },
+    {
+      "id": 10,
+      "claim": "Harriman sent lawyers and small pick-and-shovel crews; legal efforts failed; 1907 court ruled he had no real plans and barred further interference.",
+      "source": "HistoryLink.org Essay 8740",
+      "url": "https://www.historylink.org/File/8740",
+      "tier": 3,
+      "evidence": "\"he sent large crews of lawyers to court and small crews of workmen, armed with little more than picks and shovels ... in 1907 a court ruled that he in fact had no real plans, was merely trying to harass ... and should be legally barred from further interference\"",
+      "conflicts": null
+    },
+    {
+      "id": 11,
+      "claim": "Main construction late 1905 to 1908; about 220 miles Kennewick to Vancouver; 13 tunnels, nearly 30 bridges and trestles; estimate ~$8 million, final well over $40 million.",
+      "source": "HistoryLink.org Essay 8740",
+      "url": "https://www.historylink.org/File/8740",
+      "tier": 3,
+      "evidence": "\"Thirteen tunnels and nearly 30 bridges and trestles were required along the 220-mile section between Kennewick and Vancouver. The original estimates of cost were in the range of $8 million; in the end, it totaled well more than $40 million\"",
+      "conflicts": "Old version: 229 miles Pasco to Vancouver. Colfax Gazette: $40,000,000 total outlay Spokane to Portland."
+    },
+    {
+      "id": 12,
+      "claim": "Golden spike March 11, 1908 at Sheridan's Point, Skamania County, upstream of the future Bonneville Dam; 10-coach train with nearly 400 celebrants from Vancouver.",
+      "source": "HistoryLink.org Essay 8740",
+      "url": "https://www.historylink.org/File/8740",
+      "tier": 3,
+      "evidence": "\"on March 11, 1908, the new railroad held its Golden Spike ceremony at Sheridan's Point in Skamania County (just upstream from the future location of Bonneville Dam). A 10-coach train left Vancouver that morning ... carrying nearly 400 celebrants\"",
+      "conflicts": "SPSHS (Tier 2): March 11, 1908, MP 50.5, near North Bonneville. Consistent."
+    },
+    {
+      "id": 13,
+      "claim": "Ralph Modjeski designed the bridges; first rail bridges linking Washington and Oregon; double-track; third bridge over the Willamette. Bridges completed (except draw machinery) by late July 1908, finished by fall.",
+      "source": "HistoryLink.org Essay 8740",
+      "url": "https://www.historylink.org/File/8740",
+      "tier": 3,
+      "evidence": "\"the SP&S hired ... Ralph Modjeski\"; \"the bridges should carry two separate tracks\"; \"the first railroad bridge to link Washington and Oregon\"; \"A third draw span would be needed to cross the Willamette\"; \"with the exception of the draw-span machinery they were completed by late July of 1908. Putting the finishing touches ... took until the fall of that year\"",
+      "conflicts": "Old version: 'first railroad bridge ever built across the lower Columbia'. Refined."
+    },
+    {
+      "id": 14,
+      "claim": "Hill rode across November 5, 1908, standing on the rear platform looking up and down the river.",
+      "source": "HistoryLink.org Essay 8740",
+      "url": "https://www.historylink.org/File/8740",
+      "tier": 3,
+      "evidence": "\"as they crossed the Columbia to Portland Hill stood on the train's rear platform, looking up and down the river\" (citing 'Hill Inspects His North Bank Road')",
+      "conflicts": null
+    },
+    {
+      "id": 15,
+      "claim": "SP&S merged into Burlington Northern in 1970.",
+      "source": "SP&S Railway Historical Society, History of the SP&S",
+      "url": "https://www.spshs.org/history/",
+      "tier": 2,
+      "evidence": "\"in 1970, the effort became a reality in the form of Burlington Northern\"",
+      "conflicts": null
+    },
+    {
+      "id": 16,
+      "claim": "Amtrak's Empire Builder Portland section calls at Wishram and Bingen-White Salmon.",
+      "source": "Amtrak Empire Builder timetable",
+      "url": "https://content.amtrak.com/content/timetable/Empire%20Builder.pdf",
+      "tier": 1,
+      "evidence": "Timetable stations: Portland, OR - Union Station; Vancouver, WA; Bingen-White Salmon, WA; Wishram, WA",
+      "conflicts": null
+    },
+    {
+      "id": 17,
+      "claim": "Cross-reference: Deschutes war fought harder in courts than with dynamite.",
+      "source": "ledger/deschutes-canyon-railroad-war.json",
+      "url": "ledger/deschutes-canyon-railroad-war.json",
+      "tier": 2,
+      "evidence": "See that ledger's verified claims.",
+      "conflicts": null
+    },
+    {
+      "id": 18,
+      "claim": "The Oregon (south bank) line is Union Pacific today: O-WRR&N merged into OSL Dec 29, 1987, and OSL into UP Dec 30, 1987.",
+      "source": "UtahRails.net, OR&N timeline",
+      "url": "https://utahrails.net/up/orn-owrn-timeline.php",
+      "tier": 2,
+      "evidence": "\"December 29, 1987: The Oregon-Washington Railroad & Navigation Company ... merged into the Oregon Short Line Railroad. December 30, 1987: The Oregon Short Line Railroad was merged into the Union Pacific Railroad.\"",
+      "conflicts": null
+    },
+    {
+      "id": 19,
+      "claim": "Harriman waited too long ('asleep at the switch') to challenge Hill on the north bank.",
+      "source": "HistoryLink.org Essay 8740",
+      "url": "https://www.historylink.org/File/8740",
+      "tier": 3,
+      "evidence": "\"The normally astute Harriman seemed for once to have been, in railroad terminology, asleep at the switch, and he waited too long to challenge the Hill forces.\"",
+      "conflicts": null
+    },
+    {
+      "id": 20,
+      "claim": "The SP&S line was commonly called the North Bank Road; the Hill-Harriman competition for dominance in the Northwest was long and bitter.",
+      "source": "HistoryLink.org Essay 8740",
+      "url": "https://www.historylink.org/File/8740",
+      "tier": 3,
+      "evidence": "\"the new line, commonly called the North Bank Road\"; \"his long and bitter competition with E. H. Harriman for railroad dominance in the Northwest\"",
+      "conflicts": null
+    },
+    {
+      "id": 21,
+      "claim": "Other Washington rail routes over the Cascades needed switchbacks and steep climbs (Great Northern at Stevens Pass).",
+      "source": "HistoryLink.org Essay 8740",
+      "url": "https://www.historylink.org/File/8740",
+      "tier": 3,
+      "evidence": "\"All other rail routes through the mountains required switchbacks and steep climbs and descents\"; see also ledger/the-switchback-era.json",
+      "conflicts": null
+    }
+  ],
+  "leads_not_used": [
+    {
+      "item": "East and west crews met at Lyle, February 22, 1908.",
+      "status": "Not found in HistoryLink, SPSHS or 1908 papers searched; cut."
+    },
+    {
+      "item": "North bank 'the one bank nobody had bothered to claim'.",
+      "status": "Cut; NP had been buying it since 1903 and Harriman had a pier at Vancouver."
+    },
+    {
+      "item": "Built in about 29 months.",
+      "status": "Unsourced; cut."
+    },
+    {
+      "item": "Deschutes 'dynamite and rifle fire'.",
+      "status": "Contradicts the verified Deschutes ledger; reworded."
+    }
+  ],
+  "period_photos": [
+    {
+      "item": "E. H. Harriman ca. 1900 and James J. Hill 1909 portraits (Wikimedia Commons, via HistoryLink 8740)",
+      "status": "Public domain; candidates for the page."
+    }
+  ],
+  "verification": {
+    "checker": "independent general-purpose subagent (did not write the tale)",
+    "rounds": [
+      {
+        "round": 1,
+        "date": "2026-12-14",
+        "overall": "FAIL",
+        "claim_verdicts": {
+          "1": "PASS",
+          "2": "PASS",
+          "3": "FAIL",
+          "4": "PASS",
+          "5": "PASS",
+          "6": "PASS",
+          "7": "PASS",
+          "8": "PASS",
+          "9": "PASS",
+          "10": "PASS",
+          "11": "PASS",
+          "12": "PASS",
+          "13": "PASS",
+          "14": "PASS",
+          "15": "PASS",
+          "16": "PASS",
+          "17": "PASS"
+        },
+        "fails": [
+          "Claim 3: the evidence quote is not verbatim on UtahRails. Replace it with the actual text (Nov 1882 all-rail Portland-Wallula; Albina-Bonneville Nov 20, 1882; OSL lease effective Jan 1, 1887).",
+          "Prose: in 1882 the company was the 'Oregon Railway & Navigation Company', not 'Railroad'. Make the prose match the record box.",
+          "Prose, record box and meta description: the Gorge is called the only water-level passage through the whole Cascade Range. The source says only within Washington. Narrow it.",
+          "Record box: the Willamette bridge is lumped in with the 'first rail bridges linking Washington and Oregon'. Reword.",
+          "Record box: Pease (1909) is called 'a later historian'. Correct the attribution.",
+          "Add a ledger claim for the Union Pacific owning the south-bank line today, or cut it. Add a cross-reference for the Stevens Pass switchbacks. Fix 'Portland on the coast'."
+        ],
+        "unledgered_facts": [
+          "'The Oregon line belongs to the Union Pacific today'",
+          "'No switchbacks like the Great Northern suffered up at Stevens Pass. No long tunnel bored under the snow.'",
+          "'For a long while the only railroad through it belonged to the Oregon Railroad & Navigation Company'",
+          "'down to Portland on the coast'",
+          "'two of the richest men who ever bought a railroad'",
+          "'Folks along the river just called it the North Bank Road' (also quoted in the record box)",
+          "'Here Harriman was slow to move.' and 'a bank his rival had been fool enough to leave lying open'",
+          "'That same year ... Modjeski finished the first railroad bridges'"
+        ],
+        "em_dashes": 0
+      },
+      {
+        "round": 2,
+        "date": "2026-12-14",
+        "overall": "PASS",
+        "claim_verdicts": {
+          "1": "PASS",
+          "2": "PASS",
+          "3": "PASS",
+          "4": "PASS",
+          "5": "PASS",
+          "6": "PASS",
+          "7": "PASS",
+          "8": "PASS",
+          "9": "PASS",
+          "10": "PASS",
+          "11": "PASS",
+          "12": "PASS",
+          "13": "PASS",
+          "14": "PASS",
+          "15": "PASS",
+          "16": "PASS",
+          "17": "PASS",
+          "18": "PASS",
+          "19": "PASS",
+          "20": "PASS",
+          "21": "PASS"
+        },
+        "fails": [],
+        "unledgered_facts": [
+          "'For a long while the only railroad through it belonged to the Oregon Railway & Navigation Company'",
+          "Meta description: 'two railroad kings fought to own both banks of it'"
+        ],
+        "em_dashes": 0
+      }
+    ]
+  }
+}

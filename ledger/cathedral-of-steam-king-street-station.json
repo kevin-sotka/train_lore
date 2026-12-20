@@ -1,0 +1,348 @@
+{
+  "post": "stories/cathedral-of-steam-king-street-station.html",
+  "question": "When was King Street Station built, what hid its ceiling, and what did Seattle pay to bring it back?",
+  "researched": "2026-12-16",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "The Northern Pacific chose Tacoma as its terminus in 1873 (cross-reference to the Seattle-Tacoma tale).",
+      "source": "King Street Station, National Register of Historic Places Inventory-Nomination Form (1973), National Park Service",
+      "url": "https://npgallery.nps.gov/GetAsset/60e5a559-67e1-458d-87b3-b7e637deb94a",
+      "tier": 1,
+      "evidence": "\"Northern Pacific had decided to terminate its transcontinental line in Tacoma, Washington, in 1873. Seattle made many attempts to build its own branch connection to that line but all ultimately failed.\"",
+      "conflicts": "See also ledger/city-of-destiny-vs-emerald-city.json."
+    },
+    {
+      "id": 2,
+      "claim": "Hill built a tunnel under downtown Seattle and the King Street Station at its south end; the Great Northern and Northern Pacific built the depot jointly.",
+      "source": "King Street Station, NRHP Inventory-Nomination Form (1973); ACHP case study; The Seattle Times, April 25, 2006",
+      "url": "https://npgallery.nps.gov/GetAsset/60e5a559-67e1-458d-87b3-b7e637deb94a",
+      "tier": 1,
+      "evidence": "\"Hill decided to bore a tunnel under the business district of Seattle. This was accomplished in 1902 - 05, and the King Street Station built at its south end.\" ACHP case study (https://www.achp.gov/sites/default/files/2018-07/King%20Street%20Station.pdf): \"The company joined with the Northern Pacific Railway to dig a mile-long railroad tunnel beneath downtown Seattle with its southern portal opening onto the Great Northern and Northern Pacific's new 'Union Depot'.\" Seattle Times 2006: \"Built jointly by the now-defunct Great Northern Railway and Northern Pacific Railway.\"",
+      "conflicts": "HistoryLink 4029 (tier 3) says tunnel construction began April 4, 1903 and the bores met October 26, 1904; the 1973 form says 1902-05."
+    },
+    {
+      "id": 3,
+      "claim": "The depot stood on reclaimed tideflats south of downtown.",
+      "source": "HistoryLink.org, \"King Street Station (Seattle)\"",
+      "url": "https://www.historylink.org/file/11124",
+      "tier": 3,
+      "evidence": "\"Seattle's King Street Station was built between 1904 and 1906 adjacent to reclaimed tideland south of the city's downtown.\" Also: Hill's May 1902 plan was \"a terminal complex west of Beacon Hill on the tidelands, which would first have to be filled.\" Corroboration (tier 1): the Seattle Star headline deck, May 10, 1906: \"Belated Burlington Train Pulls in Over Tideflats This Morning Opening the New Passenger Station to the Public.\"",
+      "conflicts": "Tier 3; no primary on the fill found. The Seattle Star (May 10, 1906) mentions the new depot reached \"over the tide flats.\" The Star confirms the approach was over tideflats; that the tideflats were filled in for the purpose is HistoryLink only."
+    },
+    {
+      "id": 4,
+      "claim": "The Northern Pacific was a road Hill and his associates held a large share of (cross-reference).",
+      "source": "ledger/james-j-hill-empire-builder.json claim 25",
+      "url": "https://www.americanheritage.com/jacob-schiff-and-northern-pacific-corner",
+      "tier": 2,
+      "evidence": "See that ledger: Hill, his friends and J. P. Morgan were the largest holders of the Northern Pacific, which Morgan had reorganized.",
+      "conflicts": "HistoryLink 11124 (tier 3) says Hill controlled both lines after the 1901 contest."
+    },
+    {
+      "id": 5,
+      "claim": "Reed and Stem of St. Paul designed the station, the same firm the city credits with New York's Grand Central Terminal.",
+      "source": "Seattle Department of Transportation, King Street Station",
+      "url": "https://www.seattle.gov/transportation/ks_about.htm",
+      "tier": 2,
+      "evidence": "\"Reed and Stem, the architectural firm responsible for New York City's historic Grand Central Terminal, designed the station.\" The 1973 nomination: \"The King Street Station built in 1906, was designed by architects Reed and Stem.\"",
+      "conflicts": "The old page said \"associate architects\" on Grand Central; the tale uses the city's wording."
+    },
+    {
+      "id": 6,
+      "claim": "The old shared depot at the foot of Columbia Street was a shedlike structure.",
+      "source": "The Seattle Times, April 25, 2006",
+      "url": "https://archive.seattletimes.com/archive/20060425/station25m/restoration-work-sends-king-street-station-on-return-trip-to-glory-days",
+      "tier": 2,
+      "evidence": "\"Before King Street Station's debut in 1906, the station serving the two railways was a shedlike structure along the waterfront at the foot of Columbia Street.\"",
+      "conflicts": null
+    },
+    {
+      "id": 7,
+      "claim": "The clock tower is 242 feet tall and modeled on the Campanile of St. Mark's in Venice.",
+      "source": "ACHP case study, \"Landmark Train Station Ready for a Second Century of Service\"",
+      "url": "https://www.achp.gov/sites/default/files/2018-07/King%20Street%20Station.pdf",
+      "tier": 2,
+      "evidence": "\"The station was designed by Reed and Stem with a 242-foot-tall clock tower modeled after the Campanile di San Marco in Venice.\" The 1973 nomination (tier 1): \"The tower design is derived from the original campanile in the Piazza de San Marco in Venice, Italy.\" SDOT: \"The San Marco bell tower of Venice, Italy, served as the model for the building's familiar clock tower.\"",
+      "conflicts": "An SDOT blog (Sept. 3, 2009) calls it a 245-foot tower. The height is not in the 1973 form. No period measurement was found."
+    },
+    {
+      "id": 8,
+      "claim": "The Campanile of St. Mark's in Venice collapsed on July 14, 1902. The Tribune ran the story on its front page the next morning.",
+      "source": "\"The Campanile Falls,\" New-York Tribune, July 15, 1902, p. 1",
+      "url": "https://www.loc.gov/resource/sn83030214/1902-07-15/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"Venice, July 14.--The Campanile (bell tower) of St. Mark's Church, 98 metres high, collapsed at 10:40 o'clock this morning, and fell with a great crash into the Piazza.\" (OCR line breaks removed.)",
+      "conflicts": "The old page said it had \"just come tumbling down\" as if it had fallen while the depot was being designed; the architects were named after the fall (HistoryLink), but the tower's design date is not documented. The tale says only that the original fell in 1902."
+    },
+    {
+      "id": 9,
+      "claim": "Each of the four clock faces is 14 feet across.",
+      "source": "SDOT Blog, \"Hickory, Dickory, Dock...the Mayor Restarts the Clock!\" September 3, 2009",
+      "url": "https://sdotblog.seattle.gov/2009/09/03/hickory-dickory-dock…the-mayor-restarts-the-clock/",
+      "tier": 2,
+      "evidence": "\"Each of the clocks is 14 feet in diameter and will feature improved illumination as a result of their restoration.\" HistoryLink: \"a 14-foot-wide clock dial on each of its four faces.\"",
+      "conflicts": null
+    },
+    {
+      "id": 10,
+      "claim": "Until the Smith Tower opened in 1914 the clock tower was the tallest structure in Seattle.",
+      "source": "HistoryLink.org, \"King Street Station (Seattle)\"",
+      "url": "https://www.historylink.org/file/11124",
+      "tier": 3,
+      "evidence": "\"The square, 242-foot clock tower, which until the Smith Tower was completed in 1914 was the tallest structure in Seattle.\"",
+      "conflicts": "The Seattle Times (2006) says it was \"the tallest building in Seattle\" when it opened. Tier 3/2; no period source. Sole source is HistoryLink; the tale attributes it ('HistoryLink says')."
+    },
+    {
+      "id": 11,
+      "claim": "The station opened to passengers on May 10, 1906, with no formal ceremony; the Seattle Star's headline said so, and a belated Burlington train pulled in that morning.",
+      "source": "\"New Depot Opened Without Ceremony,\" The Seattle Star, May 10, 1906, p. 1",
+      "url": "https://www.loc.gov/resource/sn87093407/1906-05-10/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "Headline and deck: \"NEW DEPOT OPENED WITHOUT CEREMONY. Belated Burlington Train Pulls in Over Tideflats This Morning Opening the New Passenger Station to the Public---Old Depot Now an Abandoned Shack.\" Dateline: \"SEATTLE, WASHINGTON, THURSDAY, MAY 10, 1906.\"",
+      "conflicts": "The Star's body text OCR is too corrupt to quote; only the headline and deck were read. The old page's 'abandoned shack' is the paper's phrase for the old depot. HistoryLink (tier 3) adds that Hill ordered the opening for May 10 and the interior still needed about thirty days (Seattle Times, May 3, 1906, not seen). The Seattle Times of 2006 says the depot 'was christened Union Station and renamed King Street Station in 1911,' whereas HistoryLink says the King Street name appeared in the press from August 1906; the tale uses neither."
+    },
+    {
+      "id": 12,
+      "claim": "A week before the May 10, 1906 opening, the Seattle Times (May 3) reported that the depot's interior still needed nearly thirty days to finish.",
+      "source": "HistoryLink.org, \"King Street Station (Seattle),\" quoting The Seattle Times, May 3, 1906",
+      "url": "https://www.historylink.org/file/11124",
+      "tier": 3,
+      "evidence": "The Times, May 3, 1906: \"The interior of the depot needs nearly thirty days time to finish ... On the lower floor chaos still rules. Work on the train sheds has but fairly started.\"",
+      "conflicts": "Quoted second-hand through HistoryLink; the Times original was not found online. This is a forecast a week before opening, not an opening-day report; no source says work was under way on opening day. The old tale's 'still hammering inside' is cut."
+    },
+    {
+      "id": 13,
+      "claim": "Through the 1940s, 1950s and 1960s renovations removed the marble and mosaic walls, covered the ceiling with acoustical tile and replaced the historic fixtures with fluorescent lights. The Seattle Times (2006) says the railways responded to the decline of passenger trains as air travel became popular by remodeling in the late 1950s and early '60s.",
+      "source": "Seattle Department of Transportation, quoted in HistoryLink; SDOT page",
+      "url": "https://www.historylink.org/file/11124",
+      "tier": 2,
+      "evidence": "SDOT as quoted by HistoryLink: \"A series of renovations in the 1940s, 50s and 60s ... removed the plaster and marble walls, glass mosaic tiles and covered the plaster ceiling with acoustical tiles. The historic light fixtures were replaced with fluorescent lights.\" The SDOT page: \"parts of the interior were substantially altered in a series of renovations in the 1940s, 50s, and 60s.\" Seattle Times 2006: \"as air travel became popular, passenger trains became passé. The railways responded in the late 1950s and early '60s by remodeling King Street Station in the name of passenger convenience.\" HistoryLink: \"as air travel became more common and the fortunes of passenger trains went into decline.\"",
+      "conflicts": "The old page said 'in late 1967 a drop ceiling went in about ten feet below the original' (Wikipedia, tier 3, citing Cayou). The old tale said the trains thinned out 'as the highways filled'; both the Times and HistoryLink say air travel."
+    },
+    {
+      "id": 14,
+      "claim": "The remodel also boarded up windows, replaced wood-and-glass doors with metal ones, carved the waiting room into compartments, and put a dropped metal ceiling under the 45-foot-high plaster ceiling.",
+      "source": "The Seattle Times, April 25, 2006",
+      "url": "https://archive.seattletimes.com/archive/20060425/station25m/restoration-work-sends-king-street-station-on-return-trip-to-glory-days",
+      "tier": 2,
+      "evidence": "\"The railways stripped the marble from the columns. They boarded up windows and replaced wood-and-glass doors with metal ones. They converted the open, airy waiting room into a claustrophobic maze of compartments ... they covered the 45-foot-high, plaster ceiling, concealing it behind a dropped metal ceiling.\"",
+      "conflicts": "Times says 'late 1950s and early '60s' for the remodeling."
+    },
+    {
+      "id": 15,
+      "claim": "The year of the dropped ceiling is disputed: 1950s (HistoryLink), late 1950s and early '60s (Seattle Times text), 1962 (Seattle Times caption), 1963 (SDOT 2010), 1965 (SDOT 2012) and late 1967 (Wikipedia).",
+      "source": "SDOT Blog, July 13, 2010 and November 2, 2012; The Seattle Times, April 25, 2006",
+      "url": "https://sdotblog.seattle.gov/2010/07/13/king-street-station-ceiling-uncovered/",
+      "tier": 2,
+      "evidence": "SDOT 2010: \"The tiles were installed in 1963 to 'modernize' the station.\" SDOT 2012: \"covered by a suspended ceiling in 1965\" and \"a false, suspended ceiling that had been added in a 1965 remodel.\" Seattle Times 2006 photo caption: \"A gap in the ceiling, installed in 1962.\" Wikipedia (tier 3): \"late 1967 ... ten feet below the original.\" HistoryLink (2013 reopening): \"the 1950s acoustical-tile drop ceiling.\" Seattle Times 2006 text: \"The railways responded in the late 1950s and early '60s by remodeling King Street Station.\"",
+      "conflicts": "UNRESOLVED. The tale lists the disagreement and says 'for decades'. The dek should say 'for more than four decades' (true under 1962, 1963, 1965 and late 1967; the 1950s dates would make it longer)."
+    },
+    {
+      "id": 16,
+      "claim": "The four tower clocks stopped for years and were right only twice a day.",
+      "source": "The Seattle Times, April 25, 2006",
+      "url": "https://archive.seattletimes.com/archive/20060425/station25m/restoration-work-sends-king-street-station-on-return-trip-to-glory-days",
+      "tier": 2,
+      "evidence": "\"The four faces of the clock have been stuck in time for goodness knows how long, a measure of several decades of neglect ... time stands still in Seattle at about, oh, 6:20.\" HistoryLink: \"for years were right only twice a day.\" SDOT 2009: \"For the first time in over a decade, Seattleites can again set their watches by the station's clocks.\"",
+      "conflicts": "'Decades' (Times) versus 'over a decade' (SDOT): the tale says 'for years.' Present-tense 'the four clocks run' is cut: HistoryLink says the clocks, repaired in 2008 and started in a ceremony in 2009, had to be suspended at the April 2013 reopening until interior painting was finished; current operation was not checked."
+    },
+    {
+      "id": 17,
+      "claim": "Ron Sheck, the state transportation department's project manager, said in 2006: \"The good part of putting up that false ceiling is that it protected the original ... But believe me, we're going to have a party when it comes down.\"",
+      "source": "The Seattle Times, April 25, 2006",
+      "url": "https://archive.seattletimes.com/archive/20060425/station25m/restoration-work-sends-king-street-station-on-return-trip-to-glory-days",
+      "tier": 2,
+      "evidence": "\"'The good part of putting up that false ceiling is that it protected the original,' said Ron Sheck, project manager for the state transportation department. 'But believe me, we're going to have a party when it comes down.'\"",
+      "conflicts": null
+    },
+    {
+      "claim": "BNSF, owner of the station until the city bought it, hauls freight, not passengers; the Seattle Times (2006) said the building was 'more of a liability than an asset' to it.",
+      "source": "The Seattle Times, April 25, 2006",
+      "url": "https://archive.seattletimes.com/archive/20060425/station25m/restoration-work-sends-king-street-station-on-return-trip-to-glory-days",
+      "tier": 2,
+      "evidence": "\"For BNSF, which transports freight, not passengers, and leases the station to Amtrak, the building is more of a liability than an asset.\"",
+      "conflicts": "The old tale said BNSF 'had little use for a depot'; the tale now quotes the Times.",
+      "id": 18
+    },
+    {
+      "id": 19,
+      "claim": "In December 2006 the Seattle City Council approved a deal to buy the station from BNSF for $1.",
+      "source": "HistoryLink.org, \"King Street Station (Seattle)\"",
+      "url": "https://www.historylink.org/file/11124",
+      "tier": 3,
+      "evidence": "\"On December 11, 2006, the city council approved a deal reached by the railroad and the office of Mayor Greg Nickels for a purchase price of $1. Ownership would not be formally transferred until early 2008, at which time the city, apparently unable to cut a check for $1, tendered one for $10 instead.\"",
+      "conflicts": "ACHP: \"In 2006, the Seattle City Council formalized an agreement to acquire the station ... and two years later purchased the building for $10.\" BNSF was the owner and a freight-only railroad per HistoryLink. Sole source for the $1 council deal is HistoryLink; the tale says 'HistoryLink reports'."
+    },
+    {
+      "id": 20,
+      "claim": "The City of Seattle bought the station from BNSF for $10 in February 2008 (SDOT and Building Design + Construction).",
+      "source": "Seattle Department of Transportation, King Street Station",
+      "url": "https://www.seattle.gov/transportation/ks_about.htm",
+      "tier": 2,
+      "evidence": "\"In February 2008, the City of Seattle purchased the landmark building from Burlington Northern Santa Fe Railway Company (for $10!)\" Building Design + Construction: \"In February 2008, the city purchased the building from the Burlington Northern Railway Company for $10.\" Building Design + Construction (read 2026-12-16): \"In February 2008, the city purchased the building from the Burlington Northern Railway Company for $10 and then went about rounding up the $55 million needed for a complete rehab and modernization.\"",
+      "conflicts": "CONFLICT on the day. The old page said the deal was 'signed March 5, 2008' (Wikipedia and a search summary say March 5 or March 8). The city's own page says February. The tale says 'early 2008.' Building Design + Construction passage read directly on 2026-12-16 and confirms February 2008 and the $10 figure. The old tale's March 5 date remains unconfirmed."
+    },
+    {
+      "id": 21,
+      "claim": "The restoration cost about $50 million (SDOT), $55 million (BD+C) or $56 million (HistoryLink and ACHP), with funding from fifteen sources.",
+      "source": "ACHP case study; Building Design + Construction; SDOT; HistoryLink",
+      "url": "https://www.bdcnetwork.com/building-team/architects/article/55144926/seattles-king-street-station-thoughtfully-restored-2014-reconstruction-awards",
+      "tier": 2,
+      "evidence": "BD+C: \"Cost: $55 million ... the $55 million needed for a complete rehab and modernization.\" ACHP: \"a four phase rehabilitation plan that cost approximately $56 million\" and \"funding from 15 different sources.\" SDOT: \"a $50 million renovation ... The voter-approved Bridging the Gap levy provided $10 million ... [others] contributed $40 million.\" HistoryLink: \"the final total nearly doubled that, at $56 million.\"",
+      "conflicts": "CONFLICT: the h1's $55 million is the trade-press figure; the city says $50 million, ACHP and HistoryLink $56 million. The tale gives the range. h1 left unchanged; a replacement is proposed in the report. The BD+C passages ('Cost: $55 million'; '$55 million needed for a complete rehab') were read directly on 2026-12-16."
+    },
+    {
+      "id": 22,
+      "claim": "A crew of six removed 1,600 suspended ceiling tiles from the waiting room at night in July 2010, uncovering the original plaster ceiling.",
+      "source": "SDOT Blog, \"King Street Station Ceiling Uncovered,\" July 13, 2010",
+      "url": "https://sdotblog.seattle.gov/2010/07/13/king-street-station-ceiling-uncovered/",
+      "tier": 2,
+      "evidence": "\"Last week a crew of six persons worked at night to remove 1,600 suspended ceiling tiles in the main waiting room ... the original, ornate plaster ceiling ... is now uncovered and open to public view.\"",
+      "conflicts": null
+    },
+    {
+      "id": 23,
+      "claim": "On Tuesday, August 31 or September 1, 2009 (the post says 'this past Tuesday,' dated Sept. 3), Mayor Greg Nickels restarted the tower clocks, with volunteer clock repairmen Norm Nelson and Paul Bellamy.",
+      "source": "SDOT Blog, September 3, 2009",
+      "url": "https://sdotblog.seattle.gov/2009/09/03/hickory-dickory-dock…the-mayor-restarts-the-clock/",
+      "tier": 2,
+      "evidence": "\"This past Tuesday Mayor Greg Nickels led the official restarting of King Street Station's clocks ... Two volunteers who have served as repairmen for the clocks were recognized ... Mayor Nickels with clock repair volunteers Norm Nelson and Paul Bellamy.\"",
+      "conflicts": "The tale says September 2009. Tuesday before Thursday, Sept. 3, 2009 is Sept. 1. HistoryLink (2013): the four clocks 'had been repaired in 2008 and started up in a ceremony the following year,' then 'their operation had to be suspended until some interior painting was finished.'"
+    },
+    {
+      "id": 24,
+      "claim": "HistoryLink reports the restoration added enough seismic steel 'to strengthen the structure against earthquakes' to build a 20-story high-rise; new plaster was cast from molds of the old.",
+      "source": "HistoryLink; SDOT Blog, November 2, 2012",
+      "url": "https://www.historylink.org/file/11124",
+      "tier": 3,
+      "evidence": "HistoryLink: \"Unseen by the public was all the steel that was added to strengthen the structure against earthquakes, enough to build a 20-story high-rise, according to project manager Trevina Wang.\" SDOT 2012: \"The rubber molds ... will then be used to cast new pieces that will replace damaged or missing sections.\"",
+      "conflicts": "Steel figure is tier 3 only (Wang, quoted by HistoryLink); the tale says 'enough new steel ... to build a twenty-story tower' as reported. The old tale said 'steel in the walls'; the source says only 'added to strengthen the structure', so the tale says 'in the structure'."
+    },
+    {
+      "id": 25,
+      "claim": "On Wednesday, April 24, 2013, more than 500 people and a brass band celebrated the reopening of the waiting hall.",
+      "source": "HistoryLink.org, \"King Street Station (Seattle)\"",
+      "url": "https://www.historylink.org/file/11124",
+      "tier": 3,
+      "evidence": "\"On Wednesday, April 24, 2013, more than 500 people and a brass band celebrated the reopening of the King Street Station's passenger waiting hall.\"",
+      "conflicts": "ACHP quotes a 'Grand Reopening Press Event, April 2013' (tier 2). The exact day rests on HistoryLink; April 24, 2013 was a Wednesday. HistoryLink is the only source for the crowd and the band; the tale attributes it."
+    },
+    {
+      "id": 26,
+      "claim": "The station was listed on the National Register of Historic Places in 1973.",
+      "source": "King Street Station, NRHP Inventory-Nomination Form (1973)",
+      "url": "https://npgallery.nps.gov/GetAsset/60e5a559-67e1-458d-87b3-b7e637deb94a",
+      "tier": 1,
+      "evidence": "Entry date stamped April 1973 (\"APR 13 1973\" and \"APR 1 S 1973\" on the form, OCR); SDOT: \"The structure was placed on the National Register of Historic Places in 1973.\"",
+      "conflicts": null
+    },
+    {
+      "id": 27,
+      "claim": "The ceiling today has plaster repaired and cast anew; the terrazzo floor has a compass pattern at the King Street entrance.",
+      "source": "Seattle Department of Transportation, King Street Station",
+      "url": "https://www.seattle.gov/transportation/ks_about.htm",
+      "tier": 2,
+      "evidence": "\"The interior boasts a grand waiting room with ornamental plaster ceilings and fluted Corinthian columns. ... The terrazzo floor has inlaid square mosaic tiles. This creates a compass shaped pattern at the station entrance.\" HistoryLink (2013): the ceiling \"once marred by the bolts and cables that had suspended the 1950s acoustical-tile drop ceiling ... had been exposed, patched, and repainted.\"",
+      "conflicts": "As described on the city's page; not checked on the ground. 'Patched and repainted' is HistoryLink's wording (tier 3); the tale attributes it."
+    },
+    {
+      "id": 28,
+      "claim": "Amtrak's Empire Builder, Coast Starlight and Cascades serve King Street Station; Amtrak's FY2025 station ridership was 738,152.",
+      "source": "Amtrak, Great American Stations, Seattle (SEA)",
+      "url": "https://www.greatamericanstations.com/stations/SEA",
+      "tier": 1,
+      "evidence": "\"Annual Station Ridership (FY 2025): 738,152 ... Routes Served: Amtrak Cascades, Coast Starlight, Empire Builder.\"",
+      "conflicts": "Amtrak's own page. SDOT's page says over 2.7 million passengers a year use the station including Sounder and Thruway buses. The figure can change; as of fiscal year 2025."
+    }
+  ],
+  "leads_not_used": [
+    {
+      "item": "Pull quote 'They built a cathedral for people who only meant to catch a train.'",
+      "status": "Invented; replaced with Ron Sheck's real 2006 quotation."
+    },
+    {
+      "item": "'Old fixtures came out too... clock on the west wall' (Wikipedia).",
+      "status": "Tier 3 only; cut."
+    },
+    {
+      "item": "Amtrak consolidated its Seattle service at King Street Station in 1971 (Wikipedia).",
+      "status": "Only Wikipedia; cut. The tale names today's Amtrak trains instead."
+    },
+    {
+      "item": "Drop ceiling 'late 1967' installed by Northern Pacific architect A. C. Cayou (Wikipedia).",
+      "status": "Wikipedia only; conflicts with SDOT and the Seattle Times; presented as a disagreement."
+    },
+    {
+      "item": "'Seattle Times' May 1906 and 1902-1904 articles quoted in HistoryLink ('Hill Insists ...', 'The New Union Depot', 'Name Is Seattle Depot').",
+      "status": "Not found online; HistoryLink quotes used only as tier 3 leads."
+    },
+    {
+      "item": "Seattle Star May 10, 1906 body text (the 4 a.m. arrival).",
+      "status": "OCR unreadable; only the headline deck used."
+    },
+    {
+      "item": "Seattle Post-Intelligencer headline 'Union Depot is Open to Travel' (May 10, 1906).",
+      "status": "Cited by HistoryLink and PCAD; not seen."
+    },
+    {
+      "item": "Cost of the original depot (about $500,000, Johnson & Co. of Chicago).",
+      "status": "HistoryLink only; not used."
+    },
+    {
+      "item": "Seattle landmark designation report and HABS/HAER documentation for King Street Station.",
+      "status": "Not located online."
+    },
+    {
+      "item": "Exact day Seattle paid the $10 (March 5 vs March 8, 2008, vs February).",
+      "status": "Left as 'early 2008'."
+    },
+    {
+      "item": "Present-tense 'the four clocks run'",
+      "status": "Cut: HistoryLink says the clocks were paused for painting at the 2013 reopening and current operation was not checked."
+    }
+  ],
+  "period_photos": [
+    {
+      "item": "MOHAI photos of the waiting room in 1906 and 1910 (listed on HistoryLink 11124); SDOT photos of ceiling uncovering",
+      "status": "Rights unchecked; none selected."
+    }
+  ],
+  "verification": {
+    "checker": "independent subagent (separate from the writer); opened every claim's source",
+    "rounds": [
+      {
+        "round": 1,
+        "date": "2026-12-16",
+        "result": "FAIL",
+        "fails": [
+          "Claim 12 overstates a May 3 forecast as opening-day fact; rewrite 'hammering' sentence.",
+          "Prose cause 'as the highways filled' contradicts the Times and HistoryLink (air travel).",
+          "'The four clocks run' unverified and contradicted by HistoryLink 2013 (suspended pending painting).",
+          "H1 '$55 Million' picks one figure from a disputed range; adopt the proposed h1.",
+          "Current dek '45 years' unsupported; proposed 'roughly half a century' is also loose (43 to 48 years by the listed dates).",
+          "'steel in the walls' not in source.",
+          "Sources box mislabels HistoryLink as 'a lead' and groups trade press and Amtrak under 'Scholarly and institutional'; Tier 1 share is only 6 of 27 (claims 1, 2, 8, 11, 25, 27), 6 are tier 3 (3, 10, 12, 18, 23, 24), 15 tier 2."
+        ]
+      },
+      {
+        "round": 2,
+        "date": "2026-12-16",
+        "result": "PASS",
+        "fails": [
+          "PENDING, not a prose error: the file still has the old h1 and <title> ('King Street Station's $55 Million Resurrection') and stories.json (checked now) still has the old dek ('a ceiling hidden for 45 years'). Apply the proposed h1 and dek before shipping.",
+          "Minor: attribute the tideflat-fill clause to HistoryLink; align the record box's ceiling-year list with the prose."
+        ]
+      },
+      {
+        "round": "2-fix",
+        "date": "2026-12-16",
+        "result": "fixed by lead, not re-checked",
+        "fails": [
+          "tideflat fill now attributed to HistoryLink in the prose; record box ceiling-year note aligned with the prose"
+        ]
+      }
+    ],
+    "headline": "approved by Kevin 2026-12-17, applied: Cathedral of Steam: King Street Station and the Ceiling That Came Back"
+  }
+}

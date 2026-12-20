@@ -1,0 +1,311 @@
+{
+  "post": "stories/chinese-workers-northern-pacific.html",
+  "question": "How many Chinese workers built the Northern Pacific's western line, what did a visitor see of them in 1882, and how did the Gold Creek ceremony and the law of the day treat them?",
+  "researched": "2026-12-15",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "The Portland (Me.) Daily Press of September 10, 1883 carried a wire dispatch on the Gold Creek ceremony: over 300 guests had been invited; Gen. Grant, William M. Evarts, Secretary Teller and the German minister were among the most distinguished.",
+      "source": "Portland (Maine) Daily Press, Sept. 10, 1883, p. 1, 'A Gold Spike'",
+      "url": "https://www.loc.gov/resource/sn83016025/1883-09-10/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"Gold Spike, Mont., Sept. 8. To-day the completion of the Northern Pacific railroad was celebrated at this point, where the working parties from Lake Superior and from the Pacific at last came together... Over 300 guests had been invited to witness the ceremony... Gen. Grant, the Hon. William M. Evarts, Secretary Teller and Herr Von Brun, the German minister, were among the most distinguished guests.\" (OCR cleaned.)",
+      "conflicts": "I searched the printed speeches on that page (Villard, Billings, Evarts) and found no mention of the laborers or of Chinese workers. This is one newspaper page, not the full press coverage; the page therefore says 'could not find the place', not that no paper ever mentioned them."
+    },
+    {
+      "id": 2,
+      "claim": "The same wire said the last spike was 'an ingot of gold,' driven by President Villard's daughter with a silver hammer.",
+      "source": "Portland (Maine) Daily Press, Sept. 10, 1883, p. 1",
+      "url": "https://www.loc.gov/resource/sn83016025/1883-09-10/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"...the last rail on the main line was laid to-day, and the last spike, an ingot of gold, was driven by President Villard's daughter, with a silver hammer, in the presence of a distinguished company. At every stroke of the hammer, a cannon was discharged.\" (OCR cleaned.)",
+      "conflicts": "Contradicted by the Austin Weekly Statesman wire (H. C. Davis drove it), by Villard's memoir ('not a golden one, as the press had it') and by the NRHP nomination ('not gold'). The page tells all four."
+    },
+    {
+      "id": 3,
+      "claim": "The Austin (Tex.) Weekly Statesman wire of September 13, 1883 says the last spike was driven home by H. C. Davis, assistant general passenger agent, who drove the first spike on the road.",
+      "source": "Austin Weekly Statesman, Sept. 13, 1883, p. 7 (cross-reference: ledger/henry-villard-rise-and-fall.json claim 18)",
+      "url": "https://www.loc.gov/resource/sn86088296/1883-09-13/ed-1/?sp=7",
+      "tier": 1,
+      "evidence": "\"The last spike was finally driven home by H. C. Davis, assistant general passenger agent of the road, who drove the first spike on the road\" (as recorded in the Villard ledger's claim 18); there is also a crowd account: 'There were loud cries for Grant, and as the general came forward the air was rent with cheers. He made a few remarks.'",
+      "conflicts": "Evidence is quoted from the Villard ledger, which read this page; I did not re-read it here."
+    },
+    {
+      "id": 4,
+      "claim": "The National Register nomination says the ceremonial last spike was not gold; it was driven by Henry Villard, President Grant and former railroad official H. C. Davis; it was the same spike used thirteen years earlier at Carlton, Minnesota.",
+      "source": "Northern Pacific Railroad Completion Site, NRHP nomination 83001075 (NPS, 1983)",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/83001075_text",
+      "tier": 1,
+      "evidence": "\"The ceremonial 'last spike'-not gold-was driven by Henry Villard, President U.S. Grant, and former railroad official H. C. Davis. It was the same spike used thirteen years earlier to mark the beginning of construction of this northern line to the Pacific Ocean, near Carlton, Minnesota.\"",
+      "conflicts": "Villard's memoir (claim 6) says the spike was the first one driven in 1872 on the Minnesota Division; the NRHP says thirteen years earlier (1870). Not resolved; the page says 'years before'."
+    },
+    {
+      "id": 5,
+      "claim": "The rails met on August 22, 1883, at the confluence of Independence Creek and the Clark Fork, fifty-nine miles west of Helena; the last thousand feet were laid on August 22, taken up and relaid on September 8 so 300 men could do it before the guests; the 300 dignitaries came on four special trains.",
+      "source": "NRHP nomination 83001075 (NPS, 1983)",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/83001075_text",
+      "tier": 1,
+      "evidence": "\"...located fifty-nine miles west of Helena, Montana... It is on the south bank of the Clark Fork River at its confluence with Independence Creek... the completion on August, 22, 1883... Arriving in four special trains were three hundred officials and dignitaries... After the oratory, 300 men quickly laid the rail and drove the spikes on the last thousand feet of track. (this 1000 feet of track actually was laid on August 22nd, but was taken up and relaid on September 8, 1883 to dramatize the completion celebration.)\"",
+      "conflicts": "The Portland Daily Press report of Sept. 10 says the last rail was laid 'to-day' (Sept. 8); the Park Service explains why. The nomination describes 'a small, grassy valley' and says the celebration was planned 'at Gold Creek, (now named Independence Creek).' The Austin wire places it 'between Garrison and Gold Creek.' The page says 'at Gold Creek, which the National Park Service says is now named Independence Creek.'"
+    },
+    {
+      "id": 6,
+      "claim": "Villard's memoir says the last spike was 'not a golden one, as the press had it, but the very first one driven in 1872 on the Minnesota Division.'",
+      "source": "Memoirs of Henry Villard, vol. 2 (1904) (cross-reference: ledger/henry-villard-rise-and-fall.json claim 19)",
+      "url": "https://archive.org/details/memoirshenry02villrich",
+      "tier": 2,
+      "evidence": "\"The act of driving the last spike (not a golden one, as the press had it, but the very first one driven in 1872 on the Minnesota Division)\" (quoted in the Villard ledger, claim 19).",
+      "conflicts": "Memoir by an interested party, written years later; evidence is as quoted in the Villard ledger."
+    },
+    {
+      "id": 7,
+      "claim": "A tradition, told by the Rails to Trails Conservancy, says a Chinese crew working east met an Irish and Slavic crew working west when the line closed.",
+      "source": "Rails to Trails Conservancy, 'Remembering the Chinese Forerunners Who Built the Northern Pacific'",
+      "url": "https://www.railstotrails.org/trailblog/remembering-the-chinese-forerunners-who-built-the-northern-pacific/",
+      "tier": 2,
+      "evidence": "The article states that the final gap was closed by a Chinese crew and an Irish and Slavic crew meeting; it gives no source.",
+      "conflicts": "Single, unsourced; no period source found. The page tells it as a tradition and says only one source tells it."
+    },
+    {
+      "id": 8,
+      "claim": "In June 1882 the Helena Weekly Herald reported that on the Clark's Fork division of the Northern Pacific 3,450 men were engaged in grading the roadbed, and 2,800 of them were Chinese.",
+      "source": "Helena Weekly Herald, June 1, 1882, p. 2",
+      "url": "https://www.loc.gov/resource/sn84036143/1882-06-01/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"On the Clark's Fork division of the Northern Pacific there are 3,450 men engaged in grading the roadbed. Of these 2,800 are Chinamen.\" (Period term; the page paraphrases.)",
+      "conflicts": "Replaces the old page's 'two-thirds of the workforce' and '15,000 of 25,000'. 2,800 of 3,450 is about 81 percent, for one division. The page says 'better than four in five' for that division only."
+    },
+    {
+      "id": 9,
+      "claim": "E. V. Smalley, riding the line in 1882, drove through the camps of about three thousand Chinese laborers on a Sunday when work on the grade was suspended: men having heads shaved, combing hair, a religious ceremony over a chicken, and Chinese stores, restaurants and gaming tents.",
+      "source": "E. V. Smalley, 'The New North-West,' The Century Illustrated Monthly Magazine, vol. 24 (Oct. 1882), p. 867",
+      "url": "https://archive.org/details/centuryillustrat24newyuoft",
+      "tier": 1,
+      "evidence": "\"...were soon driving through the camps of three thousand Chinese laborers. It was Sunday, and work on the grade was suspended. The canvas town swarmed with men. Some were having their heads shaved, others were combing and winding their pig-tails; others, stripped to their waist, were enjoying a sponge bath. One man was on his knees going through some religious ceremony over a chicken before dissecting it for the pot. There were Chinese stores, Chinese restaurants, and Chinese gaming tents.\"",
+      "conflicts": "Period travel writing; the author uses the period's terms, which the page does not repeat. In the preceding paragraph the party is met on the river's bank by an engineer with 'a skiff and two rowers to set us across the turbulent current'; the river is not named in that paragraph and Cabinet Landing is named in the next, so the page says 'a river' and 'what he calls Cabinet Landing'."
+    },
+    {
+      "id": 10,
+      "claim": "For fifteen miles the woods were literally full of the Chinese; their blouses and hats were supplied by Chinese merchants and much of their rice and dried fish came across the Pacific.",
+      "source": "Smalley, Century (Oct. 1882), pp. 867-868",
+      "url": "https://archive.org/details/centuryillustrat24newyuoft",
+      "tier": 1,
+      "evidence": "\"For fifteen miles the woods were literally full of Mongolians... Their basket hats, blue blouses, and loose trousers are supplied by Chinese merchants, and a large portion of their food, their rice and dried fish, and all their sweetmeats and dainties, comes across the Pacific.\"",
+      "conflicts": null
+    },
+    {
+      "id": 11,
+      "claim": "The Chinese laborers earned $1.16 a day and were hired by gangs of forty from agents of the Six Companies in San Francisco; the usual estimate was that three Chinese equaled two white men, but the construction superintendent preferred the Chinese, man for man.",
+      "source": "Smalley, Century (Oct. 1882), p. 868",
+      "url": "https://archive.org/details/centuryillustrat24newyuoft",
+      "tier": 1,
+      "evidence": "\"The Chinese laborers on the railroad earn one dollar and sixteen cents a day, and are hired by gangs of forty from agents of the Six Companies in San Francisco. The usual estimate of the effectiveness of their labor is that three Chinamen are equal to two white men; but the superintendent of construction on the railroad asserts that he prefers the Chinese, man for man, to such white labor as can be had on the Pacific coast.\"",
+      "conflicts": "The old page gave 'half to two-thirds of what a white man took home'; no white wage was found for this line, so only Smalley's figure is used."
+    },
+    {
+      "id": 12,
+      "claim": "Robert Swartout writes that Villard and associates hired fifteen thousand Chinese for the Northern Pacific line through Washington, Idaho and Montana; his citation, as the Stanford essay prints it, is a Northern Pacific company manuscript, 'First Across the Northwest,' in the Minnesota Historical Society.",
+      "source": "Stanford Chinese Railroad Workers in North America Project, bibliographic essay (quoting Swartout, 'Kwangtung to Big Sky,' 2001, p. 370)",
+      "url": "https://web.stanford.edu/group/chineserailroad/cgi-bin/website/bibliographic-essay-for-the-chinese-as-railroad-workers-after-promontory",
+      "tier": 2,
+      "evidence": "\"...Villard and his associates hired fifteen thousand Chinese to work on the Northern Pacific line through Washington, Idaho, and Montana\" (370). Swartout's citation: \"First Across the Northwest, Northern Pacific,\" MS, box 515, President's Subject files, Northern Pacific Railway Company Records, Minnesota Historical Society.",
+      "conflicts": "Single scholar, single company document (the 'undated' point is not in the Stanford essay and is not asserted on the page). Swartout's essay title, 'Kwangtung to Big Sky: The Chinese in Montana, 1864-1900,' supports calling him a scholar of Montana's Chinese. BNSF/Rails to Trails say about 15,000 of 25,000 workers in 1882 (a different framing); I could not reach the underlying counts. The page labels it a ballpark."
+    },
+    {
+      "id": 13,
+      "claim": "A railroad clipping of October 28, 1882, quoted by Swartout, describes Chinese men clambering down rope ladders to a plank staging held by cables on the cliff near Cabinet Landing, Idaho, drilling and blasting; Swartout says Chinese crews were crucial on the Mullan Tunnel and the stretch leading to Stampede Pass.",
+      "source": "Stanford bibliographic essay (quoting Swartout, pp. 370-371, from NP Secretary Scrapbooks, vol. 25)",
+      "url": "https://web.stanford.edu/group/chineserailroad/cgi-bin/website/bibliographic-essay-for-the-chinese-as-railroad-workers-after-promontory",
+      "tier": 2,
+      "evidence": "\"[C]able ropes holding a plank staging go down the precipitous sides of the mountain. Down rope ladders, to this staging clamber Chinamen armed with drills, and soon the rock slides are filled with Giant powder... the 'can't be done' has been done.\" Swartout: the Chinese \"played a crucial role in constructing the Mullan Tunnel\" and \"built the critical stretch of line leading to Stampede Pass.\"",
+      "conflicts": "The clipping is from 'an unidentified paper' kept in the NP Secretary's scrapbook (vol. 25); authorship by the railroad is not shown. The Mullan and Stampede statements are Swartout's (he says the Mullan Tunnel was 'not far from Helena'); the essay's excerpts do not show whether he sources them, and I could not find a source in what I read. The pull quote is the clipping's own words."
+    },
+    {
+      "id": 14,
+      "claim": "Congress passed the Chinese Exclusion Act, approved May 6, 1882: it suspended the coming of Chinese laborers for ten years starting 90 days after passage, barred state and federal courts from admitting Chinese to citizenship, and exempted laborers who were in the country on November 17, 1880 or who arrived within the first 90 days.",
+      "source": "Chinese Exclusion Act, May 6, 1882, transcript (National Archives)",
+      "url": "https://www.archives.gov/milestone-documents/chinese-exclusion-act",
+      "tier": 1,
+      "evidence": "\"...from and after the expiration of ninety days next after the passage of this act, and until the expiration of ten years next after the passage of this act, the coming of Chinese laborers to the United States be, and the same is hereby, suspended.\" Sec. 3 exempts laborers \"in the United States on the seventeenth day of November, eighteen hundred and eighty, or who shall have come into the same before the expiration of ninety days.\" Sec. 14: \"no State court or court of the United States shall admit Chinese to citizenship.\" 'Approved, May 6, 1882.' The National Archives milestone page says it was 'signed by President Chester A. Arthur.'",
+      "conflicts": null
+    },
+    {
+      "id": 15,
+      "claim": "About 12,000 Chinese were admitted in 1881 and 40,000 in 1882; in 1884 only ten, and 26 in 1885; the Chinese population of the United States, over 105,000 in 1880, was about 65,000 by 1916.",
+      "source": "'An Alleged Wife,' Prologue (Spring 2004), National Archives",
+      "url": "https://www.archives.gov/publications/prologue/2004/spring/alleged-wife",
+      "tier": 2,
+      "evidence": "\"In 1881, nearly twelve thousand Chinese were admitted into the United States; a year later the number swelled to forty thousand. And then the gates swung shut. In 1884, only ten Chinese were officially allowed to enter this country. The next year, twenty-six... In 1880, it had been over 105,000; by 1916 it had dwindled to around 65,000.\"",
+      "conflicts": "The old page said 'In 1887, ten did.' NARA gives 1884. Other series (census-based tables) give different annual figures; the page uses NARA's."
+    },
+    {
+      "id": 16,
+      "claim": "Seattle and Tacoma expelled their Chinese residents in November 1885 and February 1886 (see ledger/night-they-drove-out-chinatown.json, claims 2, 11-12).",
+      "source": "Cross-reference to ledger/night-they-drove-out-chinatown.json",
+      "url": "https://www.loc.gov/resource/sn96061150/1885-11-05/ed-1/?sp=3",
+      "tier": 1,
+      "evidence": "Daily Morning Astorian, Nov. 5, 1885: \"Tacoma, W. T., Nov. 3... at a signal given many hundred citizens congregated, marching quietly along the streets to Chinese houses, requesting the occupants to pack their goods and leave.\"",
+      "conflicts": "Details are in the sister tale's ledger."
+    },
+    {
+      "id": 17,
+      "claim": "As many as thirty-four Chinese miners were killed at Deep Creek in 1887 (a witness spoke of thirty-one); Maynard, McMillan and Hughes were tried and found not guilty on September 1, 1888.",
+      "source": "Oregon Historical Quarterly article via History Cooperative (cross-reference: ledger/deep-creek-massacre.json claims 7 and 12)",
+      "url": "https://historycooperative.org/journal/a-most-daring-outrage-murders-at-chinese-massacre-cove-1887/",
+      "tier": 2,
+      "evidence": "\"as many as thirty-four Chinese miners\"; verdict: \"We the jury... find the said defendants Hiram Maynard, Robert McMillan and Hezekiah Hughes not guilty\"; \"returned its verdict on September 1\" (as in the Deep Creek ledger).",
+      "conflicts": "The old page said 'at least thirty-one' and 'no man was ever convicted'; the second is true, and the first is now 'as many as thirty-four'."
+    },
+    {
+      "id": 18,
+      "claim": "Fifty-eight railworkers were killed by the avalanche at Rogers Pass on March 4, 1910, and thirty-two of them were Japanese laborers contracted to the Canadian Pacific.",
+      "source": "Parks Canada avalanche timeline and JCCA Bulletin Geppo (cross-reference: ledger/rogers-pass-twin-avalanche.json claims 2 and 11)",
+      "url": "https://jccabulletin-geppo.ca/march-4-1910-rogers-pass-avalanche/",
+      "tier": 2,
+      "evidence": "Parks Canada: \"On March 4, 58 railworkers are killed by an avalanche at the summit of Rogers Pass.\" JCCA Bulletin: \"Among the dead were 32 Japanese workers... contracted to CPR by the Nikka Yotatsu Kabushiki Kaisha.\"",
+      "conflicts": "The old page implied all fifty-eight were Japanese; corrected."
+    },
+    {
+      "id": 19,
+      "claim": "Swartout says the Great Northern employed very few Chinese workers and turned to Japanese labor.",
+      "source": "Stanford bibliographic essay (quoting Swartout, p. 371)",
+      "url": "https://web.stanford.edu/group/chineserailroad/cgi-bin/website/bibliographic-essay-for-the-chinese-as-railroad-workers-after-promontory",
+      "tier": 2,
+      "evidence": "\"It should be noted that the Great Northern Railroad 'employed very few Chinese workers,' increasingly turning to 'an even cheaper source of labor, the Japanese workers' (Swartout, 'Kwangtung to Big Sky,' 371).\"",
+      "conflicts": "Single scholarly source. The same essay says elsewhere that Chin Gee Hee 'supplied thousands of Chinese railroad workers' to the Great Northern (Lew-Williams), which sits uneasily with 'very few'; the page repeats Swartout's statement only as his, and flags the tension in the record box."
+    },
+    {
+      "id": 20,
+      "claim": "Chin Gee Hee, a partner in Seattle's Wa Chong Company, became a contractor on the Seattle and Walla Walla Railroad and continued on the Columbia and Puget Sound after Villard's Oregon Improvement Company bought it in 1880; Judge Thomas Burke recalled that he built the extension to Newcastle; he managed labor contracts and wages and dealt with railroad executives; the biography does not mention the Northern Pacific.",
+      "source": "Lina Chen, 'Chin Gee Hee (1844?-1929),' HistoryLink.org essay 23547",
+      "url": "https://www.historylink.org/file/23547",
+      "tier": 3,
+      "evidence": "\"By the mid-1870s, Chin Gee Hee had become a partner in Wa Chong Company... Chin Gee Hee was involved with the construction of the Seattle & Walla Walla Railroad... After the Oregon Improvement Company acquired the Seattle & Walla Walla Railroad in 1880, Chin Gee Hee continued contracting work for the Columbia & Puget Sound Railroad... Judge Thomas Burke (1849-1925) recalled that Chin Gee Hee had 'built the extension of the Columbia and Puget Sound Railway to New Castle.'\" \"As a railroad contractor, he managed many aspects of large Chinese labor operations in the Pacific Northwest. His responsibilities included negotiating labor contracts and wages, coordinating transportation and work assignments, supervising Chinese subcontractors, and maintaining direct communication with railroad executives.\"",
+      "conflicts": "Written by his great-great-granddaughter with citations; Tier 3 because it is HistoryLink. Bagley's 1916 History of Seattle (p. 246) independently names Chin Gee Hee as one of the contractors on the Seattle and Walla Walla. The HistoryLink biography does not mention the Northern Pacific; the Stanford essay (claim 21) points to scholarship on his recruiting laborers for it."
+    },
+    {
+      "id": 21,
+      "claim": "The Stanford bibliographic essay directs readers interested in Chin Gee Hee's recruitment of Chinese laborers for the Northern Pacific (and also the Great Northern) to Kornel Chang (2012), Willard Jue (1983), Ruthanne Lum McCunn (1988) and Beth Lew-Williams (in Chang and Fishkin, eds.).",
+      "source": "Stanford bibliographic essay, Northern Pacific section",
+      "url": "https://web.stanford.edu/group/chineserailroad/cgi-bin/website/bibliographic-essay-for-the-chinese-as-railroad-workers-after-promontory",
+      "tier": 2,
+      "evidence": "\"For information on Chin Gee Hee's recruitment of Chinese laborers for the Northern Pacific (and also the Great Northern Railway), see Kornel S. Chang, Pacific Connections... 38-39; Willard G. Jue, 'Chin Gee-Hee, Chinese Pioneer Entrepreneur in Seattle and Toishan'... 31-48; Ruthanne Lum McCunn, 'Chin Gee-hee, Railroad Baron'... 47-55; and Elisabeth Lew-Williams, 'The Remarkable Life of a Sometimes Railroad Worker: Chin Gee Hee, 1844-1929'...\"",
+      "conflicts": "A pointer to scholarship, not the scholarship itself; I did not read those works. The page says only that scholars connect him to Northern Pacific recruiting."
+    },
+    {
+      "id": 22,
+      "claim": "The Completion Site is a 2.5-acre parcel marked by a 12-foot wooden sign; in 1983 it could be reached only on foot about three-quarters of a mile along the rails from a bridge over the Clark Fork.",
+      "source": "NRHP nomination 83001075 (NPS, 1983)",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/83001075_text",
+      "tier": 1,
+      "evidence": "\"The last spike site is marked with a wooden sign, approximately 12' tall... The sign reads: 'Last Spike of the Northern Pacific Railroad Driven Here September 8, 1883'... Access to the site is presently accomplished only by foot, approximately 3/4 mile south-eastward along the rails from the bridge over the Clark Fork river... The 2.5 acre site includes the portion of the rail line where the final spike... was driven.\"",
+      "conflicts": "Conditions as of 1983; current access not checked. The nomination places the site on the south bank of the Clark Fork west of Helena, which the page repeats; the page does not give directions."
+    },
+    {
+      "id": 23,
+      "claim": "Archaeologists have studied Chinese railroad line camps in western Montana.",
+      "source": "Stanford bibliographic essay (listing Merritt, Weisz and Dixon, International Journal of Historical Archaeology, 2012, among Northern Pacific sources)",
+      "url": "https://web.stanford.edu/group/chineserailroad/cgi-bin/website/bibliographic-essay-for-the-chinese-as-railroad-workers-after-promontory",
+      "tier": 2,
+      "evidence": "The essay lists C. W. Merritt, G. Weisz and K. J. Dixon, 'An Archaeology of Chinese Line Camps in Montana,' International Journal of Historical Archaeology 16, no. 4 (2012), among the sources on Northern Pacific sites.",
+      "conflicts": "The article's title contains a period slur and a quotation from a Helena newspaper; the page cites only the fact of the study. The article itself was not reachable."
+    }
+  ],
+  "leads_not_used": [
+    {
+      "item": "A famous painting of the Northern Pacific's completion with no workers in it.",
+      "status": "No such painting identified in any source; cut."
+    },
+    {
+      "item": "'Two-thirds of the workforce... fifteen thousand of twenty-five thousand in 1882.'",
+      "status": "Not found in a primary source. Swartout's 15,000 is quoted with its caveat; the firm number is 2,800 of 3,450 on one division in June 1882."
+    },
+    {
+      "item": "Wages 'half to two-thirds of what a white man made' and 'five thousand recruited from China.'",
+      "status": "Not found for this line (the figures read like Central Pacific generalizations). Cut; Smalley's $1.16 used."
+    },
+    {
+      "item": "Boiled-water tea that kept dysentery out of Chinese camps; herbalists in the crews.",
+      "status": "General Chinese-railroad-worker lore, not sourced for the NP. Cut."
+    },
+    {
+      "item": "Tunnels under Pasco and Pendleton.",
+      "status": "No source found. Cut."
+    },
+    {
+      "item": "Crews returning along the right-of-way to collect bones for burial in China.",
+      "status": "Documented for the Central Pacific in general histories; not sourced for this line. Cut."
+    },
+    {
+      "item": "Place names China Curve, China Bend, China Hill, China Lake.",
+      "status": "No source found for any as a railroad-Chinese place name. Cut."
+    },
+    {
+      "item": "'Verily the road was built with Chinaman's bones' (Helena Daily Independent), the title of the 2012 archaeology article.",
+      "status": "The context was not retrieved. A lead for a later revision."
+    },
+    {
+      "item": "Helena Weekly Herald, July 20, 1882, p. 3: an unverified rumor that six Chinese were killed and thirteen wounded by men avenging a foreman named Meagher.",
+      "status": "Rumor in a newspaper; unverified; not used."
+    },
+    {
+      "item": "New North-West (Deer Lodge), March 9, 1883, p. 3: a Chinese paymaster's tent at Horse Plains.",
+      "status": "Interesting detail on pay; not used."
+    },
+    {
+      "item": "NPS archeology article 'The Archeology of Chinese Laborers Who Connected the Country.'",
+      "status": "Covers Central Pacific and Union Pacific, not the Northern Pacific; removed from the sources."
+    },
+    {
+      "item": "Merritt, Weisz and Dixon 2012 abstract: spatially and ethnically segregated Chinese line camps in northwestern Montana.",
+      "status": "Via a blog summary only (Tier 3); the old page's 'segregated camps' claim is cut."
+    }
+  ],
+  "period_photos": [
+    {
+      "item": "Montana Historical Society, Library of Congress and University of Washington photographs of NP construction, 1882-83.",
+      "status": "Rights unchecked; none selected. No contemporary photograph of the Clark's Fork camps was identified. The hero is a diorama illustration."
+    }
+  ],
+  "verification": {
+    "checker": "independent subagent (separate from the writer); opened every claim's source",
+    "rounds": [
+      {
+        "round": 1,
+        "date": "2026-12-15",
+        "result": "FAIL",
+        "fails": [
+          "Fix 'the next September' to September 1888",
+          "Fix 'from the highway exit' to the bridge",
+          "Fix Related Tales blurb 'lost the road a year later' (resigned Jan 4, 1884, four months after)",
+          "Fix 'the railroad's own clipping'",
+          "Reattribute the 'one undated company paper' observation (Stanford only gives the citation)",
+          "Remove or hedge the claim that Swartout 'does not source' the Mullan/Stampede statement (also in record box)",
+          "Soften 'told Smalley'",
+          "Rephrase 'bones of this story ... in the ground ... painted'",
+          "Ledger the unledgered sourced facts (Arthur, Chin Gee Hee wages/railroad link, Gold Creek valley, skiff) or cut them",
+          "Replace the current dek; change meta to 'A Maine newspaper's account'; fix ledger claim 1 'Associated Press' wording"
+        ]
+      },
+      {
+        "round": 2,
+        "date": "2026-12-16",
+        "result": "FAIL",
+        "fails": [
+          "Replace 'Seattle tried in February of 1886' with wording that matches claim 16 and HistoryLink (e.g. 'Seattle followed in February of 1886')",
+          "Apply the approved dek to stories.json (and the h1 if adopted; also the link text in Tale 15 Related Tales)",
+          "Optional ledger tidy: claim 23 'western Montana'"
+        ]
+      },
+      {
+        "round": 3,
+        "date": "2026-12-16",
+        "result": "PASS",
+        "fails": [
+          "None blocking the page. Pending housekeeping outside the page: stories.json still has the old unsupported dek and headline; if the h1 changes to 'The Builders the Guest List Left Out', update the link text in deep-creek-massacre.html (line 79) and yakama-land-two-cities.html (line 98) and Tale 15's Related Tales."
+        ]
+      }
+    ],
+    "headline": "2026-12-16: Kevin approved the new h1/title: 'The Builders the Guest List Left Out'."
+  }
+}

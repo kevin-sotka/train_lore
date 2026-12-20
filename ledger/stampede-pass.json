@@ -1,0 +1,192 @@
+{
+  "post": "stories/stampede-pass.html",
+  "question": "How did the Northern Pacific get over and then through the Cascades in 1886-88, and how much of the famous breakthrough story holds up?",
+  "researched": "2026-12-14",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Contractors Nelson and Sidney Bennett built the tunnel; work began February 13, 1886; tunnel crosses from King into Kittitas County.",
+      "source": "HistoryLink.org Essay 931 (cites Schwantes 1993, Morgan 1979, Snowden 1909)",
+      "url": "https://www.historylink.org/File/931",
+      "tier": 3,
+      "evidence": "\"The 28-month process of building the tunnel began on February 13, 1886\"; \"The contractors, Nelson and Sidney Bennett\"; \"crosses from King County into Kittitas County\"",
+      "conflicts": "Tier 3 only. Sources do not say the Bennetts were brothers; tale does not call them brothers."
+    },
+    {
+      "id": 2,
+      "claim": "A Montana paper dated May 5, 1888 reported the crews 'only within a short distance apart yesterday', expected to meet within the next few feet.",
+      "source": "Butte Semi-Weekly Miner, May 5, 1888, p. 1",
+      "url": "https://www.loc.gov/resource/sn84036034/1888-05-05/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"The workmen in the great tunnel through the Cascade Mountains were only within a short distance apart yesterday. It was expected they would meet within the next few feet.\"",
+      "conflicts": "Undated digest item in the Saturday May 5 semi-weekly; 'yesterday' may be May 3 or 4. HistoryLink gives the breakthrough as shortly after noon May 3. Tale does not name a date for the report beyond the paper's date."
+    },
+    {
+      "id": 3,
+      "claim": "Early June 1887: President Harris announced the switchback rails joined, giving a through line Duluth to Tacoma; celebration at Tacoma July 4.",
+      "source": "Great Falls Tribune, June 8, 1887, p. 1 (Helena, June 5)",
+      "url": "https://www.loc.gov/resource/sn86075239/1887-06-08/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"On the day before yesterday the switchback across the Cascade mountains was completed by the rails at the two ends of track being joined ... a through line of railroad of our own from the great lakes at Duluth to tidewater at Tacoma on Puget sound. The occasion will be celebrated with a great demonstration at Tacoma on July 4.\"",
+      "conflicts": "Old version: 'first experimental train crossed June 6, 1887'; not confirmed."
+    },
+    {
+      "id": 4,
+      "claim": "Tunnel advancing about 16 feet a day in June 1887; about a year to complete.",
+      "source": "Great Falls Tribune, June 8, 1887, p. 1 (Helena, June 5)",
+      "url": "https://www.loc.gov/resource/sn86075239/1887-06-08/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"it would take about a year to complete the tunnel at the rate of sixteen feet per day\"",
+      "conflicts": "Old version: 11-12 feet a day (unsourced). Replaced."
+    },
+    {
+      "id": 5,
+      "claim": "Switchback grade 300 feet to the mile (~5.7%); first winter blocked several days, snow 6-10 ft for about 10 miles; a new rotary plow cleared it in one day; officers called it a satisfactory test.",
+      "source": "\"The Great Snow Plow\" (reprinted from the St. Paul Globe), The River Press (Fort Benton, Mont.), Jan. 18, 1888, p. 1",
+      "url": "https://www.loc.gov/resource/sn85053157/1888-01-18/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"the switchback on the Pacific coast, where the road has been blocked for several days. The snow was packed down heavy and solid, for about ten miles up the side of the mountain, from six to ten feet all the way ... on a grade of 300 feet to the mile, it cleaned the track from one end to the other, a distance of ten miles, in one day ... regard the feat ... as a satisfactory test\"",
+      "conflicts": "Old version: 5.6%, eight-mile, 75-minute crossing. Grade consistent; length conflicts (10 vs 8 miles); timing unsourced."
+    },
+    {
+      "id": 6,
+      "claim": "An eastern tour company (Raymond's) sold a 'novel ride over the famous switchback in the Cascade Mountains'.",
+      "source": "Raymond's Vacation Excursions ad, Portland Daily Press, Sept. 12, 1887, p. 4",
+      "url": "https://www.loc.gov/resource/sn83016025/1887-09-12/ed-1/?sp=4",
+      "tier": 1,
+      "evidence": "\"the Novel Ride over the famous Switchback in the Cascade Mountains\"",
+      "conflicts": null
+    },
+    {
+      "id": 7,
+      "claim": "The $1,000 prize / steak dinner and whiskey / two men butting heads; west-side man won, battered and bleeding; shortly after noon May 3, 1888.",
+      "source": "HistoryLink.org Essay 931 (cites Schwantes 1993, Morgan 1979, Snowden 1909)",
+      "url": "https://www.historylink.org/File/931",
+      "tier": 3,
+      "evidence": "\"offered a prize of $1,000 for the first man to go through the bore ... Shortly after noon on May 3, 1888, a blast opened up the hole and the man on the west side butted heads with the man trying to get through from the east side. The west side man, battered and bleeding, was the winner.\"",
+      "conflicts": "Tier 3, traced to Morgan (1979). Not found in 1888 papers searched. Told in the tale explicitly as a later story."
+    },
+    {
+      "id": 8,
+      "claim": "Trains began running through the tunnel at the end of May 1888; switchback abandoned except for tourists (pull quote).",
+      "source": "Waterbury Evening Democrat, May 28, 1888, p. 1",
+      "url": "https://www.loc.gov/resource/sn94053256/1888-05-28/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"Trains on the Northern Pacific railway have begun running through the Cascade tunnel The switchback over the mountains is abandoned, except for tourists who desire that route.\"",
+      "conflicts": "HistoryLink gives May 27, 1888."
+    },
+    {
+      "id": 9,
+      "claim": "Called one of the greatest engineering feats of the day; next to the Hoosac the longest tunnel in the US; almost two miles; finished after two years' work. Also: 'of incalculable value to the people of Oregon and Washington territory, as it facilitates that intercourse which heretofore has been conducted with great difficulty.'",
+      "source": "Omaha Daily Bee, June 1, 1888, p. 4",
+      "url": "https://www.loc.gov/resource/sn99021999/1888-06-01/ed-1/?sp=4",
+      "tier": 1,
+      "evidence": "\"completes one of the greatest engineering feats of the present day. The tunnel itself was finished a few weeks ago after two years' work. Next to the Hoosac tunnel it is the longest tunnel in the United States, being almost two miles in length.\" ... \"The tunnel is of incalculable value to the people of Oregon and Washington territory, as it facilitates that intercourse which heretofore has been conducted with great difficulty.\"",
+      "conflicts": "Old version said 'not the longest in America ... not even the longest in Washington': wrong for 1888. Corrected. HistoryLink: 1.8 miles, second longest in the country."
+    },
+    {
+      "id": 10,
+      "claim": "The tunnel made Seattle and Tacoma contenders for economic dominance of the Pacific Northwest.",
+      "source": "HistoryLink.org Essay 931 (cites Schwantes 1993, Morgan 1979, Snowden 1909)",
+      "url": "https://www.historylink.org/File/931",
+      "tier": 3,
+      "evidence": "\"made Seattle and Tacoma primary contenders for economic dominance of the Pacific Northwest\"",
+      "conflicts": "Tier 3; interpretive."
+    },
+    {
+      "id": 11,
+      "claim": "Cross-reference: the Great Northern crossed Stevens Pass on switchbacks from early 1893.",
+      "source": "Stevens Pass Historic District NRHP nomination (see ledger/the-switchback-era.json)",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/ccbfa180-5efc-4616-aeb1-1d1668004a6d",
+      "tier": 2,
+      "evidence": "\"ready for service early in 1893\"",
+      "conflicts": null
+    }
+  ],
+  "leads_not_used": [
+    {
+      "item": "Two of the 'largest steam locomotives in the world' on the switchback; five-car limit; brakemen on rooftops; 3 switchbacks per slope; 8 miles / 75 minutes.",
+      "status": "Not confirmed in sources found; cut. Check NP records / Morgan for the book."
+    },
+    {
+      "item": "150 workers per side, 300 total; 11-12 feet a day.",
+      "status": "Unsourced; replaced by Harris's 16 ft/day."
+    },
+    {
+      "item": "Mrs. Bennett the first woman to walk through; 9,844 feet.",
+      "status": "Not confirmed; cut."
+    },
+    {
+      "item": "'Not the longest in America ... not even the longest in Washington'.",
+      "status": "Contradicted by Omaha Daily Bee 1888; corrected."
+    },
+    {
+      "item": "BNSF runs through 'a later, longer Stampede Pass tunnel nearby'.",
+      "status": "No source found; cut."
+    },
+    {
+      "item": "Invented pull quote about 'gambled everything on two tunnels meeting in the dark'.",
+      "status": "Replaced with the 1888 'tourists who desire that route'."
+    }
+  ],
+  "period_photos": [
+    {
+      "item": "UW Special Collections WAS3234 (tracks and tunnel entrance, 1887); MOHAI 1986.17.4 and 1986.17.14",
+      "status": "Listed by HistoryLink; rights unchecked."
+    }
+  ],
+  "verification": {
+    "checker": "independent general-purpose subagent (did not write the tale)",
+    "rounds": [
+      {
+        "round": 1,
+        "date": "2026-12-14",
+        "overall": "FAIL",
+        "claim_verdicts": {
+          "1": "PASS",
+          "2": "FAIL",
+          "3": "PASS",
+          "4": "PASS",
+          "5": "PASS",
+          "6": "PASS",
+          "7": "PASS",
+          "8": "PASS",
+          "9": "PASS",
+          "10": "PASS",
+          "11": "PASS"
+        },
+        "fails": [
+          "Claim 2 pins the 'short distance apart' report to May 4; source is an undated item in the May 5 semi-weekly. Reword claim 2.",
+          "Prose: 'On the fourth of May a Montana paper reported' is wrong (paper dated May 5); and the May 4 'still apart' vs May 3 breakthrough contradiction is left unreconciled in the prose.",
+          "Record box misquotes the popular-account phrase ('largest locomotives' vs 'largest steam locomotives').",
+          "Unledgered: 'his brother Sidney'; 'removed the last serious barrier'; ledger source for claim 5 should credit the St. Paul Globe reprint."
+        ],
+        "unledgered_facts": [
+          "'The contractor was Nelson Bennett, working with his brother Sidney'",
+          "'because it removed the last serious barrier between the Puget Sound ports and the rest of the country on the Northern Pacific'",
+          "'far steeper than a main line was ever meant to run'",
+          "'one gang driving east from the King County side and one driving west from the Kittitas side'",
+          "'The tourists thought it was thrilling. The railroad wanted it gone.'"
+        ],
+        "em_dashes": 0
+      },
+      {
+        "round": 2,
+        "date": "2026-12-14",
+        "overall": "PASS",
+        "claim_verdicts": {
+          "2": "PASS",
+          "5": "PASS",
+          "9": "PASS",
+          "1,3,4,6,7,8,10,11": "PASS"
+        },
+        "fails": [],
+        "unledgered_facts": [
+          "'The tourists thought it was thrilling. The railroad wanted it gone.'",
+          "Record box: 'a Montana paper of May 5 reported the crews still a short distance apart'"
+        ],
+        "em_dashes": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "post": "stories/the-switchback-era.html",
+  "question": "What did it actually take to get a train over Stevens Pass before there was a tunnel, and why did it last as long as it did?",
+  "researched": "2026-12-14",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "About 13 miles of switchback track connected two points three miles apart.",
+      "source": "Stevens Pass Historic District, NRHP nomination form (1976), National Park Service",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/ccbfa180-5efc-4616-aeb1-1d1668004a6d",
+      "tier": 2,
+      "evidence": "\"13 miles of track were laid to connect two points three miles apart\"",
+      "conflicts": "Old version: 'to move a train three miles forward'. Reworded."
+    },
+    {
+      "id": 2,
+      "claim": "John F. Stevens surveyed the Cascade crossing in 1890 and 1891, not long after finding Marias Pass.",
+      "source": "Stevens Pass Historic District, NRHP nomination form (1976), National Park Service",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/ccbfa180-5efc-4616-aeb1-1d1668004a6d",
+      "tier": 2,
+      "evidence": "\"In 1890 and 91, not long after his memorable discovery of Marias Pass in the Rocky Mountains, engineer John F.Stevens explored the Cascade slopes\"",
+      "conflicts": null
+    },
+    {
+      "id": 3,
+      "claim": "A tunnel would have taken considerable time and money, so Hill settled for switchbacks.",
+      "source": "HistoryLink.org Essay 9319",
+      "url": "https://historylink.org/file/9319",
+      "tier": 3,
+      "evidence": "\"The grade was steep and a tunnel would have taken considerable time and money to construct so Hill settled for a series of eight switchbacks.\"",
+      "conflicts": "Tier 3; NRHP (Tier 2) supports the tunnel being planned later as traffic grew."
+    },
+    {
+      "id": 4,
+      "claim": "The last spike was driven January 6, 1893, thirteen miles below the summit on the western slope; it was only iron; so unpretentiously done that laborers ten rods away did not know.",
+      "source": "\"Last Spike Driven,\" The Helena Independent, Jan. 7, 1893, p. 1",
+      "url": "https://www.loc.gov/resource/sn83025308/1893-01-07/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"The last spike on the Great Northern track laying was driven this evening, thirteen miles below the summit of Stevens pass on the western slope of the Cascades ... It was not golden, but only iron. So unpretentiously was it done that the laborers ten rods away were not aware of it\"",
+      "conflicts": null
+    },
+    {
+      "id": 5,
+      "claim": "The switchbacks were used from early 1893 until 1900 (near eight years).",
+      "source": "Stevens Pass Historic District, NRHP nomination form (1976), National Park Service",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/ccbfa180-5efc-4616-aeb1-1d1668004a6d",
+      "tier": 2,
+      "evidence": "\"ready for service early in 1893 and was used until 1900\"",
+      "conflicts": "Old version said 'seven winters'."
+    },
+    {
+      "id": 6,
+      "claim": "Eight switchbacks, three on the east slope and five on the west; spurs about 1,000 feet long; trains moved forward and in reverse.",
+      "source": "Stevens Pass Historic District, NRHP nomination form (1976), National Park Service",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/ccbfa180-5efc-4616-aeb1-1d1668004a6d",
+      "tier": 2,
+      "evidence": "\"Three lettered switchbacks were built on the eastern slope and five on the steeper western slope ... a spur about 1000 feet long at the end of each switchback ... going forward and then in reverse\"",
+      "conflicts": null
+    },
+    {
+      "id": 7,
+      "claim": "Every train needed an engine at the front and one at the rear.",
+      "source": "Stevens Pass Historic District, NRHP nomination form (1976), National Park Service",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/ccbfa180-5efc-4616-aeb1-1d1668004a6d",
+      "tier": 2,
+      "evidence": "\"Each train required an engine at the front and one at the rear\"",
+      "conflicts": null
+    },
+    {
+      "id": 8,
+      "claim": "Approach grades max 2.2 percent; within the switchbacks up to 3.5 percent east and 4.0 percent west.",
+      "source": "Stevens Pass Historic District, NRHP nomination form (1976), National Park Service",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/ccbfa180-5efc-4616-aeb1-1d1668004a6d",
+      "tier": 2,
+      "evidence": "\"the approach grade to each was a maximum of 2.2% although the grade increased within the switchback system itself to a maximum of 3.5% on the east and 4.0% on the west\"",
+      "conflicts": null
+    },
+    {
+      "id": 9,
+      "claim": "Pull quote: the 1895 description of the switchback as a 'wonderful engineering contrivance'.",
+      "source": "Elmore Bulletin (Rocky Bar, Idaho), Jan. 19, 1895, p. 4",
+      "url": "https://www.loc.gov/resource/sn86091060/1895-01-19/ed-1/?sp=4",
+      "tier": 1,
+      "evidence": "\"up and down the different 'legs' of that wonderful engineering contrivance[s] which enables this mighty system to run its trains across the mountains with so much apparent ease\"",
+      "conflicts": "Quoted as printed ('contrivances which enables')."
+    },
+    {
+      "id": 10,
+      "claim": "Rotary plows: two on the switchback coupled together with two engines between, facing both ways.",
+      "source": "Elmore Bulletin (Rocky Bar, Idaho), Jan. 19, 1895, p. 4",
+      "url": "https://www.loc.gov/resource/sn86091060/1895-01-19/ed-1/?sp=4",
+      "tier": 1,
+      "evidence": "\"two on the 'Switchback' proper. The two on the 'Switchback' are joined together with two engines in between and face both ways, enabling them to run up and down the different 'legs'\"",
+      "conflicts": null
+    },
+    {
+      "id": 11,
+      "claim": "February 1897: passengers said five feet of snow fell in one day on the eastern turn of the switchback, 9 a.m. to 5 p.m.; avalanches were coming down.",
+      "source": "\"Five Feet in One Day,\" The Princeton Union, Feb. 25, 1897, p. 2 (Seattle, Feb. 23)",
+      "url": "https://www.loc.gov/resource/sn83016758/1897-02-25/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"about five feet of snow fell one day on the eastern turn of the switchback from 9 a. m. to 5 p. m. Owing to the mass of accumulated snow, avalanches were coming down.\"",
+      "conflicts": "Replaces unsourced '8 to 12 inches an hour' and '75-foot drifts' (traced only to a blog)."
+    },
+    {
+      "id": 12,
+      "claim": "Rotary plows used up to seven months a year; hundreds of shovelers; slides sometimes trapped trains on the switchbacks for days.",
+      "source": "Stevens Pass Historic District, NRHP nomination form (1976), National Park Service",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/ccbfa180-5efc-4616-aeb1-1d1668004a6d",
+      "tier": 2,
+      "evidence": "\"sometimes trains were trapped by slides on the switchbacks for several days at a time. Rotary snowplows were used for up to seven months each year and the railroad regularly employed hundreds of snow shovelers\"",
+      "conflicts": null
+    },
+    {
+      "id": 13,
+      "claim": "February 1899: a Montana paper blamed a late train on snow in the Cascades on the switchback.",
+      "source": "Daily Inter Mountain (Butte, Mont.), Feb. 15, 1899, p. 3",
+      "url": "https://www.loc.gov/resource/sn85053057/1899-02-15/ed-1/?sp=3",
+      "tier": 1,
+      "evidence": "\"The delay to Sunday's train was due to snow in the Cascades on the switchback.\"",
+      "conflicts": null
+    },
+    {
+      "id": 14,
+      "claim": "In March 1893 critics pointed to the long heavy-grade switchback and noted the proposed 2.5-mile tunnel had not been started.",
+      "source": "The Helena Independent, Mar. 22, 1893, p. 3",
+      "url": "https://www.loc.gov/resource/sn83025308/1893-03-22/ed-1/?sp=3",
+      "tier": 1,
+      "evidence": "\"the long heavy grade switch-back in the Cascade mountainse. The prbposed tuhnbl two and one-half miles long has not yet been started.\"",
+      "conflicts": null
+    },
+    {
+      "id": 15,
+      "claim": "By 1897 traffic warranted the tunnel; construction began in 1897; tunnel 13,283 feet (about 2.5 miles).",
+      "source": "Stevens Pass Historic District, NRHP nomination form (1976), National Park Service",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/ccbfa180-5efc-4616-aeb1-1d1668004a6d",
+      "tier": 2,
+      "evidence": "\"By 1897, traffic along the line warranted the construction of a tunnel\"; \"construction began in 1897. The tunnel as completed in 1900 was 13,283 feet long\"",
+      "conflicts": "HistoryLink 9705/10705 give 2.63 miles; NRHP's 13,283 ft = 2.52 miles. Tale says 'about two and a half miles'."
+    },
+    {
+      "id": 16,
+      "claim": "Great Northern train No. 4, eastbound, was the first through the Cascade Tunnel (dispatch dated Seattle, Dec. 21, 1900).",
+      "source": "\"First Train Through\" (Seattle, Dec. 21), The Billings Gazette, Dec. 25, 1900, p. 2",
+      "url": "https://www.loc.gov/resource/sn84036008/1900-12-25/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"Seattle, Dec. 21-Great Northern train No. 4, eastbound, was the first to enter the Cascade tunnel.\"",
+      "conflicts": "Exact date of first passage not pinned; tale says 'just before Christmas of 1900' / 'late December 1900'."
+    },
+    {
+      "id": 17,
+      "claim": "The tunnel lowered the summit of the line by some 700 feet.",
+      "source": "Stevens Pass Historic District, NRHP nomination form (1976), National Park Service",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/ccbfa180-5efc-4616-aeb1-1d1668004a6d",
+      "tier": 2,
+      "evidence": "Switchback summit \"at an elevation slightly in excess of 4000 feet\"; tunnel \"eastern portal was at elevation 3347\"",
+      "conflicts": "Derived (about 650-700 ft); old record box said 685."
+    },
+    {
+      "id": 18,
+      "claim": "Wellington avalanche: 96 dead, at the west portal of the first tunnel, 1910; second tunnel opened 1929.",
+      "source": "Stevens Pass Historic District, NRHP nomination form (1976), National Park Service",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/ccbfa180-5efc-4616-aeb1-1d1668004a6d",
+      "tier": 2,
+      "evidence": "Second tunnel \"opened to traffic in January of 1929\"; Wellington by the tunnel's west portal.",
+      "conflicts": "NRHP itself states \"96 persons had died\"; consistent with HistoryLink."
+    },
+    {
+      "id": 19,
+      "claim": "The highway destroyed several west-slope switchback sites; the line can be traced from Scenic to Berne.",
+      "source": "Stevens Pass Historic District, NRHP nomination form (1976), National Park Service",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/ccbfa180-5efc-4616-aeb1-1d1668004a6d",
+      "tier": 2,
+      "evidence": "\"construction of a main highway which resulted in the destruction of several of the switchback sites on the west slope ... the line is quite easily traced almost throughout its entire length from Scenic to Berne\"",
+      "conflicts": null
+    },
+    {
+      "id": 20,
+      "claim": "The Iron Goat Trail follows the old Great Northern grade built in 1893.",
+      "source": "Iron Goat Trail, Washington Trails Association",
+      "url": "https://www.wta.org/go-hiking/hikes/iron-goat-trail",
+      "tier": 2,
+      "evidence": "\"a gentle walk along the old Great Northern railroad grade built over the Cascades in 1893\"",
+      "conflicts": "Old version said the trail walks the switchback stubs themselves; WTA describes the 1893 grade (Martin Creek to Wellington). Reworded."
+    },
+    {
+      "id": 21,
+      "claim": "Heavy snow and destructive wintertime slides were a matter of course on the pass.",
+      "source": "Stevens Pass Historic District NRHP nomination",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/ccbfa180-5efc-4616-aeb1-1d1668004a6d",
+      "tier": 2,
+      "evidence": "\"destructive wintertime slides were a matter of course\"",
+      "conflicts": null
+    },
+    {
+      "id": 22,
+      "claim": "Wellington, 1910: two trains (No. 25 and No. 27) waited out the storm before the avalanche.",
+      "source": "Stevens Pass Historic District NRHP nomination",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/ccbfa180-5efc-4616-aeb1-1d1668004a6d",
+      "tier": 2,
+      "evidence": "\"two trains waiting at Leavenworth ... Train No. 25 ... and Train No. 27 ... forced the two trains to halt\"",
+      "conflicts": null
+    },
+    {
+      "id": 23,
+      "claim": "The second Cascade Tunnel (7.79 miles, at a lower elevation) opened January 12, 1929; so the fight with the pass ran from 1890s survey to 1929, the better part of forty years.",
+      "source": "Stevens Pass Historic District NRHP nomination",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/ccbfa180-5efc-4616-aeb1-1d1668004a6d",
+      "tier": 2,
+      "evidence": "\"A replacement tunnel at a lower elevation ... 7.79 miles long\"; \"the tunnel officially opened on January 12, 1929\"",
+      "conflicts": null
+    }
+  ],
+  "leads_not_used": [
+    {
+      "item": "12-degree curves; 75-minute fair-weather crossing; 36-hour winter crossing; 8-12 inches of snow an hour; 75-foot drifts (old version).",
+      "status": "Traced only to blogs and Wikipedia; no primary or institutional source found. Cut."
+    },
+    {
+      "item": "'By the time you crossed the summit you were riding backward' (old version).",
+      "status": "Not in any source found; cut."
+    },
+    {
+      "item": "'Every winter the pass took ... the occasional man who didn't come down' (old version).",
+      "status": "No deaths on the switchbacks documented in sources found; cut."
+    },
+    {
+      "item": "'One Great Northern patron': 'from one end of the continent to the other, man cannot find another such piece of eccentric railroading' (NRHP).",
+      "status": "Unattributed in the NRHP form; find the original for the book."
+    },
+    {
+      "item": "Keeper's invented pull quote ('Forward, then back...').",
+      "status": "Replaced with the 1895 Elmore Bulletin line."
+    }
+  ],
+  "period_photos": [
+    {
+      "item": "Switchback photos, Stevens Pass, 1890s",
+      "status": "Check UW Special Collections and Wikimedia Commons (King County switchback photo in Wikipedia's district article)."
+    }
+  ],
+  "verification": {
+    "checker": "independent general-purpose subagent (did not write the tale)",
+    "rounds": [
+      {
+        "round": 1,
+        "date": "2026-12-14",
+        "overall": "FAIL",
+        "claim_verdicts": {
+          "1": "PASS",
+          "2": "PASS",
+          "3": "PASS",
+          "4": "PASS",
+          "5": "PASS",
+          "6": "PASS",
+          "7": "PASS",
+          "8": "PASS",
+          "9": "PASS",
+          "10": "PASS",
+          "11": "PASS",
+          "12": "PASS",
+          "13": "PASS",
+          "14": "PASS",
+          "15": "PASS",
+          "16": "PASS",
+          "17": "PASS",
+          "18": "PASS",
+          "19": "PASS",
+          "20": "PASS"
+        },
+        "fails": [
+          "Record box 'about December 20, 1900' is not supported by the ledger (dispatch dated Dec. 21; ledger says date not pinned)",
+          "Unledgered causal claim: 'lower on Stevens Pass is where the avalanches run'",
+          "Unledgered technical claim: 4% is about the limit before an iron wheel 'gives up and slides'",
+          "Pull quote silently changes OCR 'contrivances' to 'contrivance': bracket or verify against page image",
+          "Minor: 'dispatches out of Montana' overgeneralizes one 1899 item; 'Nobody made a speech' unsourced; add HistoryLink 9319 to Sources list and ledger or drop the ASCE source; add 'two trains'/1929 tunnel details to the ledger evidence"
+        ],
+        "unledgered_facts": [
+          "Record box: 'the first train ran through it about December 20, 1900'",
+          "'That first tunnel put the trains lower, and lower on Stevens Pass is where the avalanches run.'",
+          "'a full four percent on the west, which is about as much as an iron wheel on an iron rail can bear before it simply gives up and slides'",
+          "'the snow came down on two waiting trains and took ninety-six souls'",
+          "'It took a second tunnel, longer and lower still, opened in 1929' and 'a long argument ... that ran the better part of forty years'; Related Tales 'the eight-mile tunnel'",
+          "'Nobody made a speech.'",
+          "'The switchbacks were meant to be temporary.' / record box 'temporary switchback line' / 'Because a tunnel would have taken years'",
+          "Sources list: 'Stevens Pass Railroad Switchbacks and Tunnels, ASCE Historic Civil Engineering Landmark'"
+        ],
+        "em_dashes": 0
+      },
+      {
+        "round": 2,
+        "date": "2026-12-14",
+        "overall": "PASS",
+        "claim_verdicts": {
+          "4": "PASS",
+          "9": "PASS",
+          "13": "PASS",
+          "21": "PASS",
+          "22": "PASS",
+          "23": "PASS",
+          "1-3,5-8,10-12,14-20": "PASS"
+        },
+        "fails": [],
+        "unledgered_facts": [
+          "'It went in so quietly, the paper said'",
+          "'Hill and his engineers knew the ladder was no way to run a railroad, and they never pretended otherwise.'"
+        ],
+        "em_dashes": 0
+      }
+    ]
+  }
+}

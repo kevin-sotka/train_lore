@@ -1,0 +1,341 @@
+{
+  "post": "stories/yakama-land-two-cities.html",
+  "question": "What did the 1853 survey and the 1855 treaty promise the Yakama, and what did the Northern Pacific do to Yakima City and to Yakama land in 1884-85?",
+  "researched": "2026-12-15",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "In 1853 Kamiakin had the greatest influence of the Yakima chiefs (both bands); McClellan's party met him.",
+      "source": "G. Gibbs, 'Indian Tribes of Washington Territory,' Pacific Railroad Reports, vol. 1 (1855), pp. 410-411",
+      "url": "https://archive.org/details/reportsofexplora01unit",
+      "tier": 1,
+      "evidence": "\"Of all these, Kam-ai-ya-kan possesses the greatest influence, none of the others undertaking any matter of importance without consulting him.\"",
+      "conflicts": "The report does not give the date of the meeting beyond the 1853 season; the page does not give a place. The old page placed the meeting 'on Ahtanum Creek'; not found in the report. Gibbs's membership in the party is shown by his first person plural ('we were visited by Ow-hai... our camp') in the same report; the report's title is 'Reports of Explorations and Surveys for a Railroad from the Mississippi River to the Pacific Ocean' and HistoryLink 10719 says McClellan's party surveyed for a possible railroad route. Gibbs gives no date for the meeting; HistoryLink 10719 says McClellan camped at Wenas 'earlier that summer', so the page says only 'that summer'."
+    },
+    {
+      "id": 2,
+      "claim": "Captain McClellan told Kamiakin the whites meant to make a wagon road across the mountains, that many would pass through the country, and that their coming would benefit his people, who could sell potatoes and exchange their tired cattle for the Yakama's fat ones, with something extra ('boot') added.",
+      "source": "G. Gibbs, 'Indian Tribes of Washington Territory,' Pacific Railroad Reports, vol. 1 (1855), pp. 410-411",
+      "url": "https://archive.org/details/reportsofexplora01unit",
+      "tier": 1,
+      "evidence": "\"It was the intention of the whites to make a wagon road across the mountains, and many would undoubtedly pass through their country... Their coming would be an advantage to his people, for they would buy their potatoes, and exchange cattle which had become tired with long travel, for his, which were fat, giving him boot.\"",
+      "conflicts": "Contradicts the old page's quotation 'No one means to settle this ground,' which does not appear in the report. Gibbs reports speech in indirect form; the page does not put words in McClellan's mouth. Another account (Chinook jargon blog summarizing McClellan's diary, Tier 3) says reassurances were made that settlers were headed for Puget Sound; not read first-hand, not used."
+    },
+    {
+      "id": 3,
+      "claim": "Kamiakin replied about white men pretending to be chiefs and negotiating to buy Indian land with presents; McClellan told him who had the power to treat, and Kamiakin said he was satisfied.",
+      "source": "G. Gibbs, 'Indian Tribes of Washington Territory,' Pacific Railroad Reports, vol. 1 (1855), pp. 410-411",
+      "url": "https://archive.org/details/reportsofexplora01unit",
+      "tier": 1,
+      "evidence": "\"Kam-ai-ya-kan made a suitable reply, in which he referred to a subject previously mentioned by Skloo, the negotiations of white men pretending to be chiefs, who were not, particularly in regard to the purchase of their lands. He had heard they would give a few presents, and then pretend they had purchased the land. Captain McClellan informed him who were the persons having the power to make these purchases, or to treat with them, with which he expressed himself satisfied.\"",
+      "conflicts": "Gibbs's wording; the page paraphrases. Gibbs, not McClellan, wrote the report; the old page attributed everything to McClellan."
+    },
+    {
+      "id": 4,
+      "claim": "On September 20, 1853, Upper Yakama people led by Owhi hosted the Longmire-Byles wagon train at their gardens in the Wenas Valley and supplied produce; the train reached Fort Steilacoom on October 13, 1853; McClellan's survey party had camped there earlier that summer.",
+      "source": "HistoryLink.org essay 10719",
+      "url": "https://www.historylink.org/file/10719",
+      "tier": 3,
+      "evidence": "\"...a group of Upper Yakama Indians led by Owhi hosts the Longmire-Byles wagon train... Owhi supplies the pioneers with produce from his gardens as they prepare to cross the Cascade Mountains at Naches Pass... Earlier that summer, U.S. Army Captain George B. McClellan and his party of military surveyors also camped alongside the Yakamas in Wenas Valley... arrived at Fort Steilacoom on October 13, 1853.\"",
+      "conflicts": "Tier 3; the Longmire-Byles train is documented elsewhere but I did not read a primary account. The old page said the wagon train came 'inside a month' of the meeting; the report does not date the meeting."
+    },
+    {
+      "id": 5,
+      "claim": "The Treaty with the Yakama was concluded June 9, 1855, at Camp Stevens, Walla Walla Valley, by Isaac I. Stevens and the chiefs of fourteen tribes and bands, 'to be considered as one nation, under the name of Yakama,' with Kamaiakun as head chief.",
+      "source": "Treaty with the Yakama, 1855 (text from Kappler), HistoryLink.org",
+      "url": "https://www.historylink.org/file/8128",
+      "tier": 1,
+      "evidence": "\"Articles of agreement and convention made and concluded at the treaty-ground, Camp Stevens, Walla-Walla Valley, this ninth day of June, in the year one thousand eight hundred and fifty-five, by and between Isaac I. Stevens... who for the purposes of this treaty are to be considered as one nation, under the name of 'Yakama,' with Kamaiakun as its head chief.\"",
+      "conflicts": "The treaty text is reproduced by HistoryLink and CRITFC from Kappler. 'Fourteen' is from the treaty's list of bands, counted from the text as reproduced; not independently checked against the National Archives original."
+    },
+    {
+      "id": 6,
+      "claim": "Article 1: the tribes and bands ceded their right and title in the lands described; Article 4: the United States agreed to pay $200,000, in addition to goods distributed at signing: $60,000 the first year after ratification for removal to the reservation, farms, houses and supplies, and the remainder in annuities.",
+      "source": "Treaty with the Yakama, 1855 (HistoryLink text)",
+      "url": "https://www.historylink.org/file/8128",
+      "tier": 1,
+      "evidence": "Art. 1: \"The aforesaid confederated tribes and bands of Indians hereby cede, relinquish, and convey to the United States all their right, title, and interest in and to the lands and country occupied and claimed by them.\" Art. 4: \"...the sum of two hundred thousand dollars, in the following manner...\"",
+      "conflicts": "Sums are as the treaty promised; what was actually paid is not checked. The old page said nothing on payment."
+    },
+    {
+      "id": 7,
+      "claim": "The Yakama Nation says the lands ceded in the 1855 treaty 'included over 12 million acres'; the treaty was ratified March 8, 1859 by the U.S. Senate and proclaimed April 18, 1859; and one month after signing Stevens declared the ceded lands open to white settlement.",
+      "source": "Confederated Tribes and Bands of the Yakama Nation, About",
+      "url": "https://www.yakama.com/about/",
+      "tier": 2,
+      "evidence": "\"Lands ceded to the federal government during the 1855 Treaty signing included over 12 million acres of land.\" \"Although the Treaty was signed on June 9, 1855 it did not become valid until ratified March 8, 1859 by the U.S. Senate and proclaimed law by the President on April 18, 1859. And just one month after the treaty was signed Governor Stevens through northwest newspapers declared all ceded lands open and available for white settlement.\"",
+      "conflicts": "Acreage varies by source (I saw summaries giving 10 to 11.5 million but did not verify them); the page uses only the Nation's figure. The old page said eleven million. The Park Service says only that Stevens allowed settlement before ratification; the page says 'within a month' only in the record box as the Nation's claim."
+    },
+    {
+      "id": 8,
+      "claim": "Article 3: the right of taking fish 'at all usual and accustomed places, in common with the citizens of the Territory'; and 'if necessary for the public convenience, roads may be run through the said reservation.'",
+      "source": "Treaty with the Yakama, 1855 (HistoryLink text)",
+      "url": "https://www.historylink.org/file/8128",
+      "tier": 1,
+      "evidence": "\"ARTICLE 3. And provided, That, if necessary for the public convenience, roads may be run through the said reservation... as also the right of taking fish at all usual and accustomed places, in common with the citizens of the Territory, and of erecting temporary buildings for curing them.\"",
+      "conflicts": "The treaty says 'roads', not railroads; the page notes this and does not claim the treaty authorized or barred a railroad."
+    },
+    {
+      "id": 9,
+      "claim": "The National Park Service: Stevens and Palmer pressed the delegates by 'cajoling and threatening'; tribal leaders 'felt they had little choice'; interpreter Andrew Pambrun claimed Stevens told Kamiakin that if he did not accept the terms he would 'walk in blood knee deep'; Stevens allowed white settlement in ceded territory before ratification; the killing of Agent A. J. Bolon in September 1855 by Yakama warriors angry over the murder of a tribal family started the Yakama War, which lasted until 1858; Congress ratified in 1859.",
+      "source": "National Park Service, 'The Walla Walla Council of 1855'",
+      "url": "https://www.nps.gov/articles/000/walla-walla-council-1855.htm",
+      "tier": 2,
+      "evidence": "\"Stevens and Palmer undermined this unity by cajoling and threatening the delegates... Faced with these dire choices, Tribal leaders felt they had little choice but to agree to Stevens' terms.Interpreter Andrew Pambrun claimed Stevens also told Kamiakin 'if you do not accept the terms offered... you will walk in blood knee deep.'\" \"Stevens added to Native grievances by allowing White settlement in ceded territory before the treaties were ratified by Congress and resulting skirmishes with miners only escalated tensions. The death of Indian Agent A. J. Bolon in September 1855 at the hands of Yakama warriors angry over the murder of a Tribal family started the Yakama War, a period of hostility lasting until 1858.\" \"In 1859, Congress finally ratified the Walla Walla Conference treaties.\"",
+      "conflicts": "The Pambrun quotation is one interpreter's claim, which NPS reports as a claim; the page labels them as his. The old page said the Yakama War opened 'that October'; NPS and others give Bolon's death in September 1855."
+    },
+    {
+      "id": 10,
+      "claim": "Yakima City was named for the Yakama people, formally incorporated under territorial law in 1883, and by 1884 was the county seat with about 500 inhabitants, three churches, a bank, hotels, stores and fine homes; a wagon train led by Dr. L. H. Goodwin stopped near Union Gap in 1865.",
+      "source": "HistoryLink.org essays 5237 and 10334",
+      "url": "https://historylink.org/file/10334 ; https://www.historylink.org/file/5237",
+      "tier": 3,
+      "evidence": "\"In 1865 a wagon train on its way to Puget Sound stopped by the Yakima River near where Ahtanum Ridge and Rattlesnake Ridge are separated by a small valley called Union Gap. There the settlers, led by Dr. L. H. Goodwin, decided to stay. In 1869 or 1870 what was then only a small village was given the name 'Yakima City.'... formally incorporated under territorial law in 1883.\" HL 5237: \"...a thriving county seat with around 500 inhabitants... three churches, a bank, hotels, stores and fine homes.\"",
+      "conflicts": "HL 5237 says the community was 'established in 1861'; HL 10334 says 1865 for the wagon train and 1869 or 1870 for the name; the page does not use 1861. HistoryLink 9187 says it became county seat in 1870."
+    },
+    {
+      "id": 11,
+      "claim": "The Northern Pacific's Cascade Branch reached the vicinity of Yakima City on December 17, 1884; the company announced trains would not stop there but at a depot at a new townsite it had platted, and over the next two months extended the tracks to it.",
+      "source": "HistoryLink.org essay 5237",
+      "url": "https://www.historylink.org/File/5237",
+      "tier": 3,
+      "evidence": "\"On December 17, 1884, the tracks of the Northern Pacific Railway's Cascade Branch reach the vicinity of Yakima City... the company has just announced that its trains will not stop in the city. Instead, the Northern Pacific builds a depot at a new townsite it has platted... over the next two months the tracks were extended to the new townsite, called North Yakima.\"",
+      "conflicts": "HistoryLink 5237 says the new site was 'almost five miles' away and does not say whose land it was; the Supreme Court record (four miles, 'on its own unimproved land,' as the Territory alleged) and HistoryLink 10334 and the Millennium Plaza page say four miles. The page attributes each figure and uses four. The route 'from Pasco junction up the valley of the Yakima river... towards Puget sound' is from the court's statement and HistoryLink 5237. The old page's 'free building lots by May 1' and 'six barrels of whiskey' are not found in any source read; cut. The reasons the old page gave for the choice (swampy site) were not found in a primary source; cut. HistoryLink says residents 'do not celebrate'; the old page said they did."
+    },
+    {
+      "id": 12,
+      "claim": "The petition filed February 20, 1885 alleged the railroad was building its station and stopping its trains at North Yakima, four miles further north, laid out on its own unimproved land, and was 'ruining Yakima city for the purpose of enhancing the value of its own town-site.'",
+      "source": "Northern Pacific R. Co. v. Washington ex rel. Dustin, 142 U.S. 492 (1892)",
+      "url": "https://www.law.cornell.edu/supremecourt/text/142/492",
+      "tier": 1,
+      "evidence": "\"...filed in the district court of the fourth judicial district of the territory on February 20, 1885, for a mandamus to compel the Northern Pacific Railroad Company to erect and maintain a station at Yakima city... but was building a freight and passenger station and stopping its trains at the rival town of North Yakima, four miles further north, which it had laid out on its own unimproved land, and was ruining Yakima city for the purpose of enhancing the value of its own town-site.\"",
+      "conflicts": "The ruling's statement of the petition is the Territory's allegation, not a finding. The petition was in the name of the Territory at the relation of the prosecuting attorney for Yakima and four other counties."
+    },
+    {
+      "id": 13,
+      "claim": "The railroad's answer denied it laid out North Yakima to injure others, said there was not business enough for more than one station, and alleged two-thirds of Yakima City's people had moved with their buildings to North Yakima.",
+      "source": "142 U.S. 492 (1892), statement of the case",
+      "url": "https://www.law.cornell.edu/supremecourt/text/142/492",
+      "tier": 1,
+      "evidence": "\"...admitted that Yakima city heretofore had 500 inhabitants, but alleged that since the construction of the defendant's railroad two-thirds of them had removed with their houses and other buildings to North Yakima... denied that it had laid out the town of North Yakima for the purpose of enhancing the value of its own property... and alleged that there was not business enough to warrant more than one station on this part of its road.\"",
+      "conflicts": "The two-thirds figure is the railroad's allegation in its answer (filed June 1, 1885)."
+    },
+    {
+      "id": 14,
+      "claim": "Through the winter and spring of 1884-85, more than 100 buildings were moved on trucks and rollers to North Yakima; the Northern Pacific offered owners as many lots in the new town as in the old and offered to pay the cost of moving buildings; hotels and a bank reportedly stayed open.",
+      "source": "HistoryLink.org essay 5237",
+      "url": "https://www.historylink.org/File/5237",
+      "tier": 3,
+      "evidence": "\"The Northern Pacific hastened this process by offering to give landowners as many lots in the new town as they had in the old one, and even to pay the cost of moving buildings. Through the winter and spring of 1884-1885, more than 100 buildings were moved on trucks and rollers... Reportedly, establishments including hotels and a bank remained open for business along the way while being moved.\"",
+      "conflicts": "Tier 3 and 'reportedly'; the page keeps the hedge. HL 10334 says 'at least 100 buildings... dragged by horses'. The old page's name 'Guilland House' and 'three straight weeks' are not found; cut."
+    },
+    {
+      "id": 15,
+      "claim": "The Weekly Signal office at old Yakima was destroyed by a dynamite charge on the night of April 20-21, 1885; it had been raised on jackscrews for removal to North Yakima; the wire presumed it was done to deter others from moving buildings.",
+      "source": "The Salt Lake Herald, April 22, 1885, p. 1",
+      "url": "https://www.loc.gov/resource/sn85058130/1885-04-22/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"NORTH YAKIMA, W. T., April 21. Last night the office of the Weekly Signal at the town of Old Yakima, four miles from here, was destroyed by a charge of dynamite placed under it. It was raised on jackscrews ready for removal to this place today. It is presumed that the act was committed to deter others from moving buildings from the old to the new town.\"",
+      "conflicts": "The Livingston Enterprise, April 25, 1885 p. 1, dates it 'Monday night' (April 20). The old page said the editor was punished for 'abandoning the fight'; not found; cut. Who set the charge is not known; the page says so."
+    },
+    {
+      "id": 16,
+      "claim": "The special verdict returned October 17, 1885 found that Yakima City had 500 inhabitants and $250,000 annual business in early 1885, and on October 17, 1885 a population of 150, 70 schoolchildren, 2 hotels, a flour mill, 13 stores and 27 dwelling houses.",
+      "source": "142 U.S. 492 (1892), statement of the case",
+      "url": "https://www.law.cornell.edu/supremecourt/text/142/492",
+      "tier": 1,
+      "evidence": "\"...the special verdict, which was returned October 17, 1885, in answer to 46 questions... the amount of business done at Yakima city annually was $250,000, its population was 500... On October 17, 1885, Yakima city was the largest town and the most important business center in the county, except the town of North Yakima; the population of Yakima city was 150; there were 70 children attending school there; and it had 2 hotels, a flour-mill, 13 stores and places of business, 27 dwelling houses.\"",
+      "conflicts": "Corrects the old page's 'by 1892... fallen to 150.'"
+    },
+    {
+      "id": 17,
+      "claim": "On April 23, 1886 the district court (then sitting at North Yakima, to which the county seat had been moved by territorial statute of January 9, 1886) ordered a peremptory mandamus; the territorial supreme court affirmed (3 Wash. T. 303).",
+      "source": "142 U.S. 492 (1892), statement of the case",
+      "url": "https://www.law.cornell.edu/supremecourt/text/142/492",
+      "tier": 1,
+      "evidence": "\"...on April 23, 1886, the district court ordered a peremptory mandamus to issue... the district court... at the time of rendering judgment was held at North Yakima, to which to county-seat and the court-house had been removed pursuant to the statute of the territory of January 9, 1886... On appeal to the supreme court of the territory, the judgment of the district court was affirmed. 3 Wash. T. 303.\"",
+      "conflicts": null
+    },
+    {
+      "id": 18,
+      "claim": "The United States Supreme Court decided on January 4, 1892, in an opinion by Justice Gray, that a mandamus can issue only where there is a specific legal duty; the charter gave the company large discretionary powers; judgment reversed; Justice Brewer wrote a dissent in which Field and Harlan concurred, describing a railroad that, 'for private interests, builds up a new place at the expense of the old.'",
+      "source": "142 U.S. 492 (1892)",
+      "url": "https://www.law.cornell.edu/supremecourt/text/142/492",
+      "tier": 1,
+      "evidence": "\"January 4, 1892... 13 Pac. Rep. 604, reversed... Mr. Justice GRAY... delivered the opinion of the court. A writ of mandamus to compel a railroad corporation to do a particular act in constructing its road or buildings, or in running its trains, can be issued only when there is a specific legal duty on its part to do that act... They cannot be construed as imposing any specific duty, or as controlling the discretion in these respects of a corporation intrusted with such large discretionary powers... Mr. Justices BREWER, FIELD, and HARLAN, dissenting.\" Brewer, J.: \"I dissent from the opinion and judgment in this case... it locates its depot on the site of a 'paper' town, the title to which it holds, contiguous to this established county-seat; stops only at the one, and refuses to stop at the other; and thus, for private interests, builds up a new place at the expense of the old.\" \"Mr. Justice FIELD and Mr. Justice HARLAN concur with me in this dissent.\"",
+      "conflicts": "The old page said 'Justice Harlan wrote the dissent'; the opinion text (Cornell) prints a written dissent by Justice Brewer, with Field and Harlan concurring in it. The majority's holding was that the charter conferred discretion, not that 'Congress never required a depot.' Contradicts the old page."
+    },
+    {
+      "id": 19,
+      "claim": "The Northern Pacific concluded an agreement on January 13, 1885 with the confederated tribes on the Yakima reservation granting a right of way across it; in early February 1885 a Helena paper reported the company had 'concluded a treaty for the passage of the Cascade division through the Yakima Indian country.'",
+      "source": "S. Exec. Doc. 21, 49th Cong., 1st Sess. (University of Oklahoma Serial Set record); Helena Weekly Herald, Feb. 5, 1885, p. 7",
+      "url": "https://digitalcommons.law.ou.edu/indianserialset/3809",
+      "tier": 1,
+      "evidence": "OU record: \"Agreement with Certain Indians. Dated 13 Jan. 1885 with confederated tribes on the Yakima reservation, Washington; right of way granted the Northern Pacific Railroad.\" Helena Weekly Herald, Feb. 5, 1885: \"The Northern Pacific has concluded a treaty for the passage of the Cascade division through the Yakima Indian country.\" (OCR cleaned.)",
+      "conflicts": "The agreement's text was not read. The OU entry is Johnson's annotation of the document; the Serial Set volume itself is not linked."
+    },
+    {
+      "id": 20,
+      "claim": "In December 1885 President Cleveland sent Congress a communication from the Secretary of the Interior with a draft bill 'to accept and ratify an agreement made with the confederated tribes and bands of Indians occupying the Yakima Reservation... for the right of way of the Northern Pacific Railroad across said reservation.'",
+      "source": "Grover Cleveland, Special Message, Dec. 1885 (American Presidency Project)",
+      "url": "https://www.presidency.ucsb.edu/documents/special-message-817",
+      "tier": 1,
+      "evidence": "\"I transmit herewith a communication of the 15th instant from the Secretary of the Interior, submitting, with accompanying papers, a draft of a bill to accept and ratify an agreement made with the confederated tribes and bands of Indians occupying the Yakima Reservation, in Washington Territory, for the right of way of the Northern Pacific Railroad across said reservation, etc.\"",
+      "conflicts": "Serial Set record dates the document December 21, 1885. A search summary of a Commissioner of Indian Affairs report points to ratification by the act of March 3, 1893 (27 Stat. 631); I could not open the statute and the page says only that I could not confirm whether Congress passed it."
+    },
+    {
+      "id": 21,
+      "claim": "In 1917 the state legislature changed the name of Yakima City to Union Gap and shortened 'North Yakima' to Yakima, effective January 1, 1918.",
+      "source": "HistoryLink.org essay 5237",
+      "url": "https://www.historylink.org/File/5237",
+      "tier": 3,
+      "evidence": "\"In 1917, the state legislature changed the name of Yakima City to Union Gap, and shortened 'North Yakima' to Yakima (the latter change did not take effect until January 1, 1918).\"",
+      "conflicts": null
+    },
+    {
+      "id": 22,
+      "claim": "Union Gap was a city of more than 6,000 people by 2013; the Yakama Reservation takes up more than 62 percent of the land in Yakima County.",
+      "source": "HistoryLink.org essay 10334",
+      "url": "https://historylink.org/file/10334",
+      "tier": 3,
+      "evidence": "\"By 2013 Union Gap was a city of more than 6,000 people\"; \"the huge Yakama Reservation (which takes up more than 62 percent of all the land in Yakima County).\"",
+      "conflicts": "Tier 3 and a 2013 figure; the page says 'by 2013'."
+    },
+    {
+      "id": 23,
+      "claim": "The City of Yakima's Millennium Plaza railroad page says railroad officials bypassed the existing community, present-day Union Gap, and sited a depot four miles north; owners loaded buildings onto rollers; and spikes donated by the Burlington Northern are displayed.",
+      "source": "City of Yakima, Millennium Plaza: Railroad",
+      "url": "https://yakimawa.gov/visit/millennium-plaza/railroad",
+      "tier": 2,
+      "evidence": "\"...railroad officials bypassed the only existing community, present-day Union Gap, and sited a depot four miles north in the open sagebrush. Owners of existing businesses... loaded their buildings onto rollers and hauled them to the new town site... Railroad spikes donated by the Burlington Northern Railroad.\"",
+      "conflicts": null
+    },
+    {
+      "id": 24,
+      "claim": "Article 2 of the treaty set aside a reservation for the confederated tribes.",
+      "source": "Treaty with the Yakama, 1855 (HistoryLink text)",
+      "url": "https://www.historylink.org/file/8128",
+      "tier": 1,
+      "evidence": "\"ARTICLE 2. There is, however, reserved, from the lands above ceded for the use and occupation of the aforesaid confederated tribes and bands of Indians, the tract of land included within the following boundaries, to wit: Commencing on the Yakama River, at the mouth of the Attah-nam River...\"",
+      "conflicts": "The page says only 'kept a reservation'. The treaty's settler-entry clause ('Guaranteeing, however, the right to all citizens of the United States to enter upon and occupy as settlers any lands not actually occupied and cultivated by said Indians') sits in the same article."
+    },
+    {
+      "id": 25,
+      "claim": "The Cascade Branch ran from Pasco junction up the valley of the Yakima River toward Puget Sound.",
+      "source": "142 U.S. 492 (1892), statement of the case",
+      "url": "https://www.law.cornell.edu/supremecourt/text/142/492",
+      "tier": 1,
+      "evidence": "\"...a station at Yakima city, on the Cascade branch of its railroad, extending from Pasco junction, on the Columbia river, up the valley of the Yakima river, and through the county of Yakima, towards Puget sound.\"",
+      "conflicts": null
+    },
+    {
+      "id": 26,
+      "claim": "The 1853 McClellan survey was a railroad survey: the report is titled 'Reports of Explorations and Surveys for a Railroad from the Mississippi River to the Pacific Ocean,' and HistoryLink says McClellan's party surveyed the Wenas area for a possible railroad route through the Cascades.",
+      "source": "HistoryLink.org essay 10719; Pacific Railroad Reports vol. 1 (title)",
+      "url": "https://www.historylink.org/file/10719",
+      "tier": 3,
+      "evidence": "\"...U.S. Army Captain George B. McClellan (1826-1885) and his party of military surveyors also camped alongside the Yakamas in Wenas Valley. They surveyed the area for a possible railroad route through the Cascades and were supposed to aid in improving the trail through Naches Pass to accommodate wagon trains.\"",
+      "conflicts": null
+    },
+    {
+      "id": 27,
+      "claim": "The Northern Pacific Railroad received its federal charter in 1864, so the company did not exist in 1853.",
+      "source": "HistoryLink.org essay 1686 (Seattle and Tacoma, July 1873)",
+      "url": "https://www.historylink.org/File/1686",
+      "tier": 3,
+      "evidence": "\"In 1864 the Northern Pacific received a charter to build a line from Lake Superior in the Midwest to some point on the Puget Sound.\"",
+      "conflicts": "Tier 3; the charter act is 13 Stat. 365 (July 2, 1864), not opened here. Matches ledger/city-of-destiny-vs-emerald-city.json."
+    }
+  ],
+  "leads_not_used": [
+    {
+      "item": "'No one means to settle this ground' as McClellan's words.",
+      "status": "Not in the Gibbs report; contradicted. Cut."
+    },
+    {
+      "item": "'Spring Hill' as Yakima City's first name.",
+      "status": "No source found. Cut."
+    },
+    {
+      "item": "Six barrels of whiskey on December 17, 1884; free lots 'by May 1'; town offered half its vacant land; reason given of a swampy site.",
+      "status": "No source found for any. HistoryLink says residents did not celebrate. Cut."
+    },
+    {
+      "item": "Two girls who greased the rails; the Guilland House hotel on the road for three weeks.",
+      "status": "No source found. Cut."
+    },
+    {
+      "item": "Yakima Herald-Republic 'It Happened Here' column on the depot.",
+      "status": "Old source; the column was not re-read this pass. A lead."
+    },
+    {
+      "item": "1893 act ratifying the January 13, 1885 right-of-way agreement (27 Stat. 631).",
+      "status": "From a search summary only; the statute was unreachable. Unverified and not used in the page or record box."
+    },
+    {
+      "item": "Text of the 1885 agreement itself and the tribes' side of it.",
+      "status": "Not read; the Serial Set document (12 pages) would settle what the tribes were paid and who signed."
+    },
+    {
+      "item": "Pambrun's 'walk in blood knee deep' and Kamiakin's rage at signing.",
+      "status": "Reported by NPS from Pambrun's account; used with attribution."
+    },
+    {
+      "item": "Pambrun's report that Kamiakin signed in a rage, biting his lips until they bled.",
+      "status": "In the NPS article, reported from Pambrun; not used in the page."
+    },
+    {
+      "item": "Photographs of Yakima City buildings on rollers (Yakima Valley Museum, Yakima Memory Collection).",
+      "status": "HistoryLink credits one photograph of Yakima City's main street in 1884 to Partridge, Yakima Valley Museum. Rights unchecked; none used."
+    }
+  ],
+  "period_photos": [
+    {
+      "item": "Yakima Valley Museum photographs of buildings being moved, 1884-85.",
+      "status": "Not retrieved or licensed. The hero image is a diorama illustration, not a period photograph."
+    }
+  ],
+  "verification": {
+    "checker": "independent subagent (separate from the writer); opened every claim's source",
+    "rounds": [
+      {
+        "round": 1,
+        "date": "2026-12-15",
+        "result": "FAIL",
+        "fails": [
+          "Cut or rewrite 'the same company was on the other side of the table each time the ground changed hands' and the 1853/1855 timeline framing: the NP was not a party to the 1853 talk or the 1855 treaty.",
+          "Fix 'no written dissent': Cornell prints Brewer's written dissent (Field and Harlan concurring). Correct prose, record box, and the ledger claim 18 conflicts note.",
+          "Re-attribute the 'four miles' figure in the depot paragraph (HistoryLink 5237 says almost five miles and does not say 'own land'; the court says four).",
+          "Change 'That same September' (prose and record box) to 'later that year': the meeting date is unknown and McClellan was at Wenas 'earlier that summer'.",
+          "Fix the reversed cattle trade ('trade fat cattle for tired ones').",
+          "Cut or ledger 'still litigated in this century' and 'A railroad needed its own paperwork'.",
+          "Respect/accuracy: remove the 'point of a freight schedule' equivalence; add the NPS context for Bolon and that the leaders 'felt they had little choice'.",
+          "Retitle/redo h1 ('Broken Treaties', 'the Railroad Came for Yakama Land') to what the body shows; rewrite the meta description (its 'same year' hangs on the Supreme Court sentence, which was 1892).",
+          "Replace the current dek and revise the proposed dek (see meta_and_dek).",
+          "Clean the stale record-box lines (Kamiakin's rage; unledgered 1893 act).",
+          "Soften 'paid the cost of moving' to 'offered to pay' (claim 14 and prose)."
+        ]
+      },
+      {
+        "round": 2,
+        "date": "2026-12-16",
+        "result": "FAIL",
+        "fails": [
+          "Add a ledger claim (HistoryLink 1686: NP charter 1864) for 'a company that did not exist in 1853' and add the source to the sources list.",
+          "Soften 'the Supreme Court said the company could do it' to what the opinion held.",
+          "Apply the replacement h1/title, meta (already fine), and dek in stories.json; the old h1 and dek are still in the files.",
+          "Add HL 5237 to claim 10's url field; change 'head chief' to 'Kamiakin' in the 1853 section (minor)."
+        ]
+      },
+      {
+        "round": "2-fix",
+        "date": "2026-12-16",
+        "result": "fixed by lead, not re-checked",
+        "fails": [
+          "added claim 27 (NP charter 1864, HistoryLink 1686), claim 10 now lists HistoryLink 5237, 'Supreme Court said the company could do it' reworded to the holding, 'head chief' changed to Kamiakin"
+        ]
+      }
+    ],
+    "headline": "2026-12-16: Kevin approved the new h1/title: 'Yakama Land, Yakima City, and the Depot Four Miles North'."
+  }
+}

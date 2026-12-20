@@ -8,7 +8,7 @@
   },
   "fps": 24,
   "end_card_seconds": 12,
-  "sources_text": "Well, that's about it for this week's rail tale. Today's sources include... Railroads into Central Oregon, from the Oregon History Project. The Deschutes Railroad War, from Bend Magazine. And the Oregon Encyclopedia's story of James J. Hill.",
+  "sources_text": "Well, that's about it for this week's rail tale. Today's sources include... The Bend Bulletin and other Oregon newspapers of 1909, from the University of Oregon and the Library of Congress. The National Register history of the Des Chutes Railroad's section house at Maupin. And Railroads into Central Oregon, from the Oregon History Project.",
   "credits": [
     "Portraits of James J. Hill, E.H. Harriman, John F. Stevens and Robert S. Lovett: Wikimedia Commons, public domain",
     "Deschutes canyon postcards and Crooked River Bridge photographs, 1910s: Gerald W. Williams Collection, OSU Special Collections & Archives, via Wikimedia Commons, no known restrictions",
@@ -130,7 +130,7 @@
       "at": "Between those two empires lay",
       "title": "THE DESCHUTES CANYON · 1909",
       "west": {
-        "at": "They decided to build those tracks",
+        "at": "They decided to build anyway",
         "name": "James J. Hill",
         "role": "west bank",
         "dur": 4
@@ -144,7 +144,7 @@
     },
     {
       "type": "photo",
-      "at": "What followed became known as",
+      "at": "What followed has come to be called",
       "src": "twin-tunnel.jpg",
       "credit": "Twin Tunnel, Saddle Point on the Deschutes River · OSU Gerald W. Williams Collection",
       "kb": [
@@ -170,7 +170,7 @@
     },
     {
       "type": "photo",
-      "at": "Harriman had seen this coming.",
+      "at": "Harriman got there first on paper.",
       "src": "harriman.jpg",
       "credit": "Edward H. Harriman, c. 1907",
       "kb": [
@@ -189,14 +189,14 @@
     {
       "type": "lower",
       "layer": "over",
-      "at": "He incorporated the Des Chutes Railroad",
-      "until": "the eastern bank",
+      "at": "His lawyers chartered the Des Chutes Railroad",
+      "until": "to build up the same gorge.",
       "name": "Des Chutes Railroad",
-      "role": "Harriman's line, incorporated 1906 · east bank"
+      "role": "Harriman's line, chartered February 2, 1906 · east bank"
     },
     {
       "type": "photo",
-      "at": "Hill responded by chartering",
+      "at": "Then, in 1909, Hill quietly bought it",
       "src": "stevens.jpg",
       "credit": "John F. Stevens",
       "kb": [
@@ -215,14 +215,26 @@
     {
       "type": "lower",
       "layer": "over",
-      "at": "assigning his best engineer",
-      "until": "the western bank.",
+      "at": "handed it to John F. Stevens",
+      "until": "best railroad engineer in America.",
       "name": "John F. Stevens",
-      "role": "Chief engineer, Hill's Oregon Trunk Railway · west bank"
+      "role": "Chief engineer, Hill's Oregon Trunk · west bank"
+    },
+    {
+      "type": "stamp",
+      "layer": "over",
+      "at": "calling himself",
+      "until": "and buying up strips",
+      "text": "“JOHN F. SAMPSON”",
+      "pos": [
+        55,
+        36
+      ],
+      "rot": -6
     },
     {
       "type": "photo",
-      "at": "By the summer of 1909, construction",
+      "at": "By then Harriman's contractors",
       "src": "maupin-curve.jpg",
       "credit": "Near Maupin: the Oregon Trunk on one bank, the O.W.R.&N. on the other · OSU Gerald W. Williams Collection",
       "kb": [
@@ -239,24 +251,48 @@
       ]
     },
     {
-      "type": "stat",
+      "type": "lower",
       "layer": "over",
-      "at": "nearly 2,000 workers",
-      "until": "separated by the river",
-      "big": "2,000",
-      "small": "workers in the canyon by October 1909"
+      "at": "the Twohy Brothers of Spokane",
+      "until": "on the west bank.",
+      "name": "Twohy Brothers vs. Porter Brothers",
+      "role": "Harriman's contractors vs. Hill's contractors"
+    },
+    {
+      "type": "photo",
+      "at": "One local historian dated",
+      "src": "deschutes-river.jpg",
+      "credit": "The Deschutes River, Oregon · OSU Gerald W. Williams Collection",
+      "kb": [
+        [
+          1.0,
+          40,
+          60
+        ],
+        [
+          1.1,
+          45,
+          65
+        ]
+      ]
+    },
+    {
+      "type": "quote",
+      "at": "Harriman and Hill (supposedly Hill)",
+      "src": "maupin-curve.jpg",
+      "text": "Harriman and Hill (supposedly Hill) are engaged in a battle royal in the Deschutes canyon, each struggling to gain an advantageous footing over the other."
     },
     {
       "type": "lower",
       "layer": "over",
-      "at": "a Prineville newspaper",
-      "until": "of the Deschutes.",
-      "name": "“The Titanic Struggle for Possession of the Deschutes”",
-      "role": "A Prineville newspaper, 1909"
+      "at": "Harriman and Hill (supposedly Hill)",
+      "until": "over the other.",
+      "name": "The Bend Bulletin",
+      "role": "August 4, 1909"
     },
     {
       "type": "photo",
-      "at": "The canyon, which was already difficult enough",
+      "at": "The armies were real.",
       "src": "walking-plank.jpg",
       "credit": "“Walking the plank, 348 feet up in the air,” Oregon Trunk construction, 1911 · OSU Gerald W. Williams Collection",
       "kb": [
@@ -273,16 +309,24 @@
       ]
     },
     {
+      "type": "stat",
+      "layer": "over",
+      "at": "about 3,000 men",
+      "until": "They were Austrians",
+      "big": "3,000",
+      "small": "Twohy men on the Harriman line, October 1909"
+    },
+    {
       "type": "chapter",
       "min": 4,
-      "at": "Sharpshooters, Moonshine, and a Sheriff",
+      "at": "Locked Gates and an Outnumbered Sheriff",
       "num": "II",
-      "title": "Sharpshooters, Moonshine, and a Sheriff Without a Horse",
+      "title": "Locked Gates and an Outnumbered Sheriff",
       "src": "twin-tunnel.jpg"
     },
     {
       "type": "photo",
-      "at": "The violence wasn't dramatic",
+      "at": "Those wagon roads were where",
       "src": "below-madras.jpg",
       "credit": "The Deschutes, 12 miles below Madras, Oregon · OSU Gerald W. Williams Collection",
       "kb": [
@@ -301,42 +345,30 @@
     {
       "type": "stamp",
       "layer": "over",
-      "at": "shovels,",
-      "until": "Men stationed themselves",
-      "text": "SHOVELS",
+      "at": "They locked the gate",
+      "until": "Harriman's lawyers got",
+      "text": "GATE LOCKED",
       "pos": [
-        28,
-        30
+        60,
+        36
       ],
       "rot": -8
     },
     {
       "type": "stamp",
       "layer": "over",
-      "at": "crowbars,",
-      "until": "Men stationed themselves",
-      "text": "CROWBARS",
+      "at": "Harriman's lawyers got an injunction",
+      "until": "The Twohys sent",
+      "text": "INJUNCTION",
       "pos": [
-        70,
-        40
+        38,
+        58
       ],
       "rot": 6
     },
     {
-      "type": "stamp",
-      "layer": "over",
-      "at": "pick handles.",
-      "until": "Men stationed themselves",
-      "text": "PICK HANDLES",
-      "pos": [
-        42,
-        60
-      ],
-      "rot": -4
-    },
-    {
       "type": "photo",
-      "at": "Men stationed themselves on ledges",
+      "at": "The Twohys sent their wagons.",
       "src": "owrn-tunnel.jpg",
       "credit": "Deschutes River Canyon above Tunnel No. 2, on the O.W.R.&N. line · postcard · OSU Gerald W. Williams Collection",
       "kb": [
@@ -353,20 +385,44 @@
       ]
     },
     {
-      "type": "stamp",
-      "layer": "over",
-      "at": "got sabotaged in the dark",
-      "until": "After dark, fueled",
-      "text": "SABOTAGE",
-      "pos": [
-        62,
-        36
-      ],
-      "rot": -10
+      "type": "quote",
+      "at": "The sheriff and his deputy were there",
+      "src": "below-madras.jpg",
+      "text": "The sheriff and his deputy were there, but could do nothing against such odds."
     },
     {
       "type": "photo",
-      "at": "After dark, fueled by moonshine",
+      "at": "Harriman's side played the same game.",
+      "src": "deschutes-river.jpg",
+      "credit": "The Deschutes River, Oregon · OSU Gerald W. Williams Collection",
+      "kb": [
+        [
+          1.1,
+          55,
+          55
+        ],
+        [
+          1.0,
+          50,
+          50
+        ]
+      ]
+    },
+    {
+      "type": "stamp",
+      "layer": "over",
+      "at": "offered $3,500",
+      "until": "posted armed guards",
+      "text": "$3,500",
+      "pos": [
+        50,
+        40
+      ],
+      "rot": -5
+    },
+    {
+      "type": "photo",
+      "at": "Beyond that, the stories get harder",
       "src": "canyon-d.jpg",
       "credit": "The Deschutes River canyon · Bureau of Land Management",
       "kb": [
@@ -385,128 +441,32 @@
     {
       "type": "stamp",
       "layer": "over",
-      "at": "black powder supplies",
-      "until": "Potshots echoed",
-      "text": "BLACK POWDER",
+      "at": "Shots were reported.",
+      "until": "The more you read",
+      "text": "LEGEND?",
       "pos": [
-        35,
-        40
-      ],
-      "rot": 7
-    },
-    {
-      "type": "quote",
-      "at": "By October 1909, the Deschutes Canyon had become",
-      "src": "maupin-curve.jpg",
-      "text": "By October 1909, the Deschutes Canyon had become the most deliberately dangerous construction site in America: 2,000 men working in a place barely wide enough for two railroads, separated by a river and consumed by a rivalry that neither railroad company officially acknowledged and neither work crew could ignore."
-    },
-    {
-      "type": "photo",
-      "at": "The moment that came closest to open warfare",
-      "src": "stevens.jpg",
-      "credit": "John F. Stevens",
-      "kb": [
-        [
-          1.0,
-          50,
-          40
-        ],
-        [
-          1.06,
-          50,
-          30
-        ]
-      ]
-    },
-    {
-      "type": "photo",
-      "at": "Stevens purchased the property",
-      "src": "deschutes-river.jpg",
-      "credit": "The Deschutes River, Oregon · OSU Gerald W. Williams Collection",
-      "kb": [
-        [
-          1.0,
-          40,
-          60
-        ],
-        [
-          1.1,
-          45,
-          65
-        ]
-      ]
-    },
-    {
-      "type": "stamp",
-      "layer": "over",
-      "at": "No Trespassing",
-      "until": "When Harriman's crews",
-      "text": "NO TRESPASSING",
-      "pos": [
-        50,
-        38
-      ],
-      "rot": -6
-    },
-    {
-      "type": "photo",
-      "at": "When Harriman's crews tried to access",
-      "src": "harriman.jpg",
-      "credit": "Edward H. Harriman, c. 1907",
-      "kb": [
-        [
-          1.0,
-          50,
-          45
-        ],
-        [
-          1.07,
-          55,
-          35
-        ]
-      ]
-    },
-    {
-      "type": "photo",
-      "at": "The confrontation that followed",
-      "src": "below-madras.jpg",
-      "credit": "The Deschutes, 12 miles below Madras, Oregon · OSU Gerald W. Williams Collection",
-      "kb": [
-        [
-          1.1,
-          60,
-          50
-        ],
-        [
-          1.0,
-          50,
-          50
-        ]
-      ]
-    },
-    {
-      "type": "lower",
-      "layer": "over",
-      "at": "a fistfight between the Porter Brothers",
-      "until": "Harriman's contractors",
-      "name": "Porter Brothers vs. Twohy Brothers",
-      "role": "Hill's contractors vs. Harriman's contractors"
-    },
-    {
-      "type": "stamp",
-      "layer": "over",
-      "at": "his horses bolting",
-      "until": "The state of Oregon",
-      "text": "SHERIFF: ON FOOT",
-      "pos": [
-        56,
+        58,
         34
       ],
       "rot": 8
     },
     {
+      "type": "lower",
+      "layer": "over",
+      "at": "The historian Carlos Schwantes",
+      "until": "more ink than blood",
+      "name": "Carlos Schwantes",
+      "role": "Historian of the Pacific Northwest"
+    },
+    {
+      "type": "quote",
+      "at": "more ink than blood was spilled",
+      "src": "maupin-curve.jpg",
+      "text": "more ink than blood was spilled."
+    },
+    {
       "type": "photo",
-      "at": "leaving the lawman standing",
+      "at": "What is certain is the courtroom",
       "src": "twin-tunnel.jpg",
       "credit": "Twin Tunnel, Saddle Point on the Deschutes River · OSU Gerald W. Williams Collection",
       "kb": [
@@ -525,14 +485,14 @@
     {
       "type": "stamp",
       "layer": "over",
-      "at": "evicted from its own canyon",
-      "until": "two railroad companies.",
-      "text": "EVICTED",
+      "at": "What is certain is the courtroom",
+      "until": "E.H. Harriman died",
+      "text": "IN THE COURTS",
       "pos": [
-        40,
+        50,
         50
       ],
-      "rot": -9
+      "rot": -4
     },
     {
       "type": "chapter",
@@ -544,15 +504,15 @@
     },
     {
       "type": "datecard",
-      "at": "E.H. Harriman died on September 9, 1909.",
+      "at": "E.H. Harriman died at his home",
       "src": "owrn-tunnel.jpg",
-      "eyebrow": "Union Pacific · Southern Pacific",
+      "eyebrow": "Arden, New York",
       "date": "September 9, 1909",
-      "line": "E.H. Harriman dies at sixty-one, the canyon still unfinished."
+      "line": "E.H. Harriman dies, weeks into the canyon fight."
     },
     {
       "type": "photo",
-      "at": "Robert S. Lovett, who inherited",
+      "at": "Robert S. Lovett, a former judge",
       "src": "lovett.jpg",
       "credit": "Robert S. Lovett, 1909",
       "kb": [
@@ -571,10 +531,10 @@
     {
       "type": "lower",
       "layer": "over",
-      "at": "Robert S. Lovett, who inherited",
-      "until": "rather than a warrior.",
+      "at": "Robert S. Lovett, a former judge",
+      "until": "where Harriman had not.",
       "name": "Robert S. Lovett",
-      "role": "Took over Harriman's railroads, 1909"
+      "role": "Took over the Harriman lines, 1909"
     },
     {
       "type": "canyon",
@@ -612,7 +572,7 @@
       ],
       "split": [
         {
-          "at": "Hill's Oregon Trunk would operate",
+          "at": "from North Junction to South Junction",
           "from": 0.06,
           "to": 0.184,
           "who": "west",
@@ -620,7 +580,7 @@
           "label": "Oregon Trunk (Hill)"
         },
         {
-          "at": "from Metolius to Bend",
+          "at": "and from Metolius to Bend",
           "from": 0.471,
           "to": 0.98,
           "who": "west",
@@ -628,7 +588,7 @@
           "label": "Oregon Trunk (Hill)"
         },
         {
-          "at": "Harriman's Des Chutes Railroad would operate",
+          "at": "and both would use 24 miles",
           "from": 0.184,
           "to": 0.471,
           "who": "east",
@@ -639,7 +599,7 @@
     },
     {
       "type": "photo",
-      "at": "The canyon they had nearly torn apart",
+      "at": "The canyon they had nearly come to blows over",
       "src": "first-train-bridge.jpg",
       "credit": "First train to cross the Crooked River Bridge, Oregon Trunk, 1911 · OSU Gerald W. Williams Collection",
       "kb": [
@@ -657,15 +617,15 @@
     },
     {
       "type": "datecard",
-      "at": "On November 1, 1911, passenger service",
+      "at": "Passenger service reached Bend",
       "src": "maupin-curve.jpg",
       "eyebrow": "Bend, Oregon · Oregon Trunk Railway",
       "date": "November 1, 1911",
-      "line": "Passenger service opens to Bend. The race is over."
+      "line": "Passenger service reaches Bend. The race is over."
     },
     {
       "type": "photo",
-      "at": "The last great railroad-building war",
+      "at": "It ended in a handshake",
       "src": "hill.jpg",
       "credit": "James J. Hill, 1903",
       "kb": [
@@ -691,7 +651,7 @@
     },
     {
       "type": "photo",
-      "at": "The rails still run through",
+      "at": "Here is the part the old version",
       "src": "canyon-a.jpg",
       "credit": "The Deschutes River today · Bureau of Land Management",
       "kb": [
@@ -708,54 +668,46 @@
       ]
     },
     {
-      "type": "photo",
-      "at": "The Crooked River Bridge still crosses",
-      "src": "haer-bridge.jpg",
-      "fallback": "crooked-bridge.jpg",
-      "fallback_credit": "Crooked River Bridge on the Oregon Trunk · OSU Gerald W. Williams Collection",
-      "credit": "Oregon Trunk Railroad Bridge over the Crooked River · HAER, Library of Congress",
-      "kb": [
-        [
-          1.0,
-          50,
-          50
-        ],
-        [
-          1.08,
-          50,
-          45
-        ]
-      ]
-    },
-    {
-      "type": "stat",
-      "layer": "over",
-      "at": "320-foot-deep gorge",
-      "until": "the entire project.",
-      "big": "320 ft",
-      "small": "deep gorge, crossed by a 350-foot span"
+      "type": "datecard",
+      "at": "On July 1, 1935",
+      "src": "owrn-tunnel.jpg",
+      "eyebrow": "Des Chutes Railroad · east bank",
+      "date": "July 1, 1935",
+      "line": "71.3 miles of Harriman's line abandoned. Traffic moves to the west bank."
     },
     {
       "type": "photo",
-      "at": "If you drive through central Oregon",
-      "src": "crooked-bridge.jpg",
-      "credit": "Crooked River Bridge on the Oregon Trunk · OSU Gerald W. Williams Collection",
+      "at": "The east-bank track was pulled up in 1936.",
+      "src": "canyon-d.jpg",
+      "credit": "The Deschutes River canyon · Bureau of Land Management",
       "kb": [
-        [
-          1.0,
-          45,
-          50
-        ],
         [
           1.1,
+          40,
+          50
+        ],
+        [
+          1.0,
           55,
           50
         ]
       ]
     },
     {
+      "type": "stamp",
+      "layer": "over",
+      "at": "The east-bank track was pulled up in 1936.",
+      "until": "So today the trains",
+      "text": "PULLED UP · 1936",
+      "pos": [
+        50,
+        44
+      ],
+      "rot": -7
+    },
+    {
       "type": "photo",
-      "at": "Hill and Harriman never settled",
+      "at": "So today the trains follow only one bank",
       "src": "maupin-curve.jpg",
       "credit": "Near Maupin: the Oregon Trunk on one bank, the O.W.R.&N. on the other · OSU Gerald W. Williams Collection",
       "kb": [
@@ -772,12 +724,38 @@
       ]
     },
     {
+      "type": "photo",
+      "at": "Stretches of the old Des Chutes grade",
+      "src": "canyon-d.jpg",
+      "credit": "The Deschutes River canyon · Bureau of Land Management",
+      "kb": [
+        [
+          1.0,
+          45,
+          50
+        ],
+        [
+          1.1,
+          55,
+          50
+        ]
+      ]
+    },
+    {
+      "type": "lower",
+      "layer": "over",
+      "at": "Bureau of Land Management",
+      "until": "walking down the losing side",
+      "name": "The old Des Chutes grade",
+      "role": "Now a BLM gravel access road"
+    },
+    {
       "type": "finale",
       "at": "The Deschutes still runs.",
       "src": "hero.png",
       "line": {
-        "at": "The sheriff's horses presumably",
-        "t": "The sheriff's horses presumably found their own way home.",
+        "at": "And the east bank keeps the grade",
+        "t": "And the east bank keeps the grade, quietly, like a scar.",
         "size": 62
       }
     },
@@ -787,19 +765,19 @@
       "src": "owrn-tunnel.jpg",
       "items": [
         {
-          "at": "Railroads into Central Oregon",
+          "at": "The Bend Bulletin and other",
+          "t": "The Bend Bulletin & Oregon newspapers, 1909",
+          "by": "University of Oregon · Library of Congress"
+        },
+        {
+          "at": "The National Register history",
+          "t": "Maupin Section Foreman's House, Des Chutes Railroad",
+          "by": "National Register of Historic Places"
+        },
+        {
+          "at": "And Railroads into Central Oregon",
           "t": "Railroads into Central Oregon",
           "by": "Oregon History Project"
-        },
-        {
-          "at": "The Deschutes Railroad War, from Bend",
-          "t": "The Deschutes Railroad War",
-          "by": "Bend Magazine"
-        },
-        {
-          "at": "And the Oregon Encyclopedia's",
-          "t": "James J. Hill (1838-1916)",
-          "by": "The Oregon Encyclopedia"
         }
       ],
       "more": "Full source list with the tale at meatbagmade.com"

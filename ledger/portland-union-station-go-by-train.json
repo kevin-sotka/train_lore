@@ -1,0 +1,358 @@
+{
+  "post": "stories/portland-union-station-go-by-train.html",
+  "question": "When and why was Portland Union Station built, who worked there, what happened to its neon, and what is its status now?",
+  "researched": "2026-12-16",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Portland Union Station (1896) is ten years older than Seattle's King Street Station (1906), the cousin the tale compares it with.",
+      "source": "KPTV, \"Portland puts Union Station up for sale,\" October 22, 2024; King Street ledger",
+      "url": "https://www.kptv.com/2024/10/22/portland-puts-union-station-up-sale/",
+      "tier": 2,
+      "evidence": "See that ledger: King Street Station opened May 10, 1906. KPTV (Oct. 22, 2024) says Portland Union Station is 'oldest continuously operating passenger train station on the West Coast' and \"10 years older than Seattle's Amtrak station.\"",
+      "conflicts": "1896 to 1906 is ten years."
+    },
+    {
+      "id": 2,
+      "claim": "Portland Union Station stands at the foot of NW Sixth Avenue, with a clock tower nearly 150 feet tall.",
+      "source": "Union Station (Portland), NRHP Inventory-Nomination Form (1975; Hartwig and Powers, 1974), National Park Service",
+      "url": "https://npgallery.nps.gov/GetAsset/ffef4a34-a5e4-4454-869a-4b7eb5f8473e",
+      "tier": 1,
+      "evidence": "\"Foot of NW 6th Avenue\" (location). \"The tower, which provides a sharp focus at the end of 6th Avenue, is 150 feet high.\" Oregon SHPO form (2020s): \"a clock tower almost 150' tall\" and \"The tallest element by far at 144' high is the clock tower\"; footnote: \"Dimension is to the peak of the hipped roof, noted on Van Brunt & Howe drawing of the west elevation as 144'.\" Amtrak Great American Stations: \"the 150-foot clock tower.\"",
+      "conflicts": "The 1975 form and Amtrak say 150 feet; the Oregon form says 'almost 150'' and 144' to the roof peak. The tale says 'nearly 150 feet'."
+    },
+    {
+      "id": 3,
+      "claim": "A major station was planned in the 1880s by McKim, Mead and White for Henry Villard's Northern Pacific; Villard's financial collapse in 1883 stopped the plan.",
+      "source": "Union Station (Portland), NRHP Inventory-Nomination Form (1975; Hartwig and Powers, 1974), National Park Service",
+      "url": "https://npgallery.nps.gov/GetAsset/ffef4a34-a5e4-4454-869a-4b7eb5f8473e",
+      "tier": 1,
+      "evidence": "\"A major station was planned for Portland in the 1880s by the architectural firm of McKim, Mead and White [OCR 'HcKim, Head and White'] ... when Henry Villard's Northern Pacific Railroad was completed into Portland. ... With the collapse of Villard's financial empire in 1883, work was temporarily stopped on the hotel and plans for the Grand Union Depot were abandoned.\" The same form says the firm \"later designed Pennsylvania Station\" in New York.",
+      "conflicts": "Wikipedia says the McKim design dates to 1882 and the Van Brunt and Howe plan was accepted in 1885; the 1975 form gives neither. The old page's 'biggest station in the world' was not found in any source and is cut. 'New York firm' in the tale is the 1975 form's own Pennsylvania Station reference."
+    },
+    {
+      "id": 4,
+      "claim": "Portlanders grumbled for a decade about having no terminus fit for the city before plans for the present station were announced in 1890; construction began in 1892.",
+      "source": "Union Station (Portland), NRHP Inventory-Nomination Form (1975; Hartwig and Powers, 1974), National Park Service",
+      "url": "https://npgallery.nps.gov/GetAsset/ffef4a34-a5e4-4454-869a-4b7eb5f8473e",
+      "tier": 1,
+      "evidence": "\"Portlanders were to grumble for a decade at the lack of a terminas befitting the civic dignity before plans for the present structure were announced in 1890 and actual construction began in 1892.\" Oregon form: \"built between 1892 and 1896, with some long delays.\"",
+      "conflicts": "The old page said construction began in 1890 (railfan guide and Wikipedia say 1890). The 1975 form's own cover text says 'started in 1892 and finished in 1894,' which conflicts with the 1896 service date; the Oregon 2020s form reconciles it ('not finished or put in service until Valentine's Day 1896')."
+    },
+    {
+      "id": 5,
+      "claim": "The site was Couch Lake, filled with Willamette dredgings in 1891; the station was built by Van Brunt and Howe of Kansas City, architects favored by the Union Pacific's management.",
+      "source": "Union Station (Portland), NRHP Inventory-Nomination Form (1975; Hartwig and Powers, 1974), National Park Service",
+      "url": "https://npgallery.nps.gov/GetAsset/ffef4a34-a5e4-4454-869a-4b7eb5f8473e",
+      "tier": 1,
+      "evidence": "\"The complex was constructed on land obtained by filling in a small lake known as Couch Lake, with dredging from the shipping channel of the adjacent Willamette River.\" \"designed by Van Brunt and Howe of Kansas City, architects much in favor with the management of the Union Pacific Railroad.\" Oregon form: Couch Lake \"was filled in during the dredging of the Willamette River in 1891.\"",
+      "conflicts": "The Oregon form names Wakefield & Bridges as contractors. The old page said the Northern Pacific Terminal Company 'took' the plan; the form says that company ran the station until 1987, but who commissioned it is not stated in either form."
+    },
+    {
+      "id": 6,
+      "claim": "There were long construction delays, one of 2.5 years, and the station went into service on Valentine's Day, February 14, 1896.",
+      "source": "Union Station (Additional Documentation), NRHP Registration Form, Oregon State Historic Preservation Office",
+      "url": "https://www.oregon.gov/oprd/OH/Documents/OR_MultnomahCounty_UnionStation_form.pdf",
+      "tier": 1,
+      "evidence": "\"1893 is the start of the identified period of significance, although the station was not finished or put in service until Valentine's Day 1896.\" Footnote 71: \"The station was subject to several long delays (at least one of 2.5 years duration) during its construction.\"",
+      "conflicts": "The 1975 form says finished in 1894. The Astorian wire dispatch (claim 7) is consistent with mid-February 1896 completion; its dateline is OCR-ambiguous ('Feb. II'), so the exact day of first service is taken from the Oregon form."
+    },
+    {
+      "id": 7,
+      "claim": "A wire dispatch in the Astoria paper (Feb. 15, 1896) said the new Union passenger station was completed and, 'from an architectural point of view, is one of the most pretentious railroad stations in the United States'; all trains would use it the next day.",
+      "source": "\"Portland's New Depot,\" The Daily Morning Astorian (Astoria, Ore.), February 15, 1896, p. 1",
+      "url": "https://www.loc.gov/resource/sn96061150/1896-02-15/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"PORTLAND'S NEW DEPOT. Portland, Feb. [14?]. The Union passenger station in this city was completed today and tomorrow all trains will arrive and depart from the new depot. The new station cost [illegible in OCR] and, from an architectural point of view, is one of the most pretentious railroad stations in the United States.\" (OCR cleaned: 'ctly' to 'city', 'liiy. ard' to 'today and', 'Ihe' to 'the', 'Statu' to 'States'.)",
+      "conflicts": "The cost figure in the dispatch is unreadable in the OCR. The dateline reads 'Feb. II' in OCR; probably 13 or 14. 'Pretentious' in 1896 meant imposing or ambitious. The tale quotes it with ellipsis and does not give the day."
+    },
+    {
+      "id": 8,
+      "claim": "The building is 496 feet long, of red brick and terra cotta, with a Romanesque-detailed Queen Anne style.",
+      "source": "Union Station (Portland), NRHP Inventory-Nomination Form (1975; Hartwig and Powers, 1974), National Park Service",
+      "url": "https://npgallery.nps.gov/GetAsset/ffef4a34-a5e4-4454-869a-4b7eb5f8473e",
+      "tier": 1,
+      "evidence": "\"The building is 496 feet long and is from 65 to 135 feet wide.\" \"Exterior walls are of red brick ... The roof is red terra cotta Roman tile.\" A contemporary account (quoted): \"modified Romanesque of extremely ornamental exterior, with stone and terra cotta.\"",
+      "conflicts": null
+    },
+    {
+      "id": 9,
+      "claim": "The station was intended to provide passenger facilities for all the railroads serving Portland: the Southern Pacific, Northern Pacific, Great Northern, Union Pacific, and Spokane, Portland & Seattle.",
+      "source": "Union Station (Portland), NRHP Inventory-Nomination Form (1975; Hartwig and Powers, 1974), National Park Service",
+      "url": "https://npgallery.nps.gov/GetAsset/ffef4a34-a5e4-4454-869a-4b7eb5f8473e",
+      "tier": 1,
+      "evidence": "\"Union Station provided passenger facilities for all the railroads serving Portland: The Southern Pacific, Northern Pacific, Great Northern, Union Pacific, and Spokane, Portland & Seattle.\" Oregon SHPO form: the Union Station \"was to provide passenger facilities for all the railroads serving Portland.\"",
+      "conflicts": "Intent, not a day-one fact: the 1989 continuation sheet and Amtrak's page date full use to 1922 (next claim). The Oregon form also says the station 'was to provide' facilities for all roads."
+    },
+    {
+      "claim": "By 1922 the station was accessible to all major passenger railroads serving Portland, under the Main Terminal Agreement; Amtrak says every passenger train serving Portland used it by then.",
+      "source": "Union Station (Portland), NRHP boundary-clarification continuation sheet (1989), in the NPS asset PDF; Amtrak, Great American Stations, Portland (PDX)",
+      "url": "https://npgallery.nps.gov/GetAsset/ffef4a34-a5e4-4454-869a-4b7eb5f8473e",
+      "tier": 1,
+      "evidence": "1989 sheet: \"to 1922. In the latter year Union Station became accessible to all major passenger railroads serving Portland under terms of the Main Terminal Agreement.\" Amtrak: \"By 1922, every railroad passenger train serving Portland utilized Union Station.\" (https://www.greatamericanstations.com/stations/PDX)",
+      "conflicts": "The 1975 form's main text says the station 'provided' facilities for all the railroads. The tale dates full use to 1922 and says the five roads were the ones it was meant to serve.",
+      "id": 10
+    },
+    {
+      "id": 11,
+      "claim": "The 1975 form gives the cost as $400,000; a railfan guide says the Northern Pacific Terminal Company built it for $300,000.",
+      "source": "Union Station (Portland), NRHP Inventory-Nomination Form (1975; Hartwig and Powers, 1974), National Park Service",
+      "url": "https://npgallery.nps.gov/GetAsset/ffef4a34-a5e4-4454-869a-4b7eb5f8473e",
+      "tier": 1,
+      "evidence": "\"started in 1892 and finished in 1894 at a cost of $400,000.\" Railfan Guides (tier 3): \"It was built by Northern Pacific Terminal Company at a cost of $300,000, and opened on February 14, 1896.\"",
+      "conflicts": "CONFLICT; unresolved. The old page said about $300,000."
+    },
+    {
+      "id": 12,
+      "claim": "Oregon's preservation office calls Union Station the single largest employer of African Americans in Portland from 1896 to 1971.",
+      "source": "Union Station (Additional Documentation), NRHP Registration Form, Oregon State Historic Preservation Office",
+      "url": "https://www.oregon.gov/oprd/OH/Documents/OR_MultnomahCounty_UnionStation_form.pdf",
+      "tier": 1,
+      "evidence": "\"The property is locally significant to Black history and commerce as the single largest employer of African Americans in Portland during the period starting in 1896, when the station was completed and put in service, to 1971, when Black employment at Union Station went into a decline after Amtrak took over passenger rail across the country.\"",
+      "conflicts": "This is the nomination's finding; the underlying employment counts were not seen."
+    },
+    {
+      "id": 13,
+      "claim": "Railroads hired Black men as porters, waiters, cooks and redcaps, with little other work open to them.",
+      "source": "Union Station (Additional Documentation), NRHP Registration Form, Oregon State Historic Preservation Office",
+      "url": "https://www.oregon.gov/oprd/OH/Documents/OR_MultnomahCounty_UnionStation_form.pdf",
+      "tier": 1,
+      "evidence": "\"There were not many job opportunities outside of the railroads for the Black community at this time.\" Also: \"More Black men and their families began to move to Portland to take jobs as porters, waiters, and other employees of the railroad companies serving Portland.\"",
+      "conflicts": null
+    },
+    {
+      "id": 14,
+      "claim": "Portland's Black population developed near Union Station; many lived at the Golden West Hotel, five blocks south, at 707 NW Everett.",
+      "source": "Union Station (Additional Documentation), NRHP Registration Form, Oregon State Historic Preservation Office",
+      "url": "https://www.oregon.gov/oprd/OH/Documents/OR_MultnomahCounty_UnionStation_form.pdf",
+      "tier": 1,
+      "evidence": "\"Portland's Black population from the 1870s through the early twentieth century developed in close proximity to Union Station. ... Many lived five blocks south of Union Station at the Golden West Hotel (707 NW Everett Street).\"",
+      "conflicts": null
+    },
+    {
+      "id": 15,
+      "claim": "Allen E. Flowers worked on Northern Pacific trains between Portland and Seattle from 1885 to 1900, rose to Porter-in-Charge, and bought houses in Albina.",
+      "source": "Union Station (Additional Documentation), NRHP Registration Form, Oregon State Historic Preservation Office",
+      "url": "https://www.oregon.gov/oprd/OH/Documents/OR_MultnomahCounty_UnionStation_form.pdf",
+      "tier": 1,
+      "evidence": "\"Allen E. Flowers ... worked for Northern Pacific on the trains between Portland and Seattle from 1885 to 1900 ... Flowers rose through the ranks to become the Porter-In-Charge ... one of the most desirable jobs available to Black Americans at the time. Flowers' earnings allowed him to purchase property throughout Portland, including multiple homes on NE 1st Avenue in the City of Albina.\"",
+      "conflicts": "Sourced in the form to Moreland (1993) and Moreland (2013); not independently checked."
+    },
+    {
+      "id": 16,
+      "claim": "Phil Reynolds began at Union Station in 1919 and retired in 1954 as redcap supervisor; Clarence E. Ivey succeeded him until 1960; they recalled pushing President Roosevelt's mother in her wheelchair through the station.",
+      "source": "Union Station (Additional Documentation), NRHP Registration Form, Oregon State Historic Preservation Office",
+      "url": "https://www.oregon.gov/oprd/OH/Documents/OR_MultnomahCounty_UnionStation_form.pdf",
+      "tier": 1,
+      "evidence": "\"Phil Reynolds, who began work at Union Station in 1919 and retired as supervisor of Redcaps at Union Station in 1954, was succeeded by Clarence E. Ivey in that position until he, too, retired in 1960. The men recalled assisting presidential entourages when Franklin Roosevelt and Harry Truman visited Portland ... pushing 'President Roosevelt's mother, who was using a wheelchair, through Union Station.'\"",
+      "conflicts": "Oral-history recollection."
+    },
+    {
+      "id": 17,
+      "claim": "Vernon Gaskin, a dining car waiter for Union Pacific and then Southern Pacific from the 1920s into the 1970s, recalled helping women in labor, sick people and victims of crime.",
+      "source": "Union Station (Additional Documentation), NRHP Registration Form, Oregon State Historic Preservation Office",
+      "url": "https://www.oregon.gov/oprd/OH/Documents/OR_MultnomahCounty_UnionStation_form.pdf",
+      "tier": 1,
+      "evidence": "\"Vernon Gaskin, a dining car waiter who worked for Union Pacific and then for Southern Pacific from the 1920s into the 1970s, recalled assisting women in labor, people who were ill, victims of crime, and handling all sorts of other situations.\" (Gaskin oral history, OSU Special Collections, June 16, 1983.)",
+      "conflicts": null
+    },
+    {
+      "id": 18,
+      "claim": "The interior was remodeled in 1929 to 1931 (c. 1930) by Pietro Belluschi, then in A. E. Doyle's office: wood paneling and Romanesque columns replaced by marble floors and walls and a bronze-beamed coffered ceiling.",
+      "source": "Union Station (Portland), NRHP Inventory-Nomination Form (1975; Hartwig and Powers, 1974), National Park Service",
+      "url": "https://npgallery.nps.gov/GetAsset/ffef4a34-a5e4-4454-869a-4b7eb5f8473e",
+      "tier": 1,
+      "evidence": "\"The interior was remodeled at great expense in 1930 ... The waiting-room interior with its wood paneling fixtures and ceiling beams supported by Romanesque columns and flat-iron scrollwork was removed and replaced with marble floor, walls, and fixtures, and a bronze beamed coffered ceiling in a neoclassic style. This remodelling is one of the early works of the noted Pacific Northwest architect Pietro Belluschi.\" Oregon form: \"the Belluschi-led renovation of 1929-1931\" and footnote: \"designed by Pietro Belluschi, then in Albert E. Doyle's architectural office.\"",
+      "conflicts": "The old page said 'iron columns pulled out, Italian marble, dormers cut so daylight reached the benches.' Amtrak's Great American Stations page says: 'Between 1927 and 1930, the station's interior received a major redesign. The main waiting hall was completely opened up by eliminating the cast iron columns and an entire mezzanine level. Italian marble was added to the walls and the floor. Dormers were added to the exterior.' The Oregon form corroborates the Italian marble (the main-hall marble 'is imported from Italy', finishes completed 1931) and dormers added in 1930, but those dormers 'provide daylight for this third level' of the north wing, not the waiting-room benches. The real disagreements with Amtrak's page are the dates (1927 to 1930 versus 1929 to 1931) and the 'cast iron columns' and removed 'mezzanine' (the forms say Romanesque columns and flat-iron scrollwork, and no federal form mentions a mezzanine). The tale follows the NPS and Oregon forms and says '1929 to 1931'."
+    },
+    {
+      "id": 19,
+      "claim": "In 1948 blue and gold neon signs reading 'UNION STATION' and 'GO BY TRAIN' were mounted on the tower.",
+      "source": "Union Station (Additional Documentation), NRHP Registration Form, Oregon State Historic Preservation Office",
+      "url": "https://www.oregon.gov/oprd/OH/Documents/OR_MultnomahCounty_UnionStation_form.pdf",
+      "tier": 1,
+      "evidence": "Quoting Erigero: \"In 1948, the blue and golden neon [...] signs were mounted on the tower.\" Description: \"neon signage installed in 1948 reading 'UNION STATION' and 'GO BY TRAIN'.\"",
+      "conflicts": " The tale says only that the signs 'hung on the tower for twenty-three years' (1948 to 1971); no source says they burned continuously."
+    },
+    {
+      "id": 20,
+      "claim": "The neon went dark in March 1971 when the owner, the Portland Terminal Railroad, decided to discontinue the signs as the Union Pacific, Burlington Northern and Southern Pacific prepared to transfer their last passenger service to Amtrak; Amtrak took over all passenger service in Portland in 1971.",
+      "source": "Railfan Guides, Portland; Oregon form",
+      "url": "https://railfanguides.us/or/portland/map1/index.htm",
+      "tier": 3,
+      "evidence": "Railfan Guides: \"The neon signs on the tower went dark in March 1971, because the railroads using it, Union Pacific, Burlington Northern and Southern Pacific, were preparing to transfer all of their remaining passenger services to Amtrak.\" Oregon form: \"1971, Amtrak took over all passenger service.\" (Tier 1 for the 1971 takeover.) Railfan Guides: \"the station's then-owner, the Portland Terminal Railroad (itself jointly owned by those three railroads), decided to discontinue operation of the signs.\"",
+      "conflicts": "The March date is railfan-guide only. 1948 to 1971 is 23 years. Amtrak operations began May 1, 1971. The old page and early draft said Amtrak took over 'the nation's intercity trains'; the Oregon form says only that Amtrak took over all passenger service (in Portland), and the Rail Passenger Service Act let railroads opt in (see ledger/empire-builder-americas-enduring-train.json)."
+    },
+    {
+      "id": 21,
+      "claim": "After 1971 Black railroad employment at Union Station declined sharply.",
+      "source": "Union Station (Additional Documentation), NRHP Registration Form, Oregon State Historic Preservation Office",
+      "url": "https://www.oregon.gov/oprd/OH/Documents/OR_MultnomahCounty_UnionStation_form.pdf",
+      "tier": 1,
+      "evidence": "\"Black railroad-related employment across the U.S. declined after the merger, including in Portland, and Union Station after that date was no longer a major employer of Black Portlanders.\"",
+      "conflicts": null
+    },
+    {
+      "id": 22,
+      "claim": "In 1985 the NRHS Pacific Northwest chapter and the Oregon Association of Railway Passengers raised funds to restore the neon; new tubes went up in July and the signs came on in September.",
+      "source": "Architectural Heritage Center (Portland), \"Union Station\" (updated April 2026); Railfan Guides",
+      "url": "https://visitahc.org/advocacy-union-station",
+      "tier": 2,
+      "evidence": "AHC: \"In 1985, the Pacific Northwest Chapter of the National Railway Historical Society and the Oregon Association of Railway Passengers successfully raised funds to restore and relight the iconic neon signs on the clock tower.\" Railfan Guides: \"New neon tubes, in place of the old, were installed in July, and the signs were switched back on and returned to regular use in September 1985.\"",
+      "conflicts": "Months from the railfan guide (tier 3); not checked against an Oregonian report."
+    },
+    {
+      "id": 23,
+      "claim": "The Portland Development Commission (now Prosper Portland) bought the station and 31 acres in 1987; in 1990 the coffered ceiling in the main hall was repaired, and the interior repainted.",
+      "source": "Union Station (Additional Documentation), NRHP Registration Form, Oregon State Historic Preservation Office",
+      "url": "https://www.oregon.gov/oprd/OH/Documents/OR_MultnomahCounty_UnionStation_form.pdf",
+      "tier": 1,
+      "evidence": "\"The Portland Development Commission (PDC, now Prosper Portland) purchased Union Station and its associated 31 acres in 1987. In 1990, work completed included: ... The coffered ceiling in the main hall was repaired and interior repainted.\"",
+      "conflicts": "The old page said 'some thirty acres' and that 'painted ceilings were brought back.'"
+    },
+    {
+      "id": 24,
+      "claim": "The station was listed on the National Register of Historic Places in 1975 (entry date August 6, 1975).",
+      "source": "Union Station (Portland), NRHP Inventory-Nomination Form (1975; Hartwig and Powers, 1974), National Park Service",
+      "url": "https://npgallery.nps.gov/GetAsset/ffef4a34-a5e4-4454-869a-4b7eb5f8473e",
+      "tier": 1,
+      "evidence": "Entry date stamp \"AUG 06 1975\" on the nomination form; the Oregon form: \"Union Station was listed in the National Register of Historic Places in 1975 under Criterion A in the area of Transportation, and under Criterion C.\"",
+      "conflicts": null
+    },
+    {
+      "id": 25,
+      "claim": "Amtrak's Cascades, Coast Starlight and Empire Builder serve the station; Amtrak counted 586,099 riders in FY2025.",
+      "source": "Amtrak, Great American Stations, Portland (PDX)",
+      "url": "https://www.greatamericanstations.com/stations/PDX",
+      "tier": 1,
+      "evidence": "\"Annual Station Ridership (FY 2025): 586,099 ... Amtrak Cascades, Coast Starlight, Empire Builder.\"",
+      "conflicts": "The Architectural Heritage Center page gives 657,341 for FY2024. Figures change yearly; as of fiscal 2025."
+    },
+    {
+      "id": 26,
+      "claim": "In October 2024 the city said it was exploring a sale of the station, which needs $250 to $300 million in upgrades; Amtrak had backed out of purchase talks.",
+      "source": "KPTV, \"Portland puts Union Station up for sale,\" October 22, 2024",
+      "url": "https://www.kptv.com/2024/10/22/portland-puts-union-station-up-sale/",
+      "tier": 2,
+      "evidence": "\"The City of Portland is exploring the sale of Union Station, which needs millions in renovations. ... The station needs between $250-300 million worth of upgrades and renovations, according to the city. ... Amtrak was in talks to buy the station, but have since backed out of talks with the city.\"",
+      "conflicts": "As of October 2024."
+    },
+    {
+      "id": 27,
+      "claim": "As of April 2026 no sale had been made; Prosper Portland has owned the station since 1987.",
+      "source": "Architectural Heritage Center (Portland), \"Union Station\" (updated April 2026)",
+      "url": "https://visitahc.org/advocacy-union-station",
+      "tier": 2,
+      "evidence": "\"Prosper Portland, the city's economic development agency and owner since 1987, has been seeking a buyer for close to a decade. Amtrak, the primary tenant and lead candidate, formally backed away from purchase discussions in 2024. As of the date of this report, no sale has been made.\"",
+      "conflicts": "Advocacy group (Updated April 2026); current status can change. Great American Stations lists the City of Portland as facility owner."
+    },
+    {
+      "id": 28,
+      "claim": "The station keeps much of the layout and features from the 1929 to 1931 remodel.",
+      "source": "Union Station (Additional Documentation), NRHP Registration Form, Oregon State Historic Preservation Office",
+      "url": "https://www.oregon.gov/oprd/OH/Documents/OR_MultnomahCounty_UnionStation_form.pdf",
+      "tier": 1,
+      "evidence": "\"retain the layout and features they had after the Belluschi-led renovation of 1929-1931.\"",
+      "conflicts": "The form also lists later changes (1970s to 1980s) to the restaurant and seating."
+    }
+  ],
+  "leads_not_used": [
+    {
+      "item": "Pull quote 'A depot is only a promise in brick...'",
+      "status": "Invented; replaced with the 1896 wire line."
+    },
+    {
+      "item": "'Hundreds of men worked those platforms.'",
+      "status": "No count found; replaced with named workers."
+    },
+    {
+      "item": "'Biggest station in the world' (McKim design).",
+      "status": "Not in any source; cut."
+    },
+    {
+      "item": "Station 'cost close to six years and about $300,000, broke ground 1890'.",
+      "status": "Cost and dates in conflict; corrected and noted."
+    },
+    {
+      "item": "Remodel 'iron columns pulled out, Italian marble, dormers for daylight'.",
+      "status": "Amtrak's page (tier 2) dates the remodel 1927 to 1930 and mentions cast iron columns and a mezzanine, which no federal form does; the Oregon form does confirm Italian marble and 1930 dormers (north wing, third floor). The tale follows the forms on dates and columns. Not used."
+    },
+    {
+      "item": "Seth Thomas four-sided clock installed 1898.",
+      "status": "Wikipedia only; not used."
+    },
+    {
+      "item": "Oregonian reports of the opening, the 1930 remodel and the 1985 relighting.",
+      "status": "Not reachable (Historic Oregon Newspapers not searched); only the Astorian wire was read."
+    },
+    {
+      "item": "Sign flashing sequence ('Go', 'Go by', all three words).",
+      "status": "Railfan guide/Wikipedia only; not used."
+    },
+    {
+      "item": "Prosper Portland Union Station project pages.",
+      "status": "Pages returned 404 or no content; not used."
+    },
+    {
+      "item": "Trains.com report that Amtrak stepped back (Aug 2025).",
+      "status": "Blocked (403) to automated fetch; AHC and KPTV used instead."
+    },
+    {
+      "item": "National Geographic 2025 list naming Union Station among eight 'historic design marvels'.",
+      "status": "Seen only in AHC text; not used."
+    }
+  ],
+  "period_photos": [
+    {
+      "item": "Oregon Historical Society, Oregon Digital and Library of Congress photographs of Union Station; Casey Adams / Oregon Black Pioneers exhibit photographs",
+      "status": "Rights unchecked; none selected."
+    }
+  ],
+  "verification": {
+    "checker": "independent subagent (separate from the writer); opened every claim's source",
+    "rounds": [
+      {
+        "round": 1,
+        "date": "2026-12-16",
+        "result": "FAIL",
+        "fails": [
+          "Fix prose error: 'In 1929 and 1930' vs '1929 to 1931' (make consistent, claim 17).",
+          "Reword the 'all five railroads under one roof' sentence so it is not tied to the 1896 opening (NPS 1989 sheet and Great American Stations say all roads used it by 1922).",
+          "Replace the stories.json dek: 'outlived the passenger trains it was built for' is false (station still serves three Amtrak routes). Use the 'Black Portlanders/residents' wording, not 'Black railroad workers'.",
+          "Replace the meta description's 'outlasted the railroads that built it' (unsourced, half true).",
+          "Soften 'Amtrak took over the nation's intercity trains' to match Oregon form/GNRHS ('all passenger service' in Portland / most trains).",
+          "Recommended: add Oregon form's 144 ft / 'almost 150 ft' tower figure to claim 2's conflicts and say 'nearly 150 feet'; reword 'burned for twenty-three years'; ceiling 'repaired, interior repainted'."
+        ]
+      },
+      {
+        "round": 2,
+        "date": "2026-12-16",
+        "result": "FAIL",
+        "fails": [
+          "Fix the record-box sentence and claim 18's conflicts text: the Oregon form corroborates Italian marble ('imported from Italy') and 1930 dormers (north wing, third floor). The real conflicts with Amtrak's page are the dates (1927 to 1930 vs 1929 to 1931) and 'cast iron columns' / 'mezzanine'. Do not file marble and dormers as unsupported.",
+          "Fix 'That took a few years' (it was 26 years, 1896 to 1922).",
+          "Small ledger tidy-ups: add the Oregon 'was to provide' quote to claim 9's evidence; change claim 23's wording to 'repaired, and the interior repainted'.",
+          "Apply the final dek to stories.json (still the old one in the repo)."
+        ]
+      },
+      {
+        "round": 3,
+        "date": "2026-12-16",
+        "result": "FAIL",
+        "fails": [
+          "Record box: remove 'and a mezzanine' from the description of what the earlier version claimed (it only came from Amtrak's page). Nothing else outstanding.",
+          "Apply the final dek to stories.json (repo still has the old false dek)."
+        ]
+      },
+      {
+        "round": "3-fix",
+        "date": "2026-12-16",
+        "result": "fixed by lead, not re-checked",
+        "fails": [
+          "removed 'and a mezzanine' from the list of what the earlier version said (it came from Amtrak's page)"
+        ]
+      }
+    ],
+    "headline": "pending Kevin"
+  }
+}

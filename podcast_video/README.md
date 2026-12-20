@@ -98,6 +98,6 @@ files at once made the stage fail to decode one.
 
 ## Uploading
 
-- **YouTube:** upload the MP4, paste `build/chapters.txt` into the description, and upload `build/captions.srt` as English captions. The end card runs under the final outro (about 25 s), long enough for end-screen elements.
+- **YouTube:** upload the MP4, paste `build/chapters.txt` into the description (format `HH:MM:SS - Title`, which the Adobe Express Chapter Editor also accepts), and upload `build/captions.srt` as English captions. The end card runs under the final outro (about 25 s), long enough for end-screen elements.
 - **Spotify:** in Spotify for Creators, add the MP4 as the episode's video. The burned-in captions cover accessibility there.
 - **Buzzsprout / audio feed:** upload `out/<slug>-podcast.mp3`, the same mix the video uses.

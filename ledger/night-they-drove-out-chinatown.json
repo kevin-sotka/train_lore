@@ -1,0 +1,387 @@
+{
+  "post": "stories/night-they-drove-out-chinatown.html",
+  "question": "What happened to the Chinese residents of Tacoma in November 1885 and Seattle in February 1886, who stood against it, who died, and how did it end?",
+  "researched": "2026-12-15",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Hard times and unrest in 1885 helped organizers aim discontent at the Chinese; committees of 15 in Seattle and in Tacoma warned the Chinese to leave by November 1, 1885, and they remained.",
+      "source": "George Kinnear, \"Anti-Chinese Riots at Seattle, Wn., February 8th, 1886\" (memoir, 1911)",
+      "url": "https://en.wikisource.org/wiki/Anti-Chinese_Riots_At_Seattle",
+      "tier": 1,
+      "evidence": "\"A general unrest existed all over the country, business was depressed, times were stringent, men were out of employment... committees were appointed to personally give warning to the Chinese inhabitants of Seattle, Tacoma and other places, to leave on or prior to the first day of November. The committees in Seattle and Tacoma each consisted of 15 members... The first day of November came, but the Chinese remained.\"",
+      "conflicts": "Participant memoir written 25 years later by a founder of the Seattle Home Guard; it leans his way. Used for what he saw and for the committee structure; every contested point is flagged in the page text as 'Kinnear says'."
+    },
+    {
+      "id": 2,
+      "claim": "On Tuesday, November 3, 1885, at 9:30 a.m., at a signal, many hundred Tacoma citizens walked quietly to the Chinese houses and asked the occupants to pack and leave; by 5 p.m. the goods were on drays en route to Lakeview, nine miles south.",
+      "source": "Daily Morning Astorian, Nov. 5, 1885, p. 3 (Tacoma wire of Nov. 3)",
+      "url": "https://www.loc.gov/resource/sn96061150/1885-11-05/ed-1/?sp=3",
+      "tier": 1,
+      "evidence": "\"Tacoma, W. T., Nov. 3. This being the time set for the Chinese leaving, at 9:30 a. m. at a signal given many hundred citizens congregated, marching quietly along the streets to Chinese houses, requesting the occupants to pack their goods and leave. The request was complied with. By 5 p. m. the goods were packed, loaded on drays and en route to Lakeview, nine miles south of here.\" (OCR cleaned.)",
+      "conflicts": "One page-one reprint (Livingston Enterprise, Nov. 7) garbled the distance to 'one mile'; two other papers agree on nine. HistoryLink 7408 says Lakeview was ten miles south of New Tacoma on the rail line; the wire's nine is used because it is the period report. The old page said seven. The Washington Standard (Nov. 6, p. 2) prints its own editorial version rather than this wire: it puts Lake View 'about nine miles' away and says about 200 Chinese went by train to Portland."
+    },
+    {
+      "id": 3,
+      "claim": "One hundred and ninety-seven Chinese reached Lakeview about 7 p.m. and camped in vacant houses; many were walking south along the railroad track; merchants were given until morning to pack.",
+      "source": "Daily Morning Astorian, Nov. 5, 1885, p. 3 (Tacoma wire of Nov. 3)",
+      "url": "https://www.loc.gov/resource/sn96061150/1885-11-05/ed-1/?sp=3",
+      "tier": 1,
+      "evidence": "\"Chinese merchants were given till morning to pack their goods, the stores being allowed three assistants there. One hundred and ninety-seven Chinese reached Lakeview about 7 p. m. and camped in vacant houses... Many Chinese are walking south on the railroad track.\" (OCR cleaned; the period term for Chinese people is replaced with 'Chinese' where the paper printed a pejorative.) The same wire adds: \"No trouble occurred, order prevailed, and everything was quietly consummated. No harsh language was used.\"",
+      "conflicts": "Earlier notes cited the Washington Standard for this; the figures are verbatim in the Astorian wire, which is now the source."
+    },
+    {
+      "id": 4,
+      "claim": "The wire said that when the anti-Chinese excitement began six weeks earlier there were 700 Chinese in Tacoma.",
+      "source": "Daily Morning Astorian, Nov. 5, 1885, p. 3 (Tacoma wire of Nov. 3)",
+      "url": "https://www.loc.gov/resource/sn96061150/1885-11-05/ed-1/?sp=3",
+      "tier": 1,
+      "evidence": "\"When the present anti-Chinese excitement began here six weeks ago there were 700 [Chinese] in Tacoma.\" (period term bracketed)",
+      "conflicts": "HistoryLink 2745 says the mob drove out 'nearly all of Tacoma's 350 Chinese residents.' The period wire count (700 six weeks earlier) and HistoryLink's 350 can both be true if many left before November 3; the page states the wire's figure with its date."
+    },
+    {
+      "id": 5,
+      "claim": "On Thursday morning (November 5) the Chinese quarter along Tacoma's waterfront burned, fifteen or twenty houses; the paper judged no serious loss because the houses were empty and of little value; a Chinese man named in the paper as Ah Chung Chatley was arrested on suspicion of arson.",
+      "source": "Washington Standard (Olympia), Nov. 6, 1885, p. 2",
+      "url": "https://www.loc.gov/resource/sn84022770/1885-11-06/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"The Chinese quarters, along the water front, in Tacoma, were totally destroyed by fire on Thursday morning. Some fifteen or twenty houses were burned, but as they were empty no serious loss is attached to the occurrence, the tenements being of little value, having been occupied by the Chinese. A celestial, named Ah Chung Chatley, has been arrested on suspicion, as being the incendiary.\" (OCR cleaned. 'Celestial' is the paper's word.)",
+      "conflicts": "Name spelling is the paper's and may be a garble. Kinnear says the fires came 'the day after' the expulsion (November 4); the Standard says Thursday (November 5). The page says Thursday."
+    },
+    {
+      "id": 6,
+      "claim": "By November 9 the Portland wire said the Tacoma mob, frightened by the turn affairs had taken, had released the Chinese whom they had accused of setting the fires.",
+      "source": "Evening Star (Washington, D.C.), Nov. 9, 1885, p. 1",
+      "url": "https://www.loc.gov/resource/sn83045462/1885-11-09/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"The mob at Tacoma, frightened by the turn affairs have taken, have released the Chinese whom they accused of having fired the houses from which their countrymen were driven by the mob.\" (OCR cleaned.)",
+      "conflicts": null
+    },
+    {
+      "id": 7,
+      "claim": "Kinnear says the Tacoma fires were started by Tacoma citizens, and a large crowd watched.",
+      "source": "George Kinnear, memoir (1911)",
+      "url": "https://en.wikisource.org/wiki/Anti-Chinese_Riots_At_Seattle",
+      "tier": 1,
+      "evidence": "\"The day after their expulsion the buildings which they had occupied in Tacoma were burned. The fires were started by citizens of Tacoma and there was a large gathering of people watching while the flames were accomplishing destruction.\"",
+      "conflicts": "Single, partisan source for who set the fires; the page attributes it ('Kinnear wrote in 1911'). The Washington Standard says a Chinese man was arrested on suspicion and the Evening Star says he and others were released; no source read here names a convicted arsonist."
+    },
+    {
+      "id": 8,
+      "claim": "On November 7, 1885, President Cleveland proclaimed that domestic violence in Washington Territory made it impracticable to enforce the laws at Seattle and other places, and ordered the people assembled to disperse by noon on November 8; the State Department told the Chinese minister the same day that the President had acted and that troops at Fort Vancouver had been told to preserve order.",
+      "source": "Proclamation 274, Nov. 7, 1885; Bayard to Cheng Tsao Ju, Nov. 7, 1885 (FRUS 1885, No. 145)",
+      "url": "https://www.presidency.ucsb.edu/documents/proclamation-274-law-and-order-the-territory-washington",
+      "tier": 1,
+      "evidence": "Proclamation 274: \"...domestic violence exists within the said Territory... it has become impracticable to enforce by the ordinary course of judicial proceedings the laws of the United States at Seattle and at other points and places within said Territory... disperse and retire peaceably to their respective abodes on or before 12 o'clock meridian on the 8th day of November instant.\" FRUS d145: the Secretary of War \"instructed the commandant of the troops at Fort Vancouver, by telegraph yesterday, to use every effort with the aid of the military to preserve order.\"",
+      "conflicts": "The proclamation names Seattle, not Tacoma, because the threat of the day was to Seattle; HistoryLink 2745 says federal troops were stationed in Seattle about ten days in November."
+    },
+    {
+      "id": 9,
+      "claim": "A federal grand jury at Vancouver, W.T., indicted, by the Portland wire's report, the mayor of Tacoma, the probate judge of Pierce County, the president of the Tacoma YMCA, several saloon keepers, and the editor and proprietor of the Tacoma News.",
+      "source": "Evening Star (Washington, D.C.), Nov. 9, 1885, p. 1",
+      "url": "https://www.loc.gov/resource/sn83045462/1885-11-09/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"The mayor of Tacoma heads the list of persons indicted by the grand jury at Vancouver. Among those indicted is the probate judge of Pearce [Pierce] county, in which Tacoma is situated; the president of the Young Men's Christian Association of Tacoma, several saloon keepers and the editor and proprietor of the Tacoma News.\" (OCR cleaned.)",
+      "conflicts": "A wire report of an indictment. No source read here shows how the cases ended; the page says so."
+    },
+    {
+      "id": 10,
+      "claim": "Members of the Knights of Labor were in the Seattle mob, but there was no evidence the Knights as an organization were connected with the removal.",
+      "source": "The Indianapolis Journal, Feb. 8, 1886, p. 1 (Oregonian special, Seattle, Feb. 7)",
+      "url": "https://www.loc.gov/resource/sn82015679/1886-02-08/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"The report that the Knights of Labor headed the mob to expel the Chinese seems to have no foundation. While members of that organization were in the mob, there is no evidence whatever that the Knights, as an organization, were connected with the measure.\"",
+      "conflicts": "Contradicts the old page ('Seattle's Knights of Labor went to get it')."
+    },
+    {
+      "id": 11,
+      "claim": "On Saturday evening, February 6, 1886, a meeting appointed a committee to take charge of removing the Chinese; on Sunday morning, February 7, the committee went to Chinatown with wagons, ordered people to pack and, with the rioters' help, took them and their baggage to the dock at the foot of Main Street, intending to load them on the steamer Queen.",
+      "source": "George Kinnear, memoir (1911)",
+      "url": "https://en.wikisource.org/wiki/Anti-Chinese_Riots_At_Seattle",
+      "tier": 1,
+      "evidence": "\"On Sunday morning (Feb. 7th)... At a meeting the previous evening a committee had been appointed to take charge of the removal of the Chinese. They proceeded to the Chinese quarters with wagons, ordered the Orientals to pack up, then, with the aid of the rioters, placed them and their baggage onto wagons and drove them to the dock at the foot of Main St., the intention being to load them onto the Str. 'Queen,' which was expected from San Francisco any hour.\"",
+      "conflicts": "Kinnear says 'Queen'; the full ship name Queen of the Pacific is from HistoryLink 2745 (tier 3). The old page said the mob 'swelled past a thousand, some accounts say fifteen hundred'; no period source read here gives a crowd count, so the figure is cut."
+    },
+    {
+      "id": 12,
+      "claim": "About 350 Chinese residents were held on the Ocean Dock; Kinnear says the acting chief of police and nearly all of the police helped.",
+      "source": "George Kinnear, memoir (1911)",
+      "url": "https://en.wikisource.org/wiki/Anti-Chinese_Riots_At_Seattle",
+      "tier": 1,
+      "evidence": "\"The removal of the Chinese from their homes continued till there were about 350 herded on Ocean Dock awaiting the transportation by rail or steamer to carry them away... The Acting Chief-of-Police Murphy and nearly all of the police force were aiding in the lawless acts.\"",
+      "conflicts": "Kinnear is a hostile witness to the police. HistoryLink 2745 gives 350 to 400 Chinese remaining in Seattle at the start of February, which is consistent."
+    },
+    {
+      "id": 13,
+      "claim": "Governor Watson C. Squire, in the city on February 7, issued a proclamation ordering the crowd to desist and go home; Kinnear says the answer was yells and howls of defiance.",
+      "source": "George Kinnear, memoir (1911)",
+      "url": "https://en.wikisource.org/wiki/Anti-Chinese_Riots_At_Seattle",
+      "tier": 1,
+      "evidence": "\"Early in the day Gov. Watson C. Squire, being in the city, issued his proclamation ordering them to desist from violence, to disperse and return to their homes. Their only answer was yells and howls of defiance.\"",
+      "conflicts": null
+    },
+    {
+      "id": 14,
+      "claim": "The steamer Queen's Captain Alexander ran out a hot-water hose and refused passengers who could not pay; citizens subscribed fares for about 100; Judge Roger S. Greene issued a writ of habeas corpus requiring the Chinese to be produced in court at 8 a.m. the next morning to say whether they wished to go or to stay.",
+      "source": "George Kinnear, memoir (1911); The Salt Lake Herald, Feb. 9, 1886, p. 1 (Judge Greene's remark)",
+      "url": "https://en.wikisource.org/wiki/Anti-Chinese_Riots_At_Seattle",
+      "tier": 1,
+      "evidence": "\"...he ran out the hot-water hose, declaring he would scald all persons attempting to force their way onto the ship... Only those who could pay their fare were permitted to board the ship. The citizens subscribed a portion of the money to pay the fares of 100... a writ of Habeas Corpus was issued by Judge Roger S. Greene... that each Chinaman might be informed of his legal rights and say if he desired to go or remain.\" (Period term in the original.) Salt Lake Herald (Seattle dispatch, Feb. 8), same day: \"Judge Green addressed them and said he had been informed they were kept on board the steamer against their will.\" (OCR cleaned.)",
+      "conflicts": "Kinnear and the P-I spell the judge Greene and Green interchangeably. Kinnear's point is that the hose was aimed at anyone trying to force a way aboard; refusing passengers who had not paid is a separate statement in the same passage."
+    },
+    {
+      "id": 15,
+      "claim": "Before daylight on Monday, February 8, deputy sheriffs marched to the Ocean Dock and arrested the committee guarding the Chinese; at about seven the Chinese were escorted to the courthouse.",
+      "source": "The Salt Lake Herald, Feb. 9, 1886, p. 1 (Seattle dispatch, Feb. 8)",
+      "url": "https://www.loc.gov/resource/sn85058130/1886-02-09/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"At 3 o'clock a company of deputy sheriffs marched to the Ocean Dock where the [Chinese] were guarded by the anti-Chinese committee. The committee were made prisoners and guards were thrown out protecting all the approaches to the dock... Judge Green having ordered the sheriff to produce the [Chinese] in court at 7:15 this official marched to Ocean Dock at 7 o'clock at the head of the Seattle Rifles... Company D, National Guards Washington, and about a hundred Home Guards.\" (OCR cleaned; period term bracketed.)",
+      "conflicts": null
+    },
+    {
+      "id": 16,
+      "claim": "Judge Greene called each person by name and asked whether he wished to go or stay: sixty-two said go and twenty-two said stay; the judge told the stayers that community feeling ran strongly for their going though he thought the authorities could protect them; six changed their minds to go.",
+      "source": "The Salt Lake Herald, Feb. 9, 1886, p. 1",
+      "url": "https://www.loc.gov/resource/sn85058130/1886-02-09/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"Each [person] was then called by name and asked whether he wished to go or stay. Sixty-two said they would go and twenty-two preferred to stay. The judge then addressed himself to those who had chosen to stay and told them this trouble was likely to recur at any time, that the sentiment of the community was strongly in favor of their going, but he thought the authorities would be able to protect them if they desired to stay... six of those who had chosen to stay changed their minds and stated a desire to go. This left but sixteen desiring to stay.\" (OCR cleaned.)",
+      "conflicts": "The dispatch says the proceedings were held in the courtroom; no source read here says what the Chinese themselves said about why they chose as they did."
+    },
+    {
+      "id": 17,
+      "claim": "A second group, held in a dock warehouse, was told the city would pay fares to San Francisco: about 175 chose to go and 75 to stay. The Queen sailed with 195 Chinese, leaving about 100 who had chosen to go on the dock to wait for another ship.",
+      "source": "The Salt Lake Herald, Feb. 9, 1886, p. 1",
+      "url": "https://www.loc.gov/resource/sn85058130/1886-02-09/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"...the city would pay the fare of any who desired to go to San Francisco... About 175 chose to go and seventy-five to stay... At 11:30 Captain Alexander announced the vessel would receive no more. Fully 100 who wished to go and whose passage had been paid were thus left on the dock... The Queen accordingly swung out from the dock taking 195 Chinese.\" (OCR cleaned.)",
+      "conflicts": "HistoryLink 2745 gives 196 aboard the Queen. The wire's 195 is used. The headcounts of go and stay in the two groups do not sum neatly to the 350 on the dock; the page reports the dispatch's tallies without adding them."
+    },
+    {
+      "id": 18,
+      "claim": "At Main and Commercial a crowd rushed the Home Guard column escorting those who stayed; the guards first used rifle butts, then the order to fire was given and five men fell; the Guards, Seattle Rifles and Company D stood in a hollow square for about an hour with the Chinese crouching inside it.",
+      "source": "The Salt Lake Herald, Feb. 9, 1886, p. 1",
+      "url": "https://www.loc.gov/resource/sn85058130/1886-02-09/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"At the corner of Main and Commercial Streets an immense crowd had congregated... finally a few in the crowd made a rush for the [Chinese] attempting to break through the line of the Home Guard... At first the guards attempted to beat back their assailants with the butts of their muskets but the latter attempted to wrest the weapons from them. At last the order was given... A volley rang out and five men fell... The troops formed a hollow square... For fully an hour the square stood facing the crowd.\" (OCR cleaned.)",
+      "conflicts": "Contradicts the old page ('Shots went into the escort'). Kinnear's memoir has the crowd seizing guns that went off; the dispatch has an order to fire. Both agree the crowd attacked and the guards' fire hit men. HistoryLink says several guardsmen fired. The dispatch's list of the wounded includes 'James Murphy special policeman,' so not all five were plainly bystanders. Duration of the standoff: dispatch 'fully an hour,' Kinnear 'about half an hour,' HistoryLink 'at least a half-hour, maybe 45 minutes.' The page gives the disagreement and says 'between half an hour and an hour.'"
+    },
+    {
+      "id": 19,
+      "claim": "Kinnear's tally was one man killed and four wounded; afterward John Keane, a leader of the anti-Chinese side, told the crowd, 'All of ye's go to your homes. There has been trouble enough this day.'",
+      "source": "George Kinnear, memoir (1911)",
+      "url": "https://en.wikisource.org/wiki/Anti-Chinese_Riots_At_Seattle",
+      "tier": 1,
+      "evidence": "\"One man was killed and four wounded.\" ... \"Shortly afterwards the mob called on John Keane for a speech. He mounted a box in front of the New England Hotel and made a speech in the following words: 'All of ye's go to your homes. There has been trouble enough this day.'\"",
+      "conflicts": "The page does not use the Keane quote; it is kept here as a checked fact the record box may not need. Kinnear's tally (one dead, four wounded) is consistent with the dispatch's five hit."
+    },
+    {
+      "id": 20,
+      "claim": "The man who died was Charles G. Stewart, a logger, formerly of Olympia, 34 years old and single, with a brother in Seattle; he died about 3 a.m. Tuesday, February 9, of his wounds; three others were being treated at Providence Hospital.",
+      "source": "Seattle Daily Post-Intelligencer, Feb. 10, 1886, p. 3, 'In the Hospital'",
+      "url": "https://www.loc.gov/resource/sn83045611/1886-02-10/ed-1/?sp=3",
+      "tier": 1,
+      "evidence": "\"IN THE HOSPITAL. During the afternoon the writer called at Providence Hospital to ascertain the condition of the men who were wounded during the fracas between the mob and the officers at noon on Monday. Charles G. Stewart, the logger, formerly of Olympia, died from the effects of his wounds at 3 o'clock Tuesday morning. He was 34 years old, single, and has a brother now in this city... The three others are doing as well as can be expected.\" (OCR cleaned.)",
+      "conflicts": "The old page named the dead man 'George Reese'. Not found in any period source read here. The P-I of Feb. 9, p. 3 carries Stewart's own dying statement (poor OCR; used only to confirm his name and that he died of the wounds). The hour and age (34) read clearly on the page image. The Salt Lake dispatch's list of the wounded gives his age as 30; the page uses the Post-Intelligencer's 34."
+    },
+    {
+      "id": 21,
+      "claim": "On the afternoon of February 8 Governor Squire assumed military command of Seattle, suspended the writ of habeas corpus and declared martial law; Major E. Alden was named provost marshal; business houses were closed from 7 p.m. to 6 a.m. and saloons closed.",
+      "source": "The Salt Lake Herald, Feb. 9, 1886, p. 1",
+      "url": "https://www.loc.gov/resource/sn85058130/1886-02-09/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"...I Watson C. Squire as Governor of said Territory and commander-in-chief of the military forces thereof do hereby assume military command of the City of Seattle... and I do hereby suspend the writ of habeas corpus and declare martial law within said city... Major E. Alden was appointed provost marshal... Orders were issued closing all business houses between the hours of 7 p.m. and 6 a.m., closing saloons indefinitely.\" (OCR cleaned.)",
+      "conflicts": "Mayor Yesler's letter of Feb. 22 says martial law was declared 'on the 8th day of the present month'; Squire's own revoking proclamation also gives 'the 8th day of February'. Contradicts the old record box's 'February 9'."
+    },
+    {
+      "id": 22,
+      "claim": "A warrant charging murder was sworn against four Home Guard members (E. M. Carr, Frank Hanford, Thomas Burke and L. A. Banks) after the shooting (Kinnear lists five: Burke, Banks, Carr, Hanford and David Webster; the Salt Lake dispatch says a warrant charged 'five Home Guards with shooting with intent to kill'); it was never served because martial law was proclaimed; three presented themselves to Justice Hill, found no evidence against them, waived examination and were released on bail to appear before the grand jury.",
+      "source": "Seattle Daily Post-Intelligencer, Feb. 23, 1886, p. 2",
+      "url": "https://www.loc.gov/resource/sn83045611/1886-02-23/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"Immediately after the shooting on Commercial street, February 8th, a person named [D'Hierry] swore out a warrant against E. M. Carr, Frank Hanford, Thomas Burke and L. A. Banks, members of the Home Guards, charging them with murder. The warrant has never been served, as martial law was proclaimed immediately after the shooting. However, Carr, Hanford and Burke asked of Gen. Gibbon and received permission to stand a preliminary examination. They accordingly presented themselves at Justice Hill's court, and finding no evidence against them, waived examination and asked to be released on bail.\" (OCR cleaned; complainant's name garbled.)",
+      "conflicts": "How the charge ended is not in the sources read."
+    },
+    {
+      "id": 23,
+      "claim": "On February 9, 1886, President Cleveland issued a second proclamation, ordering insurgents in Washington Territory to disperse by 6 p.m. on February 10.",
+      "source": "Proclamation 275, Feb. 9, 1886",
+      "url": "https://www.presidency.ucsb.edu/documents/proclamation-275-intent-use-force-against-unlawful-assemblages-the-territory-washington",
+      "tier": 1,
+      "evidence": "\"...do hereby command and warn all insurgents and all persons who have assembled at any point within the said Territory of Washington for the unlawful purposes aforesaid to desist therefrom and to disperse and retire peaceably to their respective abodes on or before 6 o'clock in the afternoon of the 10th day of February instant.\"",
+      "conflicts": null
+    },
+    {
+      "id": 24,
+      "claim": "Eight companies of the 14th Infantry, about 250 men under Lt. Col. de Russy per one Feb. 8 dispatch, were loaded on a steamer at Portland awaiting orders; Kinnear says Col. de Russy arrived at Seattle with the 14th Infantry on the morning of February 10, and General Gibbon's order to disperse took effect.",
+      "source": "The Salt Lake Herald, Feb. 9, 1886, p. 1; Kinnear memoir (1911)",
+      "url": "https://www.loc.gov/resource/sn85058130/1886-02-09/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "Salt Lake Herald (Portland, Feb. 8): \"Eight companies of the Fourteenth Infantry were placed on board the river steamer... this evening ready to go to Seattle as soon as orders come from the President. They number 250 men under the command of Lt. Col. De Russy.\" Kinnear: \"On the morning of Feb. 10th Col. deRussy came with the 14th Infantry. General Gibbon immediately issued his order to all disorderly persons to disperse, which had its effect.\" (OCR cleaned.)",
+      "conflicts": "HistoryLink 2745 says about 300 soldiers, eight companies of the 14th Infantry 'stationed in Vancouver (Clark County),' arrived at the City Dock in the afternoon of February 10. The page says about 250 and morning, and the record box notes the difference. The old page said 'some three hundred men' and 'the mayor called out every militia company'; the second is cut (the governor, not the mayor, called out the guards)."
+    },
+    {
+      "id": 25,
+      "claim": "Governor Squire revoked his martial-law proclamation on February 22; Mayor Henry Yesler wrote that the civil authorities should be allowed to resume their functions and that many disorderly persons had gone away in the previous two weeks.",
+      "source": "Seattle Daily Post-Intelligencer, Feb. 23, 1886, p. 1",
+      "url": "https://www.loc.gov/resource/sn83045611/1886-02-23/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "Yesler to Squire: \"Martial law having been declared within this city on the 8th day of the present month... it is my opinion that the time has arrived when the civil authorities should be allowed to resume their functions. Within the past two weeks many evil disposed persons have gone away.\" Squire: \"...I do hereby revoke and annul said proclamation... And on this, the birthday of Washington...\" (OCR cleaned.)",
+      "conflicts": "The pull quote on the page is Yesler's."
+    },
+    {
+      "id": 26,
+      "claim": "Gee Hee, resident partner of Wa Chong & Co., told the Post-Intelligencer that he had opened a free eating house since the Queen left and was feeding about sixty; that his firm had lost about $26,000 in the troubles; that all the Chinese would go if their fares were paid; that a canvass found 150 to 180 ready to leave on the Elder and perhaps 300 if tickets held; and that stoves and dishes were broken and property destroyed.",
+      "source": "Seattle Daily Post-Intelligencer, Feb. 14, 1886, p. 1",
+      "url": "https://www.loc.gov/resource/sn83045611/1886-02-14/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"Gee Hee, resident partner of the firm of Wa Chong & Co., replied: 'I think all the [Chinese] will go if you get their fares paid. The Chinese are very poor. Since the Queen left I have opened a free eating house... I feed about sixty for nothing... Since this trouble commenced our firm has lost $26,000... I have made a canvass of Chinatown, and think between 150 and 180 [Chinese] will be ready to leave on the Elder, and if the tickets hold out probably 300 will go... Their stoves and dishes broken and property destroyed.'\" (OCR cleaned; period term bracketed.)",
+      "conflicts": "The dollar figure ($26,000) and the 'about sixty' read clearly on the page image. The paper does not say 'Chin Gee Hee'; modern histories (HistoryLink 23547) name Chin Gee Hee as a partner of Wa Chong & Co., and this telling assumes it is the same man but does not rest on that."
+    },
+    {
+      "id": 27,
+      "claim": "The steamer George W. Elder sailed for San Francisco at 1 p.m. on Sunday, February 14, with 110 Chinese in the steerage.",
+      "source": "Seattle Daily Post-Intelligencer, Feb. 16, 1886, p. 4",
+      "url": "https://www.loc.gov/resource/sn83045611/1886-02-16/ed-1/?sp=4",
+      "tier": 1,
+      "evidence": "\"Passengers of the Elder. The steamship Geo. W. Elder sailed for San Francisco at 1 o'clock Sunday afternoon. She took 600 tons of coal, 1,900 sacks of oats and the following list of passengers... and three white men and 110 Chinese in the steerage.\" (OCR cleaned; period term for Chinese people bracketed.)",
+      "conflicts": null
+    },
+    {
+      "id": 28,
+      "claim": "Kinnear says the Seattle anti-Chinese committee members were indicted under a federal civil-rights statute, and that the trial before Judge Greene took two weeks and ended in a verdict of acquittal.",
+      "source": "George Kinnear, memoir (1911)",
+      "url": "https://en.wikisource.org/wiki/Anti-Chinese_Riots_At_Seattle",
+      "tier": 1,
+      "evidence": "\"The Seattle committee included Mrs. Kenworthy, McMillin, G. Venable Smith, John Keane and a number of others, all of whom were indicted by the Grand Jury under a United States statute commonly referred to as the Civil Rights Bill... The trial of the case before Judge Green and a jury consumed two weeks and ended in a verdict of acquittal.\"",
+      "conflicts": "Single source for both the indictment and the trial; Kinnear was a founder of the Home Guard. The page attributes both to him."
+    },
+    {
+      "id": 29,
+      "claim": "HistoryLink counts an estimated 950 Chinese in Seattle in 1885 (about 10 percent of the city), 350 to 400 by the start of February 1886 (more than half having left on their own), and about twenty years for the Chinese population to return to its 1885 level.",
+      "source": "HistoryLink.org essay 2745",
+      "url": "https://www.historylink.org/file/2745",
+      "tier": 3,
+      "evidence": "\"By 1885, there were an estimated 950 Chinese in Seattle -- roughly 10 percent of the city's population... As February 1886 got underway, more than half of the Chinese who had been in Seattle a year earlier had left on their own, which left between 350 and 400 in the city... it took 20 years for Seattle's Chinese population to return to its 1885 levels.\"",
+      "conflicts": "Tier 3; HistoryLink does not cite a census for the estimate. Stated as 'HistoryLink counts' on the page."
+    },
+    {
+      "id": 30,
+      "claim": "In 1993 the Tacoma City Council passed Resolution 32415 to make amends for the 1885 expulsion; a Chinese commemorative park was planned on Commencement Bay; the Chinese Reconciliation Park now stands on the Tacoma waterfront.",
+      "source": "HistoryLink.org essay 4132; The Urbanist, June 16, 2021",
+      "url": "https://historylink.org/File/4132",
+      "tier": 3,
+      "evidence": "HistoryLink: \"On November 30, 1993, the Tacoma City Council approves the Chinese Reconciliation Resolution (Resolution 32415) to make amends for the 1885 expulsion... a Chinese Commemorative park and international pavilion will be built at the former National Guard site on Commencement Bay.\" The Urbanist (2021) describes the existing park.",
+      "conflicts": "No official park page was reachable; the City of Tacoma search result was a generic projects page. Stated lightly in the prose."
+    },
+    {
+      "id": 31,
+      "claim": "The Wing Luke Museum is in Seattle's Chinatown-International District and presents the history of Asian Americans and Pacific Islanders.",
+      "source": "Wing Luke Museum, About Us",
+      "url": "https://www.wingluke.org/about",
+      "tier": 2,
+      "evidence": "\"The Wing Luke Museum is an art and history museum in Seattle, Washington, United States, which focuses on the culture, art and history of Asian Americans, Native Hawaiians, and Pacific Islanders. It is located in Seattle's Chinatown-International District.\"",
+      "conflicts": "The museum page does not say which exhibits cover 1886; the prose says only that it is in the neighborhood."
+    },
+    {
+      "id": 32,
+      "claim": "HistoryLink places Seattle's Chinatown of February 1886 'in the vicinity of the red-light district,' which it identifies as Pioneer Square's 'lava beds' between Yesler Way and Jackson Street near 2nd and 3rd avenues, and says the Chinese were taken to the Ocean Dock at the foot of Main Street.",
+      "source": "HistoryLink essay 2745, 'Mobs forcibly expel most of Seattle's Chinese residents beginning on February 7, 1886'",
+      "url": "https://www.historylink.org/file/2745",
+      "tier": 3,
+      "evidence": "\"...an anti-Chinese meeting was held at the Bijou Theater in the 'lava beds,' Pioneer Square's red-light district located between Yesler Way and Jackson Street near 2nd and 3rd avenues... spread out through Chinatown, which was located in the vicinity of the red-light district... The residents and their belongings were then taken to the Ocean Dock at the foot of Main Street, where the steamer Queen of the Pacific (Queen) was docked.\"",
+      "conflicts": "HistoryLink says 'in the vicinity of,' not a street boundary for Chinatown; the page repeats that wording. Not described as waterfront Chinatown; the earlier draft's 'Pioneer Square waterfront' wording is cut."
+    }
+  ],
+  "leads_not_used": [
+    {
+      "item": "'The mob swelled past a thousand, some accounts say fifteen hundred.'",
+      "status": "No period source read gives a crowd count; cut. (The headline-style '1,500' in the old dek is unsupported.)"
+    },
+    {
+      "item": "'Seattle's Knights of Labor went to get it.'",
+      "status": "Contradicted by the Oregonian special of Feb. 7; corrected."
+    },
+    {
+      "item": "'They called it the Tacoma Method' (pull quote).",
+      "status": "Not found as a period quotation; the phrase appears in later histories. Cut. Possibly from George Dudley Lawson in the Overland Monthly; not confirmed."
+    },
+    {
+      "item": "Washington State University / UPS exhibit figures for Tacoma (two men died of exposure; mob of 500; eight miles; 140 miles walking).",
+      "status": "Not found in any period source read. Not used."
+    },
+    {
+      "item": "'The mayor called out every militia company.'",
+      "status": "The governor ordered out the companies and declared martial law; the mayor's letter shows he asked for the end of martial law. Cut."
+    },
+    {
+      "item": "'George Reese' as the dead man.",
+      "status": "Not found; the dead man is Charles G. Stewart. Corrected."
+    },
+    {
+      "item": "Seattle P-I Feb. 9, 1886, p. 3: Stewart's own dying statement.",
+      "status": "OCR too poor to quote reliably; used only to confirm the name. A clean transcription would add a first-person source."
+    },
+    {
+      "item": "Rumor in the Indianapolis Journal that the Seattle plan was made in Tacoma and that Tacoma's mayor was in Seattle 'engineering' it.",
+      "status": "Hearsay in a wire report; not used."
+    },
+    {
+      "item": "Rev. L. A. Banks, Judge Thomas Burke, E. M. Carr and Frank Hanford as Home Guard defendants.",
+      "status": "Used from the P-I; Kinnear's own account names C. H. Hanford as the assistant U.S. attorney, which may be a different Hanford."
+    },
+    {
+      "item": "The Chinese side's own testimony (letters, claims, the Chinese minister's protests, indemnity claims later paid by Congress).",
+      "status": "Not reached in this pass. A lead for the tale's next revision."
+    }
+  ],
+  "period_photos": [
+    {
+      "item": "University of Washington Libraries and MOHAI photographs of Seattle's Chinatown and the Ocean Dock, 1880s; Washington State Historical Society Tacoma photographs of Chinatown.",
+      "status": "Rights unchecked; none selected. The hero is a diorama illustration, not a period photograph."
+    }
+  ],
+  "verification": {
+    "checker": "independent subagent (separate from the writer); opened every claim's source",
+    "rounds": [
+      {
+        "round": 1,
+        "date": "2026-12-15",
+        "result": "FAIL",
+        "fails": [
+          "Repoint ledger claims 3 and 4 to the Astorian url (Standard p2 does not contain the 197 and 700 figures); correct claim 2's 'same wire in the Washington Standard'",
+          "Fix 'That afternoon Squire declared martial law' (it was Monday Feb 8, but the sentence follows Tuesday 3 a.m.)",
+          "Fix 'stand where it happened... Chinatown-International District'",
+          "Fix hot-water hose causal wording",
+          "Paraphrase Kinnear's motive accurately",
+          "Disclose source disagreements: shooting (order vs seized guns), hollow-square duration, warrant count 4 vs 5, fire day",
+          "Attribute the committee indictment to Kinnear",
+          "Remove 'Heathens Held Up' headline from the sources link text",
+          "Cut 'who had no reason to flatter Tacoma' and 'proud'",
+          "Retitle h1 ('Night'); replace the current dek"
+        ]
+      },
+      {
+        "round": 2,
+        "date": "2026-12-16",
+        "result": "FAIL",
+        "fails": [
+          "Claim 26 evidence misquote ('I had about sixty' -> 'I feed about sixty') and prose 'had fed' -> 'was feeding'",
+          "'sworn out, by the Post-Intelligencer' -> 'by the Post-Intelligencer's account'",
+          "Ledger and source the Pioneer Square statement (or soften); Chinatown was not 'on the waterfront'",
+          "Record box: drop 'in fact' on who fired, and align the troop-arrival line with the body",
+          "Do not adopt 'tried to drive out' for the h1",
+          "Apply the approved dek to stories.json; headline still 'The Night'"
+        ]
+      },
+      {
+        "round": 3,
+        "date": "2026-12-16",
+        "result": "PASS",
+        "fails": [
+          "None blocking the page, provided the headline change is made as proposed. Housekeeping: the file's h1 is still 'The Night They Drove Out Chinatown' and stories.json still has the old headline and the 1,500 dek; if the h1 changes, update link text in city-of-destiny-vs-emerald-city.html (line 93) and Tale 14's Related Tales."
+        ]
+      }
+    ],
+    "headline": "2026-12-16: Kevin approved the new h1/title: 'The Week Seattle Drove Out Its Chinese Neighbors'."
+  }
+}

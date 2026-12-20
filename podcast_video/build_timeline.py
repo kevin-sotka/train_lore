@@ -169,6 +169,10 @@ def fmt_ts(t, srt=True):
     return f"{h}:{m:02d}:{int(s):02d}" if h else f"{m}:{int(s):02d}"
 
 
+def fmt_hms(t):
+    return f"{int(t // 3600):02d}:{int(t % 3600 // 60):02d}:{int(t % 60):02d}"
+
+
 def piece_tokens(tag, text, words_path, offset):
     """Tokens for a narrator clip (intro, sources, outro), timed by its own transcript, shifted onto the episode."""
     if not os.path.exists(words_path):
@@ -258,7 +262,8 @@ def main(slug):
             f.write(f"{i}\n{fmt_ts(c['s'])} --> {fmt_ts(c['e'])}\n{' '.join(w['w'] for w in c['words'])}\n\n")
     with open(os.path.join(out, "chapters.txt"), "w") as f:
         for c in chapters:
-            f.write(f"{fmt_ts(c['at'], srt=False)} {c['title']}\n")
+            # Adobe Express chapter editor format: HH:MM:SS - Title (also valid for YouTube descriptions)
+            f.write(f"{fmt_hms(c['at'])} - {c['title'].replace(' - ', ': ')}\n")
     print(f"{len(toks)} words, {unmatched} non-exact alignment spans in the tale, {len(captions)} captions, "
           f"{len(scenes)} scenes, {total:.1f}s at {fps}fps" + (" (full mix)" if mix else ""))
     print(open(os.path.join(out, "chapters.txt")).read())

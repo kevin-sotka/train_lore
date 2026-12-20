@@ -1,0 +1,314 @@
+{
+  "post": "stories/henry-villard-rise-and-fall.html",
+  "question": "How did Henry Villard take the Northern Pacific with a 'blind pool', and how did he lose it within months of the 1883 last spike?",
+  "researched": "2026-12-14",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Villard was born Ferdinand Heinrich Gustav Hilgard at Speyer, Rhenish Bavaria, April 10, 1835.",
+      "source": "Memoirs of Henry Villard, vol. 1 (1904): chronology and introduction (compiled from his papers; published posthumously)",
+      "url": "https://archive.org/details/memoirshenry01villrich",
+      "tier": 2,
+      "evidence": "\"1835. April 10. Born at Speyer, Rhenish Bavaria.\"; \"Ferdinand Heinrich Gustav Hilgard\"",
+      "conflicts": null
+    },
+    {
+      "id": 2,
+      "claim": "Fleeing a stern father rather than face him, he emigrated; he landed in New York October 18, 1853 (age 18), ignorant of English; the change of name to Villard came later, as something he thought would further his career.",
+      "source": "Memoirs of Henry Villard, vol. 1 (1904): chronology and introduction (compiled from his papers; published posthumously)",
+      "url": "https://archive.org/details/memoirshenry01villrich",
+      "tier": 2,
+      "evidence": "\"Rather than proceed to Zweibrücken and throw himself upon the clemency of a parent who had never treated him otherwise than sternly ... Henry decided upon migration to a foreign country ... this he later thought could be furthered by a change of name.\"; chronology: \"October 18. Lands in New York.\"; he arrived with \"empty purse, ignorant of the English language\"",
+      "conflicts": "Old tale: 'a father who had washed his hands of him'; reworded. The memoir says 'he later thought' a name change would help, so the tale no longer has him landing under the new name."
+    },
+    {
+      "id": 3,
+      "claim": "He reported the Lincoln-Douglas debates (1858) and was the Associated Press reporter at Springfield, Illinois, in 1860-61 (age 25), then a Civil War correspondent.",
+      "source": "Memoirs of Henry Villard, vol. 1 (1904): chronology and introduction (compiled from his papers; published posthumously)",
+      "url": "https://archive.org/details/memoirshenry01villrich",
+      "tier": 2,
+      "evidence": "\"1858. Reports Lincoln-Douglas debates in Illinois.\"; \"1860-61. Reporter for the Associated Press at Springfield, Illinois.\"; \"1861 ... July 21. Witnesses first battle of Bull Run\"; \"Becomes Washington war correspondent of the N. Y. Tribune.\"",
+      "conflicts": null
+    },
+    {
+      "id": 4,
+      "claim": "In 1873 he joined the committee of German bondholders of the Oregon & California Railroad; in 1874 he was their delegate to the United States and travelled to Oregon (July 1874), reported, and returned to Germany.",
+      "source": "Memoirs of Henry Villard, vol. 1 (1904): chronology and introduction (compiled from his papers; published posthumously); Memoirs of Henry Villard, vol. 2 (1904): narrative of his business career (dictated/compiled from his papers; published posthumously)",
+      "url": "https://archive.org/details/memoirshenry02villrich",
+      "tier": 2,
+      "evidence": "Chronology: \"1873. Joins committees of bondholders of Oregon & California R. R. Co. ... 1874. Their delegate to the United States.\" Vol. 2: \"Mr. Villard started with his companion from San Francisco about the middle of July for Oregon\"; \"Soon after his return to the Atlantic coast, he sailed for Germany, to report in person\"",
+      "conflicts": "Chronology lists '1876. First visit to Oregon' but the vol. 2 narrative (headed 1874) describes the 1874 trip to Portland. Old tale said he stayed instead of reporting home; corrected."
+    },
+    {
+      "id": 5,
+      "claim": "In 1879 he bought up the Columbia River steamboat companies (Oregon Steam Navigation Co. and the Oregon steamship properties) and conceived the Oregon Railway & Navigation Company.",
+      "source": "Memoirs of Henry Villard, vols. 1 and 2 (1904)",
+      "url": "https://archive.org/details/memoirshenry02villrich",
+      "tier": 2,
+      "evidence": "Vol. 1 chronology: \"1879. Victorious over Gould.— Buys out creditors of the Oregon Steamship Co. and the Oregon Steam Navigation Co.— Conceives the Oregon Railway & Navigation Co.\" Vol. 2: Villard \"secured for $100,000 cash an option till October 1, to call for 40,320 Navigation shares\"; \"the acquisition of all the Oregon steamship properties\"; index: \"buys out Oregon Steam Navigation Co.\"",
+      "conflicts": null
+    },
+    {
+      "id": 6,
+      "claim": "The Columbia Gorge was the water-level route through the Cascades.",
+      "source": "HistoryLink.org Essay 8740 (via ledger/columbia-gorge-two-railroads.json claim 2)",
+      "url": "https://www.historylink.org/File/8740",
+      "tier": 3,
+      "evidence": "\"the gorge was the only place in the entire state of Washington that offered a way across the Cascades without significant changes in elevation\"",
+      "conflicts": null
+    },
+    {
+      "id": 7,
+      "claim": "The Northern Pacific had a federal land grant.",
+      "source": "Helena Weekly Herald, April 14, 1881, p. 4",
+      "url": "https://www.loc.gov/resource/sn84036143/1881-04-14/ed-1/?sp=4",
+      "tier": 1,
+      "evidence": "\"The govemmenment land grant is expected to build the road\"; \"the government subsidy of seventy-five millions worth of land\"",
+      "conflicts": "OCR spelling as printed."
+    },
+    {
+      "id": 8,
+      "claim": "After the Northern Pacific sold $40 million of bonds (late 1880), Villard feared his company would be struck 'in its vital part' by the NP main line continuing down the Columbia.",
+      "source": "Memoirs of Henry Villard, vol. 2 (1904): narrative of his business career (dictated/compiled from his papers; published posthumously)",
+      "url": "https://archive.org/details/memoirshenry02villrich",
+      "tier": 2,
+      "evidence": "\"The fear, indeed, was justified that his company would be struck in its vital part by the continuance of the Northern Pacific main line down the Columbia.\"",
+      "conflicts": null
+    },
+    {
+      "id": 9,
+      "claim": "In February 1881 he issued a confidential circular to about fifty persons asking subscriptions to an $8,000,000 fund for an enterprise whose nature he would disclose on or before May 15, 1881; he would contribute a large part himself.",
+      "source": "Memoirs of Henry Villard, vol. 2 (1904): narrative of his business career (dictated/compiled from his papers; published posthumously)",
+      "url": "https://archive.org/details/memoirshenry02villrich",
+      "tier": 2,
+      "evidence": "\"he decided, in February, 1881, to call on his supporters generally for further funds in such a manner as not to disclose the object ... he issued a confidential circular to about fifty persons, informing them that they were desired to subscribe towards a fund of $8,000,000, to which he himself would contribute a large part, in order to enable him to lay the foundation of a certain enterprise the exact nature of which he would disclose on or before May 15, 1881.\"",
+      "conflicts": "Old record box said sources differ ($8M sought; $12M-$20M raised). Memoir: $8M first fund, then $12M more in June, $20M cash in all for the Oregon & Transcontinental. The circular went to 'about fifty persons', his 'supporters generally'; New York bankers appear among the later applicants (claim 11), so the tale says 'about fifty of his backers'."
+    },
+    {
+      "id": 10,
+      "claim": "Subscribers received a receipt that did not say what the money was for beyond a 'Purchasing Syndicate'.",
+      "source": "Memoirs of Henry Villard, vol. 2 (1904): narrative of his business career (dictated/compiled from his papers; published posthumously)",
+      "url": "https://archive.org/details/memoirshenry02villrich",
+      "tier": 2,
+      "evidence": "\"Received this day from ... as his contribution to ... the transactions of a Purchasing Syndicate to be formed with a capital of $8,000,000 ... for the acquisition of properties, real, personal and mixed\"",
+      "conflicts": null
+    },
+    {
+      "id": 11,
+      "claim": "One-third of those asked signed for the full amount before the paper reached the rest; within 24 hours more than twice the amount was applied for; leading New York bankers protested when refused larger shares.",
+      "source": "Memoirs of Henry Villard, vol. 2 (1904): narrative of his business career (dictated/compiled from his papers; published posthumously)",
+      "url": "https://archive.org/details/memoirshenry02villrich",
+      "tier": 2,
+      "evidence": "\"One-third of the persons and firms appealed to signed the full amount asked for before the subscription-paper could reach the other two-thirds ... within twenty-four hours of the issue of the circular, more than twice the amount offered was applied for ... including some of the first bankers of New York, of whom several protested angrily when refused.\"",
+      "conflicts": "Old tale: 'in a matter of hours'; reworded to 'inside of twenty-four hours'."
+    },
+    {
+      "id": 12,
+      "claim": "Subscribers first learned the plan at a meeting on June 24, 1881; the Oregon & Transcontinental Company was then formed.",
+      "source": "Memoirs of Henry Villard, vol. 2 (1904): narrative of his business career (dictated/compiled from his papers; published posthumously)",
+      "url": "https://archive.org/details/memoirshenry02villrich",
+      "tier": 2,
+      "evidence": "\"The promised accounting was postponed until June 24, when the subscribers met by invitation of Mr. Villard in his offices, and received for the first time full explanations of his plan\"",
+      "conflicts": null
+    },
+    {
+      "id": 13,
+      "claim": "Wall Street dubbed it the 'blind pool'; memoir calls it a feat 'without precedent or parallel'.",
+      "source": "Memoirs of Henry Villard, vol. 2 (1904): narrative of his business career (dictated/compiled from his papers; published posthumously)",
+      "url": "https://archive.org/details/memoirshenry02villrich",
+      "tier": 2,
+      "evidence": "\"This unique financial feat, without precedent or parallel, gained for Mr. Villard much of the kind of reputation which he least coveted. Wall Street dubbed it the 'blind pool,'\"",
+      "conflicts": "Old tale: 'The newspapers named it'; corrected."
+    },
+    {
+      "id": 14,
+      "claim": "The press used the term 'blind pool' for Villard's scheme to control the Northern Pacific.",
+      "source": "The Daily Enterprise (Livingston, Mont.), Dec. 20, 1883, p. 2; Helena Weekly Herald, Apr. 14, 1881, p. 4",
+      "url": "https://www.loc.gov/resource/sn85053382/1883-12-20/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"one of the parties to the famous blind pool scheme by which Villard secured control of the Northern Pacific.\"",
+      "conflicts": null
+    },
+    {
+      "id": 15,
+      "claim": "Villard had bought NP stock secretly on the open market; after litigation a new board with a majority of Oregon & Transcontinental representatives was agreed and elected at the September annual meeting.",
+      "source": "Memoirs of Henry Villard, vol. 2 (1904): narrative of his business career (dictated/compiled from his papers; published posthumously)",
+      "url": "https://archive.org/details/memoirshenry02villrich",
+      "tier": 2,
+      "evidence": "\"the purchase at reasonable figures in the open market of the large amount of the two stocks he needed. He therefore determined to begin by buying as secretly as possible\"; \"A new board of directors was agreed upon, with a majority of representatives of the Oregon & Transcontinental, and elected at the annual meeting in September\"",
+      "conflicts": null
+    },
+    {
+      "id": 16,
+      "claim": "Villard was elected president of the Northern Pacific in September 1881.",
+      "source": "Helena Weekly Herald, Sept. 22, 1881, p. 7",
+      "url": "https://www.loc.gov/resource/sn84036143/1881-09-22/ed-1/?sp=7",
+      "tier": 1,
+      "evidence": "\"At the recent meeting of the Northern Pacific directors in New York the following officers were elected: President, Henry Villard; Vice President, Thomas F. Oakes\"",
+      "conflicts": null
+    },
+    {
+      "id": 17,
+      "claim": "On September 8, 1883, the completion of the Northern Pacific was celebrated where the eastern and western construction met; over 300 guests were invited; Grant and the German minister were among them.",
+      "source": "\"A Gold Spike,\" Portland Daily Press, Sept. 10, 1883, p. 1",
+      "url": "https://www.loc.gov/resource/sn83016025/1883-09-10/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"Gold Spike, Mont., Sept. 8.—To-day the completion of the Northern Pacific railroad was celebrated at this point, where the working parties from Lake Superior and from the Pacific at last came together ... Over 300 guests had been invited ... Gen. Grant, the Hon. William M. Evarts, Secretary Teller and Herr Von Brun, the German minister, were among the most distinguished guests\"",
+      "conflicts": "This report also says the last spike was 'an ingot of gold, was driven by President Villard's daughter, with a silver hammer'; contradicted by claims 18-19. Tale reports that some papers wrote it up as golden."
+    },
+    {
+      "id": 18,
+      "claim": "The ceremony site was between Garrison and Gold Creek; Grant, called for by the crowd, made a few remarks; the last spike was driven home at sunset by H. C. Davis, who drove the first spike on the road, and it was that same first spike; crowd 3,000-5,000.",
+      "source": "Associated Press dispatch (Helena), The Austin Weekly Statesman, Sept. 13, 1883, p. 7",
+      "url": "https://www.loc.gov/resource/sn86088296/1883-09-13/ed-1/?sp=7",
+      "tier": 1,
+      "evidence": "\"Between Garrison and Gold creek, Northern Pacific railway\"; \"There were loud cries for Grant, and as the general came forward the air was rent with cheers. He made a few remarks\"; \"The last spike was finally driven home by H. C. Davis, assistant general passenger agent of the road, who drove the first spike on the opening of the road, and this spike was the one first driven by him. The end was reached as the sun was setting behind the mountains.\"",
+      "conflicts": "OCR cleaned. Old tale said Grant stood 'with a spike maul in his hands'; not supported; corrected."
+    },
+    {
+      "id": 19,
+      "claim": "Villard's memoir: the last spike was not golden but the very first one driven on the Minnesota Division; ministers of Great Britain, Germany and Austria and English lords and judges were among the guests; special trains came from the East.",
+      "source": "Memoirs of Henry Villard, vol. 2 (1904): narrative of his business career (dictated/compiled from his papers; published posthumously)",
+      "url": "https://archive.org/details/memoirshenry02villrich",
+      "tier": 2,
+      "evidence": "\"The act of driving the last spike (not a golden one, as the press had it, but the very first one driven in 1872 on the Minnesota Division)\"; \"Two special trains started from the Atlantic; one was added at Chicago, and another at the Twin Cities. The Ministers of Great Britain, Germany, and Austria were of the party. From England, Lord Justice Bowen ... Lord (now Earl) Carrington\"",
+      "conflicts": "Memoir dates the spike to 'September 3' and says Villard himself hammered it; period reports give Sept. 8 and H. C. Davis. Tale follows the period date and attributes the Davis account to the AP. Memoir's '1872' for the first spike is not used."
+    },
+    {
+      "id": 20,
+      "claim": "Seattle prepared for Villard's Sept. 14, 1883 visit with cleaned streets, arches, evergreen trees and bunting for miles; he came by steamer from Tacoma with an escort of more than a score of steam vessels; the receptions at Portland, Tacoma and Seattle had enthusiastic popular participation.",
+      "source": "HistoryLink.org Essay 2561 (quotes Thomas Prosch); Memoirs of Henry Villard, vol. 2 (1904): narrative of his business career (dictated/compiled from his papers; published posthumously)",
+      "url": "https://www.historylink.org/File/2561",
+      "tier": 3,
+      "evidence": "HistoryLink: \"On September 14, 1883, Northern Pacific Railroad president Henry Villard ... came to town not by rail but aboard the steamship Queen of the Pacific ... They thoroughly cleaned the streets and adorned them for miles with arches ..., evergreen trees, bunting\". Memoir: \"In Tacoma ... they embarked for Seattle ... Seattle was reached with an escort of more than a score of steam vessels.\" Memoir: \"The closing receptions at Portland, Tacoma, and Seattle were not surpassed by those at the eastern end of the Northern Pacific in lavishness of hospitality and in enthusiastic popular participation. In Tacoma, Mr. Villard put himself at the head of his guests ... to Commencement Bay, where they first saw the waters of the Pacific Ocean, and where they embarked for Seattle.\"",
+      "conflicts": "Seattle details tier 3 (Prosch quoted via HistoryLink); arrival by steamer from Tacoma confirmed in the memoir."
+    },
+    {
+      "id": 21,
+      "claim": "During the opening his stocks kept falling, worrying him so that he could only at times forget it during the festivities; the NP construction deficit grew.",
+      "source": "Memoirs of Henry Villard, vol. 2 (1904): narrative of his business career (dictated/compiled from his papers; published posthumously)",
+      "url": "https://archive.org/details/memoirshenry02villrich",
+      "tier": 2,
+      "evidence": "\"The decline in his stocks had continued, and worried him so much while away that he could only at times forget, during the festivities of the opening of the road, the dangers that threatened him. The Northern Pacific construction deficit had assumed still larger proportions.\"",
+      "conflicts": "Replaces the old 'turned to marble' telegram scene, which could not be traced to a period source (see leads_not_used)."
+    },
+    {
+      "id": 22,
+      "claim": "On January 4, 1884, the NP directors' annual meeting read Villard's letter resigning the presidency, citing nervous prostration and the company's interests; pull quote from the letter.",
+      "source": "\"Mr. Villard Retires\" (New York, Jan. 4), The Indianapolis Journal, Jan. 5, 1884, p. 1",
+      "url": "https://www.loc.gov/resource/sn82015679/1884-01-05/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"New York, Jan. 4.—The annual meeting of the board of directors of the Northern Pacific railroad was held ... to-day ... 'I hereby offer my resignation as president of your board ... I am suffering from a nervous prostration ... the interests of the company call for a severance of my connection with it ... I am consoled by an abiding confidence that the future will completely vindicate all I have done.'\"",
+      "conflicts": "Sept. 8, 1883 to Jan. 4, 1884 is just under four months ('Not four months')."
+    },
+    {
+      "id": 23,
+      "claim": "The resignation was promptly accepted.",
+      "source": "The Daily Enterprise (Livingston, Mont.), Jan. 7, 1884, p. 2",
+      "url": "https://www.loc.gov/resource/sn85053382/1884-01-07/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"The news of Villard's formal resignation of the presidency of the Northern Pacific and its prompt acceptance by the directors is contained in this issue.\"",
+      "conflicts": null
+    },
+    {
+      "id": 24,
+      "claim": "After resigning he moved into his new Madison Avenue house for economy's sake and later sold it (1886); his Portland hotel's completion was delayed for years.",
+      "source": "Memoirs of Henry Villard, vol. 2 (1904): narrative of his business career (dictated/compiled from his papers; published posthumously)",
+      "url": "https://archive.org/details/memoirshenry02villrich",
+      "tier": 2,
+      "evidence": "\"shortly after his resignation, he had moved with his family into his large private residence behind the cathedral on Madison Avenue ... he did so for reasons of economy\"; \"a cable offer from Whitelaw Reid for his residence on Madison Avenue, which had been vainly offered for sale ... a sale was effected\"; \"Its completion was delayed for some years, but 'The Portland' stands to-day\"",
+      "conflicts": null
+    },
+    {
+      "id": 25,
+      "claim": "He re-entered the NP board in 1887-88; was president of Edison General Electric (organized April 1889) until 1892, when it was consolidated into General Electric, which he opposed; owned the New York Evening Post and The Nation from 1881; died 1900.",
+      "source": "Memoirs of Henry Villard, vol. 1 (1904): chronology and introduction (compiled from his papers; published posthumously); Memoirs of Henry Villard, vol. 2 (1904): narrative of his business career (dictated/compiled from his papers; published posthumously)",
+      "url": "https://archive.org/details/memoirshenry02villrich",
+      "tier": 2,
+      "evidence": "Chronology: \"1887-88. Re-enters the Northern Pacific board.\"; \"1881 ... Buys the New York Evening Post and Nation.\"; \"1900. Dies November 12.\" Vol. 2: \"Edison General Electric Company, organized in April, 1889 ... He became president of it, and remained such until the summer of 1892 ... consolidation ... with the Thomson-Houston Electric Company as the General Electric Company, of which he disapproved.\"",
+      "conflicts": null
+    },
+    {
+      "id": 26,
+      "claim": "Villard intervened to save the Territorial University of Washington; his donation kept it from closing.",
+      "source": "Memoirs of Henry Villard, vol. 2 (1904): narrative of his business career (dictated/compiled from his papers; published posthumously); University of Washington Magazine, Dec. 2003",
+      "url": "https://magazine.washington.edu/henry-villard-the-donor-who-saved-the-u/",
+      "tier": 2,
+      "evidence": "Memoir: \"he intervened to save the Territorial University of Washington from suspension\". UW Magazine: \"Villard, whose donation saved the UW from closing in 1882.\"",
+      "conflicts": "UW Magazine dates it 1882; the memoir places it about 1883. Tale and record say 'the early 1880s'."
+    },
+    {
+      "id": 27,
+      "claim": "Comparison: Hill built in stages and came through the Panic of 1893 solvent.",
+      "source": "ledger/james-j-hill-empire-builder.json claims 7 and 22",
+      "url": "ledger/james-j-hill-empire-builder.json",
+      "tier": 2,
+      "evidence": "MNHS: \"Hill built in stages\"; HistoryLink: \"leaving the Great Northern the only solvent transcontinental line.\"",
+      "conflicts": null
+    },
+    {
+      "id": 28,
+      "claim": "Villard returned: in 1876 he was president of the Oregon & California Railroad and the Oregon Steamship Co.; the Oregon Steam Navigation property he bought in 1879 included side- and stern-wheel steamers and twenty-one miles of portage railroads.",
+      "source": "Memoirs of Henry Villard, vol. 1 chronology and vol. 2 (1904)",
+      "url": "https://archive.org/details/memoirshenry02villrich",
+      "tier": 2,
+      "evidence": "Vol. 1: \"1876. First visit to Oregon.— President of Oregon & California R. R. Co. and of Oregon Steamship Co.\" Vol. 2: \"an inventory of the company's properties was produced, aggregating $3,320,000, including a fleet of side- and stern-wheel steamers and the twenty-one miles of portage railroads.\"",
+      "conflicts": "The vol. 1 chronology calls 1876 the 'first visit to Oregon', while vol. 2 narrates a July 1874 trip to Portland (claim 4); the tale follows vol. 2 for 1874."
+    }
+  ],
+  "leads_not_used": [
+    {
+      "item": "Seattle dock scene: a fistful of telegrams, a newspaperman who saw him 'turn to marble' with 'a terrible look of agony'.",
+      "status": "Not found in Chronicling America, the memoirs, or HistoryLink 2561; origin untraced. Cut."
+    },
+    {
+      "item": "Grant 'standing at the rail with a spike maul in his hands'.",
+      "status": "Contradicted by AP report (Grant spoke; H. C. Davis drove the spike). Cut."
+    },
+    {
+      "item": "Spike 'dug up and carried west'.",
+      "status": "Not in sources; cut. Sources say only that it was the first spike."
+    },
+    {
+      "item": "Blind pool total of $16-20 million; 'about 60 percent' of NP common.",
+      "status": "Memoir gives $8M then $12M more ($20M cash) for the Oregon & Transcontinental; the 60 percent figure was not confirmed. Not used."
+    },
+    {
+      "item": "Villard 'stayed' in Oregon in 1874.",
+      "status": "Memoir: he reported in Germany after the 1874 trip and returned in 1876. Corrected."
+    },
+    {
+      "item": "The Oregon Encyclopedia article on Villard.",
+      "status": "Could not be fetched; removed from sources."
+    }
+  ],
+  "period_photos": [
+    {
+      "item": "F. Jay Haynes photographs of the Sept. 8, 1883 last-spike ceremony (Montana Historical Society); Villard arch on Commercial Street, Seattle, Sept. 14, 1883 (Paul Dorpat collection, per HistoryLink 2561)",
+      "status": "Rights unchecked."
+    }
+  ],
+  "verification": {
+    "checker": "independent subagent (separate from the writer); opened every claim's source",
+    "rounds": [
+      {
+        "round": 1,
+        "date": "2026-12-14",
+        "result": "FAIL",
+        "fails": [
+          "Ledger or trim 'came back ... took the whole thing over ... Portage roads' (memoir v1 chronology 1876; v2 'twenty-one miles of portage railroads').",
+          "'came across the water ... with ... a new name': the source says the name change came 'later'. Reword.",
+          "'about fifty of the money men of New York': the source says 'about fifty persons'. Drop or soften 'of New York'.",
+          "'the whole place turned out to cheer': add the memoir's 'enthusiastic popular participation' to claim 20, or cut.",
+          "Advisory (not blocking): the meta description says Villard 'drove its last spike in 1883'. The memoir says he did, but the tale's body follows the AP (H. C. Davis drove it). Consider 'saw its last spike driven in 1883' for consistency. 'Resigned four months later' is fine (Sept. 8 to Jan. 4, just under four months; the body says 'Not four months'). The h1 is fine. The sources list omits HistoryLink 8740 (claim 6)."
+        ]
+      },
+      {
+        "round": 2,
+        "date": "2026-12-14",
+        "result": "PASS",
+        "fails": []
+      }
+    ]
+  }
+}

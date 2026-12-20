@@ -1,0 +1,673 @@
+{
+  "post": "stories/wellington-avalanche.html",
+  "question": "What actually happened to the two trains at Wellington in February and March 1910, how many died, who decided what, and what did the inquest and courts find?",
+  "researched": "2026-12-17",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "The avalanche came at about 1:30 a.m. on March 1, 1910, in an electrical storm with wind, thunder and lightning.",
+      "source": "Topping v. Great Northern Railway Co., 81 Wash. 166, 142 Pac. 425 (Wash. 1914) (opinion of Justice Mount)",
+      "url": "https://hallapproved.com/wa/cases/supreme/1914/4926238/",
+      "tier": 1,
+      "evidence": "\"...where it remained until February 28th, or the morning of March 1st at about 1:30 o'clock, when an avalanche of snow swept down the mountainside\"; \"At that time, there was an unusual storm raging: wind, thunder, lightning, and excessive snow.\"",
+      "conflicts": "Times differ: 0120 hours (Forest Service), \"a little after 1 a.m., according to a survivor\" (National Register), \"about 1:30\" (court). The Seattle Star of March 3, 1910, p. 10 (headline \"HOUR OF SLIDE FIXED AT 43\") reported: \"The time of the slide has been determined as 1:43 a.m. Tuesday... A watch found on one dead engineer had stopped at 1:43, and this hour is now accepted as the time of the disaster.\" (OCR is poor: the deck reads \"FIXED AT 43\", the first line \"1; 13 a. m.\" and the watch line \"1:4.1\"; 1:43 is the reading the headline supports.) The old page gave 1:42 a.m. The page now says 'about half past one' in the opening and body (the court's clock) and lists 1:20, 'a little after 1' and 1:43 as the disagreeing times in the record box. Chronicling America OCR cleaned of obvious errors."
+    },
+    {
+      "id": 2,
+      "claim": "96 people died and 22 survived.",
+      "source": "\"No. 10-1 Wellington, Washington, 23 February 1910,\" in Avalanche Accidents in the United States, 1910-1966, U.S. Forest Service (Alta Avalanche Study Center), January 1967",
+      "url": "https://archive.org/download/CAT76673126/CAT76673126.pdf",
+      "tier": 2,
+      "evidence": "\"March 1 - At 0120 hours, the slope above the trains avalanched, killing 96 persons.\" \"This was the last of the survivors, 22 in all.\" National Register: \"eventually 150 workers were on the scene; 96 persons had died and but 22 survived\" (https://npgallery.nps.gov/NRHP/GetAsset/ccbfa180-5efc-4616-aeb1-1d1668004a6d).",
+      "conflicts": "HistoryLink says 23 survivors; the Forest Service, National Register and the Queen Anne roster (22 names) all say 22. The page uses 22."
+    },
+    {
+      "id": 3,
+      "claim": "The two trains were Great Northern No. 25, a passenger local from Spokane, and No. 27, a fast mail.",
+      "source": "Stevens Pass Historic District, National Register of Historic Places Inventory-Nomination Form, National Park Service",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/ccbfa180-5efc-4616-aeb1-1d1668004a6d",
+      "tier": 2,
+      "evidence": "\"Train No. 25, a passenger train originating in Spokane, and Train No. 27, a mail train, made their way west through the thickening weather.\" MOHAI finding aid: \"the 'Seattle Express' local passenger train No. 25 and Fast Mail train No. 27\".",
+      "conflicts": null
+    },
+    {
+      "id": 4,
+      "claim": "The title phrase 'White Death' for the slide: the Forest Service's 1967 account says 'the white death made its call.'",
+      "source": "\"No. 10-1 Wellington, Washington, 23 February 1910,\" in Avalanche Accidents in the United States, 1910-1966, U.S. Forest Service (Alta Avalanche Study Center), January 1967",
+      "url": "https://archive.org/download/CAT76673126/CAT76673126.pdf",
+      "tier": 2,
+      "evidence": "\"At 0120 hours, on Tuesday, 1 March, the white death made its call.\" (The PDF text reads 'made itScall', an OCR error.) HistoryLink also quotes a 1960 recollection by Charles Andrews of the 'White Death moving down the mountainside' (Tier 3, not relied on).",
+      "conflicts": "'White Death' is a literary and later phrase for avalanches, not a title the railroad or the 1910 papers used. The h1 is the page's own headline. The Forest Service text gives the time as 1:20 a.m.; see the time disagreement under claim 1."
+    },
+    {
+      "id": 5,
+      "claim": "The page's headline calls it America's deadliest avalanche; it is still the deadliest avalanche in U.S. history.",
+      "source": "\"Deadliest avalanches in U.S. history,\" CBS News (2026, after the Castle Peak avalanche)",
+      "url": "https://www.cbsnews.com/news/deadliest-avalanches-in-us-history-what-to-know",
+      "tier": 2,
+      "evidence": "\"The deadliest avalanche in the U.S. happened on March 1, 1910, near Stevens Pass in Wellington, Washington.\" In the same piece, the February 17, 2026 Castle Peak (California) avalanche, with nine skiers dead, \"marked the deadliest slide in the U.S. in 45 years.\" The Forest Service's 1967 summary: \"the largest avalanche tragedy in the United States. The record still holds.\"",
+      "conflicts": "CBS repeats a Seattle Times line about the slide's size ('about 14 feet high') and gets the trains' direction backwards (Seattle to Spokane); only its ranking claim is used. As-of: 2026."
+    },
+    {
+      "id": 6,
+      "claim": "The trains had been stalled in the Cascades for the better part of a week: Train No. 25 reached the east end of the Cascade Tunnel the morning of February 23 and was at Wellington from the evening of February 24 until the slide.",
+      "source": "Topping v. Great Northern Railway Co., 81 Wash. 166, 142 Pac. 425 (Wash. 1914) (opinion of Justice Mount)",
+      "url": "https://hallapproved.com/wa/cases/supreme/1914/4926238/",
+      "tier": 1,
+      "evidence": "\"Train No. 25 reached Cascade tunnel at the eastern end of the tunnel at about 5:30 in the morning of February 23d... remained at Cascade tunnel until the evening of February 24th, when it was taken through the tunnel and placed on a passing track at Wellington, where it remained until February 28th, or the morning of March 1st\".",
+      "conflicts": "The old page said nine days at Wellington. The record gives about five days at Wellington and six days since February 23 on the pass. A passenger told the Star the train reached the tunnel Tuesday night (Feb. 22); the court's 5:30 a.m. February 23 is used."
+    },
+    {
+      "id": 7,
+      "claim": "The storm opened February 21, with snow at times a foot an hour.",
+      "source": "\"No. 10-1 Wellington, Washington, 23 February 1910,\" in Avalanche Accidents in the United States, 1910-1966, U.S. Forest Service (Alta Avalanche Study Center), January 1967",
+      "url": "https://archive.org/download/CAT76673126/CAT76673126.pdf",
+      "tier": 2,
+      "evidence": "\"February 21 - Storm started with sudden fury, depositing a foot of snow per hour. Storm continued all night.\" \"February 26 - Snowfall, at times, reached 12 inches per hour\".",
+      "conflicts": "The old page's 'a foot of snow every hour' for nine days and 'eleven feet in 24 hours' are not supported; the Forest Service gives eleven feet of new snow at Wellington under February 25 without saying it fell in one day, so the page drops it."
+    },
+    {
+      "id": 8,
+      "claim": "Edward W. Topping took passage at Spokane on the evening of February 22 on train No. 25; the court gives his age as 30.",
+      "source": "Topping v. Great Northern Railway Co., 81 Wash. 166, 142 Pac. 425 (Wash. 1914) (opinion of Justice Mount)",
+      "url": "https://hallapproved.com/wa/cases/supreme/1914/4926238/",
+      "tier": 1,
+      "evidence": "\"The father, Edward W. Topping, was a young man thirty years of age.\" \"Edward W. Topping took passage from Spokane on the defendant's train bound for Seattle, on the evening of February 22, 1910.\"",
+      "conflicts": "The Queen Anne list gives his age as 29. The page follows the court."
+    },
+    {
+      "id": 9,
+      "claim": "E. W. Topping was from Ashland, Ohio, and was a traveling man (traveling representative for a door-hanger company).",
+      "source": "The Seattle Star, March 3, 1910, p. 1 (casualty lists), via Chronicling America, Library of Congress",
+      "url": "https://www.loc.gov/resource/sn87093407/1910-03-03/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "Star casualty list, March 3, 1910: \"E. W. TOPPING. Ashland. Ohio.\" Queen Anne list: \"Edward W. Topping, 29, traveling representative for Safety Door Hanger Company, Ashland, Ohio.\"",
+      "conflicts": "Occupation is from the Queen Anne list (Tier 3, following Hult); the Star gives name and town only. Chronicling America OCR cleaned of obvious errors."
+    },
+    {
+      "id": 10,
+      "claim": "Both trains were stopped by snow at Leavenworth and again at the east end of the Cascade Tunnel; the gale had drifted the tunnel portals shut and disrupted the tunnel's electric service.",
+      "source": "\"No. 10-1 Wellington, Washington, 23 February 1910,\" in Avalanche Accidents in the United States, 1910-1966, U.S. Forest Service (Alta Avalanche Study Center), January 1967",
+      "url": "https://archive.org/download/CAT76673126/CAT76673126.pdf",
+      "tier": 2,
+      "evidence": "\"Because of the winter storm, both train 25 and mail train number 27 spent several hours in Leavenworth... Gale force winds had drifted the tunnel portals closed, and disrupted electrical service in the tunnel.\"",
+      "conflicts": null
+    },
+    {
+      "id": 11,
+      "claim": "The Cascade Tunnel had been electrified in 1909, and the power was out when the trains went through.",
+      "source": "Stevens Pass Historic District, National Register of Historic Places Inventory-Nomination Form, National Park Service",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/ccbfa180-5efc-4616-aeb1-1d1668004a6d",
+      "tier": 2,
+      "evidence": "\"in 1909 an improvement was made when the tunnel was electrified and electric motors pulled hooded steam engines from one portal to another.\" \"...headed into the tunnel, drifting through since power for the electric locomotive was out.\"",
+      "conflicts": "Forest Service version says both trains proceeded through the tunnel about 8 p.m. Thursday, February 24, after a day to clear the portals."
+    },
+    {
+      "id": 12,
+      "claim": "On the evening of February 24 the trains were taken through the tunnel to Wellington and put on a passing track about 400 yards beyond the town (depot).",
+      "source": "\"No. 10-1 Wellington, Washington, 23 February 1910,\" in Avalanche Accidents in the United States, 1910-1966, U.S. Forest Service (Alta Avalanche Study Center), January 1967",
+      "url": "https://archive.org/download/CAT76673126/CAT76673126.pdf",
+      "tier": 2,
+      "evidence": "\"...both trains proceeded through the tunnel. They passed the little town of Wellington (about 1/4 mile from the west portal) and were put on parallel sidings approximately 400 yards beyond the town.\" USFS: \"It took a day to clear the portals and several hours more to dig out the trains\". Court: \"placed on a passing track at Wellington\"; the jury verdict says the trains stood \"upon the siding west of the Wellington depot.\"",
+      "conflicts": null
+    },
+    {
+      "id": 13,
+      "claim": "Wellington sat on a narrow bench above Tye Creek with Windy Mountain rising some 2,000 feet behind it.",
+      "source": "Stevens Pass Historic District, National Register of Historic Places Inventory-Nomination Form, National Park Service",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/ccbfa180-5efc-4616-aeb1-1d1668004a6d",
+      "tier": 2,
+      "evidence": "\"The railroad yard at Wellington was a narrow bench above a steep drop off and Tye Creek; behind it, Windy Mountain rose some 2000 feet.\"",
+      "conflicts": null
+    },
+    {
+      "id": 14,
+      "claim": "The railroad had run trains past that spot for seventeen years and no slide had ever been known to run where those trains stood.",
+      "source": "Topping v. Great Northern Railway Co., 81 Wash. 166, 142 Pac. 425 (Wash. 1914) (opinion of Justice Mount)",
+      "url": "https://hallapproved.com/wa/cases/supreme/1914/4926238/",
+      "tier": 1,
+      "evidence": "\"The railroad had been operated in this place for a period of seventeen years.\" \"A slide had never been known to occur at the place where the train was standing on the siding.\"",
+      "conflicts": "The Forest Service agrees: \"Since the building of the railroad, a slide had not been known to run in this particular location.\""
+    },
+    {
+      "id": 15,
+      "claim": "The slope above had been burned over by a forest fire some years earlier, leaving weak anchors for the snow.",
+      "source": "\"No. 10-1 Wellington, Washington, 23 February 1910,\" in Avalanche Accidents in the United States, 1910-1966, U.S. Forest Service (Alta Avalanche Study Center), January 1967",
+      "url": "https://archive.org/download/CAT76673126/CAT76673126.pdf",
+      "tier": 2,
+      "evidence": "\"The slope had been burned over by a forest fire, leaving very weak anchors for the snow.\" Also: \"(The slope had been burned off a number of years before.)\"",
+      "conflicts": null
+    },
+    {
+      "id": 16,
+      "claim": "A slide at Cascade swept away the cook shack where passengers had eaten, and two men died.",
+      "source": "\"No. 10-1 Wellington, Washington, 23 February 1910,\" in Avalanche Accidents in the United States, 1910-1966, U.S. Forest Service (Alta Avalanche Study Center), January 1967",
+      "url": "https://archive.org/download/CAT76673126/CAT76673126.pdf",
+      "tier": 2,
+      "evidence": "\"...a small avalanche 50 feet wide had released from the bank above Cascade, crossed the tracks where the trains had been parked hours before, and swept away the cook shack into a ravine. Two men were killed. The 55 train passengers had eaten all three meals at this cook shack on the 24th.\" National Register: \"a slide had swept away the cookhouse at Cascade with a cost of two lives.\"",
+      "conflicts": null
+    },
+    {
+      "id": 17,
+      "claim": "The railroad's four rotary snowplows were put out of commission or trapped by slides.",
+      "source": "Stevens Pass Historic District, National Register of Historic Places Inventory-Nomination Form, National Park Service",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/ccbfa180-5efc-4616-aeb1-1d1668004a6d",
+      "tier": 2,
+      "evidence": "\"The snow continued and one by one the four rotary snowplows were put out of commission or trapped by slides.\"",
+      "conflicts": "The old page said plows were stuck 'between Scenic and Leavenworth'; that wording is cut. Forest Service: one double rotary was 'disabled between two slides' on February 26."
+    },
+    {
+      "id": 18,
+      "claim": "The telegraph went dead on Saturday, February 26.",
+      "source": "\"No. 10-1 Wellington, Washington, 23 February 1910,\" in Avalanche Accidents in the United States, 1910-1966, U.S. Forest Service (Alta Avalanche Study Center), January 1967",
+      "url": "https://archive.org/download/CAT76673126/CAT76673126.pdf",
+      "tier": 2,
+      "evidence": "\"The trains had not moved on Saturday, 26 February... During the afternoon, the telegraph lines went dead, ending communications both east and west.\"",
+      "conflicts": null
+    },
+    {
+      "id": 19,
+      "claim": "Snow shovelers were paid 15 cents an hour and paid $4.50 a week for board; on Sunday, February 27, after a demand for higher wages was refused, laborers began walking out; the jury reckoned about 35 left Wellington.",
+      "source": "\"G. N. Not Responsible\" (coroner's jury verdict), The Wenatchee Daily World, March 24, 1910, p. 1, via Chronicling America, Library of Congress",
+      "url": "https://www.loc.gov/resource/sn86072041/1910-03-24/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"by reason of the small wages of only 15 cents an hour for shoveling snow, out of which wages the laborers have to pay $4.50 a week for board, about thirty-five laborers left Wellington who should have been retained\" (the verdict).",
+      "conflicts": "Forest Service, in its Sunday, Feb. 27 entry: \"Back at Wellington, a number of railroad laborers quit because their demand for higher wages was refused. They began walking out with their bedrolls on their backs.\" The National Register nomination also says they quit after being refused higher wages. The jury's 35 is a count of those who left, from the verdict. Chronicling America OCR cleaned of obvious errors."
+    },
+    {
+      "id": 20,
+      "claim": "On Saturday night a committee of passengers asked Superintendent O'Neill to move the trains into the tunnel or onto spurs closer to it; he refused, saying the tunnel was cold, damp and smoky and the snowshed could not cover the whole train, and that they were safest where they were. The superintendent was James H. O'Neill.",
+      "source": "\"No. 10-1 Wellington, Washington, 23 February 1910,\" in Avalanche Accidents in the United States, 1910-1966, U.S. Forest Service (Alta Avalanche Study Center), January 1967",
+      "url": "https://archive.org/download/CAT76673126/CAT76673126.pdf",
+      "tier": 2,
+      "evidence": "\"Saturday night a 'committee' from the passengers met with the railroad superintendent, urging him to move the train into the tunnel or onto other spur tracks closer to the tunnel. The superintendent refused, citing that the tunnel was cold and damp and the smoke and fumes would be unbearable.\" Earlier, per the Forest Service, a conductor had 'calmed' passengers who asked about backing into the tunnel, 'stating the train was now at the safest place on the mountain.' National Register: \"Cascade Division Superintendent James H. O'Neill\"; \"Superintendent O'Neill denied, for the tunnel was cold, damp and poorly ventilated and the snowshed could not cover the entire train; they were safest where they were.\"",
+      "conflicts": "The court's version is that the trains were placed on the siding as 'the most convenient place' and 'apparently a safe place', and it found no negligence. The page reports both."
+    },
+    {
+      "id": 21,
+      "claim": "On Sunday, February 27, O'Neill walked out toward Scenic to get help, through massive slides, and slid 800 feet down the mountainside.",
+      "source": "Stevens Pass Historic District, National Register of Historic Places Inventory-Nomination Form, National Park Service",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/ccbfa180-5efc-4616-aeb1-1d1668004a6d",
+      "tier": 2,
+      "evidence": "\"By February 27 with the weather still bad, the tracks hopelessly blocked and the telegraph out, O'Neill determined to walk out to Scenic to get help. He and a small group of others walked the 3½ miles through massive slides and slid 800 feet down the mountainside.\"",
+      "conflicts": "PDF text reads '3% miles' (OCR of 3½); distance not used on the page. Forest Service: Scenic is 8½ miles away. Distances disagree; the page gives none."
+    },
+    {
+      "id": 22,
+      "claim": "On Monday, February 28, a party of passengers and railroad men left on foot for Scenic Hot Springs; John S. Rogers, a Seattle real-estate dealer, was among them.",
+      "source": "\"Might Have Been Saved\" (John S. Rogers interview), The Seattle Star, March 2, 1910, p. 1 (continued on p. 3), via Chronicling America, Library of Congress",
+      "url": "https://www.loc.gov/resource/sn87093407/1910-03-02/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"This was the statement made by John S. Rogers, real estate dealer in the Epler block, who was a passenger on the train, and stayed with it from Tuesday of last week until Monday noon.\" Queen Anne list: \"Passengers and employees who walked... Monday, February 28... John Rogers, real estate man, Seattle.\"",
+      "conflicts": "Forest Service says five men walked out Sunday and 'seven passengers and four railroad men' on Monday. Chronicling America OCR cleaned of obvious errors."
+    },
+    {
+      "id": 23,
+      "claim": "Rogers told the Star: \"Had the passengers on the train swept into the canyon by the avalanche at Wellington taken the trail with my party and made their way to Scenic Hot Springs, the fearful loss of life would have been averted.\" (Wednesday, March 2, 1910.)",
+      "source": "\"Might Have Been Saved\" (John S. Rogers interview), The Seattle Star, March 2, 1910, p. 1 (continued on p. 3), via Chronicling America, Library of Congress",
+      "url": "https://www.loc.gov/resource/sn87093407/1910-03-02/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "Star p. 1 text (OCR; the interview begins on p. 1 under the headline \"Might Have Been Saved\" and continues on p. 3): \"Had the passengers on the train swept into the canyon by the avalanche at Wellington taken the trail with my party and made their way to Scenic Hot Springs, the fearful loss of life would have been averted.\"",
+      "conflicts": "OCR cleaned of obvious errors (e.g. 'Hsd ths' for 'Had the', 'B:enic Hot Spring*' for 'Scenic Hot Springs'). The Star prints it as a statement by Rogers; it is hindsight from a man who left."
+    },
+    {
+      "id": 24,
+      "claim": "Another party of about thirty men left the train Monday night to walk to Scenic, lost heart and returned.",
+      "source": "\"Might Have Been Saved\" (John S. Rogers interview), The Seattle Star, March 2, 1910, p. 3 (continued from p. 1), via Chronicling America, Library of Congress",
+      "url": "https://www.loc.gov/resource/sn87093407/1910-03-02/ed-1/?sp=3",
+      "tier": 1,
+      "evidence": "\"Monday night a party of thirty men left the train to walk to Scenic. They, however, became discouraged and returned to the train. No passengers on that train made the trip out after the Rogers party.\"",
+      "conflicts": "Chronicling America OCR cleaned of obvious errors. Rogers is the source; not independently confirmed."
+    },
+    {
+      "id": 25,
+      "claim": "Conductor Joseph L. Pettit walked out to Scenic Hot Springs, then walked back to his train and was killed in the avalanche.",
+      "source": "\"Might Have Been Saved\" (John S. Rogers interview), The Seattle Star, March 2, 1910, p. 3 (continued from p. 1), via Chronicling America, Library of Congress",
+      "url": "https://www.loc.gov/resource/sn87093407/1910-03-02/ed-1/?sp=3",
+      "tier": 1,
+      "evidence": "\"Conductor Petit, the passengers declared, was admired by all the passengers... bade the party good bye at the Hot Springs and started back for the train.\" Star March 3 list of missing employees: \"J. L. PETTIT, Conductor.\" Queen Anne list: \"Joseph L. Pettit, conductor Train No. 25... Conductor Pettit returned to the train at Wellington and was killed in the avalanche.\"",
+      "conflicts": "Star spells 'Petit' in one place and 'Pettit' in another. Chronicling America OCR cleaned of obvious errors."
+    },
+    {
+      "id": 26,
+      "claim": "The snow thinned to sleet; around midnight on Monday the sleet quit and a warm, moist southwest wind set in, then rain.",
+      "source": "\"No. 10-1 Wellington, Washington, 23 February 1910,\" in Avalanche Accidents in the United States, 1910-1966, U.S. Forest Service (Alta Avalanche Study Center), January 1967",
+      "url": "https://archive.org/download/CAT76673126/CAT76673126.pdf",
+      "tier": 2,
+      "evidence": "\"Late Sunday, the snowfall dwindled into a thin sleet.\" \"Around midnight, the sleet quit, and a warm, moist southwest chinook wind set in.\" \"later rain began falling.\"",
+      "conflicts": null
+    },
+    {
+      "id": 27,
+      "claim": "The night was an electrical storm with thunder, lightning and a tearing wind.",
+      "source": "\"Train disaster at Wellington kills 96 on March 1, 1910,\" HistoryLink.org Essay 5127 (Greg Lange, 2003)",
+      "url": "https://www.historylink.org/file/5127",
+      "tier": 3,
+      "evidence": "A survivor interviewed three days after, quoted by HistoryLink from Roe: \"There was an electric storm raging at the time of the avalanche. Lighting flashes were vivid and a tearing wind was howling down the canyon.\" Court (Tier 1): \"wind, thunder, lightning, and excessive snow.\" National Register: \"a violent thunder storm accompanied by torrential rains.\"",
+      "conflicts": null
+    },
+    {
+      "id": 28,
+      "claim": "The slab broke 400 to 500 feet above the track and ran 1,500 to 2,000 feet along the hillside, at a slope of about 30 degrees.",
+      "source": "Topping v. Great Northern Railway Co., 81 Wash. 166, 142 Pac. 425 (Wash. 1914) (opinion of Justice Mount)",
+      "url": "https://hallapproved.com/wa/cases/supreme/1914/4926238/",
+      "tier": 1,
+      "evidence": "\"This avalanche broke off four or five hundred feet above the track, and extended from 1,500 feet to 2,000 feet along the track.\" \"The hillside above the train extended up at an angle of about 30 degrees.\"",
+      "conflicts": "The Forest Service gives a swath 1,400 feet wide and over 2,000 feet long. The old page's 'ten-foot wall of snow, half a mile long and a quarter-mile wide' came from Wikipedia and is not used."
+    },
+    {
+      "id": 29,
+      "claim": "The slide carried two trains, three steam engines, four electric engines, a rotary plow, boxcars, an engine house and a water tower into the Tye River canyon, 150 feet down (the court said about 100 feet).",
+      "source": "\"No. 10-1 Wellington, Washington, 23 February 1910,\" in Avalanche Accidents in the United States, 1910-1966, U.S. Forest Service (Alta Avalanche Study Center), January 1967",
+      "url": "https://archive.org/download/CAT76673126/CAT76673126.pdf",
+      "tier": 2,
+      "evidence": "\"The avalanche... swept everything in its path 150 feet down into the Tye River Canyon. Buried under the snow lay two trains, three steam locomotives, four electric locomotives, a rotary snowplow, several boxcars, an engine shed, a water tower, and telegraph poles and wires!\" Court: \"carried this train with it a distance of about 100 feet below the track\".",
+      "conflicts": "150 feet (Forest Service, HistoryLink, Wikipedia) versus about 100 feet (court). Both stated on the page."
+    },
+    {
+      "id": 30,
+      "claim": "Ira Clary, a rotary conductor asleep in a mail car, said the car was tossed 'like a football' and the men inside rattled about 'like pebbles in a pan'; he said lightning was flashing; he found himself buried in snow and kicked his way to the surface.",
+      "source": "The Seattle Star, March 3, 1910, p. 10 (Ira Clary, Earl Longcoy), via Chronicling America, Library of Congress",
+      "url": "https://www.loc.gov/resource/sn87093407/1910-03-03/ed-1/?sp=10",
+      "tier": 1,
+      "evidence": "\"I was asleep in a mail car with my friend H. Purcell, another rotary conductor, when the slide came... the car was [tossed] up into the air like a football and the men inside were rattling about the top, bottom and sides of the car like pebbles in a pan... I found myself in the snow. I was completely covered and began to smother. I kicked and floundered... The lightning was flashing...\" (OCR heavily garbled; ellipses mark garbled spans.)",
+      "conflicts": "OCR of this column is poor ('loused' for 'tossed', 'it.ii.ii-' for 'inside'; the lightning sentence has a garbled word). Only the short phrases 'like a football' and 'like pebbles in a pan' are quoted on the page. Queen Anne roster lists Ira Clary as a survivor (rotary conductor)."
+    },
+    {
+      "id": 31,
+      "claim": "Sources agree on the warm wind, rain and thunderstorm; the cause is sometimes given as lightning, but no source shows a strike was seen.",
+      "source": "Great Northern Railway Company Wellington Disaster records, 1907-1911, Museum of History & Industry (MOHAI) finding aid, Archives West",
+      "url": "https://archiveswest.orbiscascade.org/ark:80444/xv09594",
+      "tier": 2,
+      "evidence": "MOHAI finding aid historical note: \"On the last day of February, an electrical storm arrived, bringing winds, thunder and lightning, all threats to the stability of the varied layers of snow on the mountainside... During the early hours of March 1, either thunder or lightning caused a break in the integrity of the heavy top slab of snow\". HistoryLink: \"The immediate cause of the avalanche was the rain and thunder.\"",
+      "conflicts": "The old page asserted 'a bolt of lightning struck the mountainside' and put it in a pull quote with no source. Cut. Archival notes say 'either thunder or lightning', which is an inference. The page calls the lightning claim unproven. 'Nobody who lived saw any such thing' is an absence-of-evidence statement (no survivor account found that says a strike was seen)."
+    },
+    {
+      "id": 32,
+      "claim": "The town of Wellington itself was mostly spared; the trains were hit, and so were the cabins where three railroad employees slept.",
+      "source": "\"No. 10-1 Wellington, Washington, 23 February 1910,\" in Avalanche Accidents in the United States, 1910-1966, U.S. Forest Service (Alta Avalanche Study Center), January 1967",
+      "url": "https://archive.org/download/CAT76673126/CAT76673126.pdf",
+      "tier": 2,
+      "evidence": "\"The town of Wellington had been spared, but the avalanche had cut a swath 1400 feet wide and over 2000 feet long.\" HistoryLink: \"three railroad employees sleeping in cabins enveloped by the avalanche.\"",
+      "conflicts": "National Register says what remained of the structures was removed when the concrete shed was built. The old page's 'avalanche missed the Bailets Hotel' and 'rushed from the hotel' (Wikipedia) are not used; the MOHAI photo captions confirm only the depot, hotel and a wrecked cabin existed."
+    },
+    {
+      "id": 33,
+      "claim": "In time 150 workers were on the scene.",
+      "source": "Stevens Pass Historic District, National Register of Historic Places Inventory-Nomination Form, National Park Service",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/ccbfa180-5efc-4616-aeb1-1d1668004a6d",
+      "tier": 2,
+      "evidence": "\"Rescue efforts were quickly organized and eventually 150 workers were on the scene\". Forest Service: \"The men worked desperately in the wind driven rain.\"",
+      "conflicts": null
+    },
+    {
+      "id": 34,
+      "claim": "After six hours 14 people had been found alive; about 8:30 a.m. four more railroad men were found in a corner of a burst mail car.",
+      "source": "\"No. 10-1 Wellington, Washington, 23 February 1910,\" in Avalanche Accidents in the United States, 1910-1966, U.S. Forest Service (Alta Avalanche Study Center), January 1967",
+      "url": "https://archive.org/download/CAT76673126/CAT76673126.pdf",
+      "tier": 2,
+      "evidence": "\"After six hours, 14 people had been found alive.\" \"Around 0830, seven hours after the accident, a shovel crew heard faint tapping noises and uncovered the end of a popped-open mail car. Four more railroad men were found only slightly injured in a corner that had not been crushed.\"",
+      "conflicts": null
+    },
+    {
+      "id": 35,
+      "claim": "About 12:30 p.m., nearly eleven hours after the slide, rescuers heard a faint sound, almost like the mew of a kitten, and found a woman under a tree trunk, the last of the 22 survivors.",
+      "source": "\"No. 10-1 Wellington, Washington, 23 February 1910,\" in Avalanche Accidents in the United States, 1910-1966, U.S. Forest Service (Alta Avalanche Study Center), January 1967",
+      "url": "https://archive.org/download/CAT76673126/CAT76673126.pdf",
+      "tier": 2,
+      "evidence": "\"Eleven hours had passed since the fatal avalanche... Around 1230 hours... they heard a faint sound, almost like the mew of a kitten. Digging down they found a large tree trunk, and under it was a woman, just barely alive. This was the last of the survivors, 22 in all.\"",
+      "conflicts": "Time of slide differs by source (0120 to about 1:30), so 'nearly eleven hours' is approximate."
+    },
+    {
+      "id": 36,
+      "claim": "The woman was Mrs. Ida Starrett, of Chemainus, B.C., rescued after an eleven-hour entombment.",
+      "source": "\"Victims List: Wellington Avalanche, March 1, 1910,\" Queen Anne Historical Society (source line: Ruby El Hult, Northwest Disaster)",
+      "url": "https://www.qahistory.org/articles/victims-list",
+      "tier": 3,
+      "evidence": "\"Mrs. Ida Starrett. Rescued from snow after an eleven hour incarceration. Serious injuries.\" Star March 3 injured list: \"MRS. STARRETT, Chemainus, B. C.\"",
+      "conflicts": "Naming her as the 12:30 p.m. survivor depends on the Queen Anne list (following Hult) matching the Forest Service's unnamed 'woman'; the two times fit but no period source names her as the last one found. Page says 'By the Queen Anne Historical Society's list'."
+    },
+    {
+      "id": 37,
+      "claim": "Mrs. Starrett had been traveling with her children and her parents to make a home in Bellingham, after settling her late husband's estate at Hillyard; her husband, a locomotive engineer, had been killed in a wreck a year earlier.",
+      "source": "\"Might Have Been Saved\" (John S. Rogers interview), The Seattle Star, March 2, 1910, p. 3 (continued from p. 1), via Chronicling America, Library of Congress",
+      "url": "https://www.loc.gov/resource/sn87093407/1910-03-02/ed-1/?sp=3",
+      "tier": 1,
+      "evidence": "\"They had been to Hillyard, Ore., to settle the estate of her husband, a locomotive engineer, who had been killed in a wreck a year ago yesterday. Mrs. Starrett and party were going to Bellingham to make their permanent home.\"",
+      "conflicts": "The Star printed 'Hillyard, Ore.' (OCR 'Hlllyard. Ore.'); there is a Hillyard near Spokane, Wash., on the Great Northern. The page says only 'Hillyard'. Chronicling America OCR cleaned of obvious errors."
+    },
+    {
+      "id": 38,
+      "claim": "Lillian Starrett (9), baby Francis and her father William May died; her mother (Mrs. William May) and her son Raymond (7) lived.",
+      "source": "\"Victims List: Wellington Avalanche, March 1, 1910,\" Queen Anne Historical Society (source line: Ruby El Hult, Northwest Disaster)",
+      "url": "https://www.qahistory.org/articles/victims-list",
+      "tier": 3,
+      "evidence": "Dead: \"William May, 54, Chemainus, B. C. Father of Mrs. Starrett.\" \"Lillian Starrett, age 9.\" \"Francis Starrett, baby eight months old.\" Survivors: \"Mrs. William May, Chemainus, B. C.... (Mother of Mrs. Starrett.)\" \"Raymond Starrett, age 7.\" Star March 3 casualty list names Lillian Starrett among the dead and Mrs. Wm. May, Mrs. Starrett and Raymond Starrett among the injured.",
+      "conflicts": "Star March 2 mentioned 'two grown children and a [baby]' for the Starrett party, which the roster corrects (ages 9, 8 months and 7). Chronicling America OCR cleaned of obvious errors."
+    },
+    {
+      "id": 39,
+      "claim": "The first word to reach Seattle on March 1 was a broken wire message that a mail train had been wiped out; the Star said it was probably a local with about 30 people aboard.",
+      "source": "The Seattle Star, March 1, 1910, p. 1, via Chronicling America, Library of Congress",
+      "url": "https://www.loc.gov/resource/sn87093407/1910-03-01/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"'Mail train stalled above here wiped out by land slide.' This much of a message came over the wires from Wellington shortly before noon, then the wires broke.\" \"The train which is believed to be wrecked... It is not even known whether it is an east or west bound train.\" \"The train was a local and carried only 30 passengers, the railroad men say.\"",
+      "conflicts": "Chronicling America OCR cleaned of obvious errors."
+    },
+    {
+      "id": 40,
+      "claim": "On March 2 the Star reported 23 dead, 25 missing and 20 hurt.",
+      "source": "The Seattle Star, March 2, 1910, p. 1, via Chronicling America, Library of Congress",
+      "url": "https://www.loc.gov/resource/sn87093407/1910-03-02/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"23 DEAD. 25 MISSING. 20 HURT. Twenty-three are known to be dead, 20 are injured and 25 are missing\" (OCR 'Twenty-three arc known to be dead, 20 arc. injured ant! 25 are missing').",
+      "conflicts": "Same page headline also quotes a survivor saying 65 were on the train. Early counts are unreliable; HistoryLink quotes later headlines up to 118."
+    },
+    {
+      "id": 41,
+      "claim": "The usual count of the dead is 96: 35 passengers and 61 railroad employees (as stated in the Museum of History & Industry archivist's historical note to the Great Northern Wellington disaster records).",
+      "source": "Great Northern Railway Company Wellington Disaster records, 1907-1911, Museum of History & Industry (MOHAI) finding aid, Archives West",
+      "url": "https://archiveswest.orbiscascade.org/ark:80444/xv09594",
+      "tier": 2,
+      "evidence": "\"Ninety six people died--thirty-five passengers and sixty-one railroad employees-- making the Wellington avalanche one of the worst train disasters in United States history.\"",
+      "conflicts": "The figure is the MOHAI archivist's own note; the finding aid does not say the Great Northern or any railroad document counted it, so the page calls it 'the usual count' and not 'the railroad's count'. HistoryLink gives the same total as 35 passengers + 58 employees on the trains + 3 employees in cabins (= 96). Wikipedia and the old page said 58 employees plus three depot workers; HistoryLink says 58 on the trains plus 3 in cabins (= 61). The Alpenglow notes on Krist say the Great Northern's official toll was 96, rising to 100 when other deaths between Feb. 25 and Mar. 13 are included (Tier 3; not used)."
+    },
+    {
+      "id": 42,
+      "claim": "Three of the employees who died were asleep in cabins; the rest were on the trains.",
+      "source": "\"Train disaster at Wellington kills 96 on March 1, 1910,\" HistoryLink.org Essay 5127 (Greg Lange, 2003)",
+      "url": "https://www.historylink.org/file/5127",
+      "tier": 3,
+      "evidence": "\"Ninety-six people died in the avalanche, including 35 passengers, 58 railroad employees sleeping on the trains, and three railroad employees sleeping in cabins enveloped by the avalanche.\" Queen Anne list marks Campbell, Gilman and Stohmier as 'perished/killed in cabin'.",
+      "conflicts": "Old page: 'three railroad workers in the depot building' (from Wikipedia); sources say cabins."
+    },
+    {
+      "id": 43,
+      "claim": "Six of the dead laborers were never identified.",
+      "source": "\"Victims List: Wellington Avalanche, March 1, 1910,\" Queen Anne Historical Society (source line: Ruby El Hult, Northwest Disaster)",
+      "url": "https://www.qahistory.org/articles/victims-list",
+      "tier": 3,
+      "evidence": "The roster's last six names: \"Unidentified laborer #1\" through \"Unidentified laborer #6\".",
+      "conflicts": "Roster follows Hult; I could not read the book. No period list checked confirms the number."
+    },
+    {
+      "id": 44,
+      "claim": "Luigi Cimmarusti, a 45-year-old Italian laborer from Spokane, is among the dead; the Queen Anne Historical Society records that he and unnamed laborers are buried at Mount Pleasant Cemetery on Queen Anne Hill, where a plaque was added years later.",
+      "source": "\"Victims List: Wellington Avalanche, March 1, 1910,\" Queen Anne Historical Society (source line: Ruby El Hult, Northwest Disaster)",
+      "url": "https://www.qahistory.org/articles/victims-list",
+      "tier": 3,
+      "evidence": "\"Luigi Cimmarusti, 45, Italian laborer. From Spokane.\" \"Buried at Mt. Pleasant Cemetery, Queen Anne... the Cimmarusti burial site actually contains additional other unknown laborers. The plaque honoring Mr. Cimmarusti was added years later.\"",
+      "conflicts": "Not checked against the cemetery or a period source. The page says 'is one of those the Queen Anne Historical Society lists'."
+    },
+    {
+      "id": 45,
+      "claim": "Trainmaster Arthur R. Blackburn slept in a car on the siding and died; he left a wife and a week-old baby in Everett.",
+      "source": "\"G. N. Not Responsible\" (coroner's jury verdict), The Wenatchee Daily World, March 24, 1910, p. 1, via Chronicling America, Library of Congress",
+      "url": "https://www.loc.gov/resource/sn86072041/1910-03-24/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"Aside from the testimony of witnesses, the fact that Trainmaster A. R. Blackburn slept in a car on the siding and was killed, indicated to the jury that he had faith in his judgment and that of other officials.\" Queen Anne list: \"Arthur Reed Blackburn, 33, trainmaster. Survived by wife and week-old baby in Everett, Wash.\"",
+      "conflicts": "Family detail is Tier 3 (Queen Anne list). Star March 3 p. 10 headline 'Death plays cat and mouse with Trainmaster Blackburn'. Chronicling America OCR cleaned of obvious errors."
+    },
+    {
+      "id": 46,
+      "claim": "Earl Longcoy, the superintendent's teenage secretary, died; his mother and sister had come to Everett from Wisconsin that Sunday to make a home with him.",
+      "source": "The Seattle Star, March 3, 1910, p. 10 (Ira Clary, Earl Longcoy), via Chronicling America, Library of Congress",
+      "url": "https://www.loc.gov/resource/sn87093407/1910-03-03/ed-1/?sp=10",
+      "tier": 1,
+      "evidence": "\"One of the saddest incidents in the great disaster was the death of Earl Longcoy, the 1?-year-old secretary of Supt. O'Neill, who went to his death in the superintendent's car. Sunday morning the young man's mother and sister arrived in Everett, where they came from Wisconsin, to make their home with him.\" (OCR: 'IH-yeaMild'.) Queen Anne list: \"Earl R. Longcoy, 19, secretary to Division Superintendent J. H. O'Neill.\"",
+      "conflicts": "Star's age is unreadable in the OCR (looks like 18); the roster says 19. The page says 'teenage'."
+    },
+    {
+      "id": 47,
+      "claim": "The coroner's case was officially that of 'John Brockman and eighty-seven or more others' (a number short of the final toll of 96); Brockman was a farmer from Waterville.",
+      "source": "\"G. N. Not Responsible\" (coroner's jury verdict), The Wenatchee Daily World, March 24, 1910, p. 1, via Chronicling America, Library of Congress",
+      "url": "https://www.loc.gov/resource/sn86072041/1910-03-24/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"The case investigated by the jury is officially known as that of 'John Brockman and eighty-seven or more others.' Mr. Brockman was a wealthy farmer of Waterville.\"",
+      "conflicts": "Chronicling America OCR cleaned of obvious errors."
+    },
+    {
+      "id": 48,
+      "claim": "Photographs in the railroad's records show a body being pulled on a sled toward Wellington and the dead wrapped in blankets on shelves, probably in the depot baggage room.",
+      "source": "Great Northern Railway Company Wellington Disaster records, 1907-1911, Museum of History & Industry (MOHAI) finding aid, Archives West",
+      "url": "https://archiveswest.orbiscascade.org/ark:80444/xv09594",
+      "tier": 2,
+      "evidence": "Photograph captions in the Great Northern's Wellington disaster records: \"Men pulling body on sled to Wellington, 1910 March\"; \"Bodies wrapped in blankets lined up on shelves, probably in depot baggage room, 1910 March\". HistoryLink: bodies \"were transported on toboggans down the west side\".",
+      "conflicts": null
+    },
+    {
+      "id": 49,
+      "claim": "The last body was brought down at the end of July; the deputy coroner believed it was a brakeman named McDonald, found in a creek within ten feet of where the conductor of train No. 25 was found.",
+      "source": "\"Thinks Dead Man Is Brakeman,\" The Wenatchee Daily World, July 30, 1910, p. 1, via Chronicling America, Library of Congress",
+      "url": "https://www.loc.gov/resource/sn86072041/1910-07-30/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"Deputy Coroner William Borthwick, who has returned to Seattle with the last body to be recovered from the snowslide debris near the Great Northern tracks at Wellington, believes it to be that of Brakeman McDonald, the only known missing man among the ninety-two victims of the disaster. The body was found in a creek, within ten feet of where the body of the conductor of passenger train No. 25 was found.\"",
+      "conflicts": "The newspaper counts 92 victims, not 96. Forest Service: 'During the spring melt, one more body was found'; the Queen Anne list says McDonald's body was found 'in springtime'. MOHAI: 'The last of the victims was not recovered until the end of July.' The page follows the July 1910 paper and MOHAI. Chronicling America OCR cleaned of obvious errors."
+    },
+    {
+      "id": 50,
+      "claim": "The coroner was J. C. Snyder; the inquest ran five days, heard 34 witnesses, and the jury visited the scene.",
+      "source": "\"G. N. Not Responsible\" (coroner's jury verdict), The Wenatchee Daily World, March 24, 1910, p. 1, via Chronicling America, Library of Congress",
+      "url": "https://www.loc.gov/resource/sn86072041/1910-03-24/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"The inquest into the Wellington disaster occupied five days, during which time thirty-four witnesses were called. The jury visited the scene of the avalanche\"; signed \"J. C. SNYDER, Coroner.\" Verdict names 'Wellington, King county, Washington'.",
+      "conflicts": "Chronicling America OCR cleaned of obvious errors."
+    },
+    {
+      "id": 51,
+      "claim": "The jury's verdict was delivered on March 23, 1910: the cause was 'beyond human control'; officials believed the siding was safe; but 'the trains were not in the safest place' because other sidings east of the depot were safe from slides; the company lacked sufficient coal; and low wages drove away laborers.",
+      "source": "\"G. N. Not Responsible\" (coroner's jury verdict), The Wenatchee Daily World, March 24, 1910, p. 1, via Chronicling America, Library of Congress",
+      "url": "https://www.loc.gov/resource/sn86072041/1910-03-24/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"...came to their deaths March 1, 1910, by reason of a snow slide at Wellington, King county, Washington, the cause of which was beyond human control\"; \"The railway officials in placing the trains where they did believed from past experience that the location of said trains was safe.\" \"We find that the trains were not in the safest place to avert a possible accident, as the company had other siding east of said depot on which the trains should have been placed, that are safe from any snow slides.\" \"The evidence shows that the Great Northern Railway company did not have sufficient coal at Wellington to cope with all possible emergencies.\" Dateline 'Seattle, March 24': \"arrived at a verdict last evening\".",
+      "conflicts": "The paper's headline is 'G. N. Not Responsible'; the verdict itself cuts both ways. The National Register nomination says the coroner's jury 'found the Great Northern guilty of contributory negligence'; the verdict text does not say that and the page follows the verdict. Krist (via Alpenglow notes) says the jury found the cause 'beyond human control' but left the railroad open to lawsuits. Chronicling America OCR cleaned of obvious errors."
+    },
+    {
+      "id": 52,
+      "claim": "Topping's son sued through a guardian; a jury awarded $20,000; the Washington Supreme Court reversed in 1914, holding the avalanche an act of God, no negligence shown, and no slide ever known at that spot in 17 years.",
+      "source": "Topping v. Great Northern Railway Co., 81 Wash. 166, 142 Pac. 425 (Wash. 1914) (opinion of Justice Mount)",
+      "url": "https://hallapproved.com/wa/cases/supreme/1914/4926238/",
+      "tier": 1,
+      "evidence": "\"This action was brought by the plaintiff through his guardian ad litem to recover damages on account of the death of his father.\" \"a verdict was returned in favor of the plaintiff for $20,000.\" \"it is plain that this avalanche was what is known in law as an act of God; that no negligence on the part of the appellant or its employees was shown in any particular... they had operated this road for a period of seventeen years without an avalanche or snow slide at this particular place\".",
+      "conflicts": "The page says only '1914'. A search listing gave August 1914 as the decision date, but the month was not read on the cited page, so it is not used. Court says the cause was tried 'to the court with a jury' but does not name the county."
+    },
+    {
+      "id": 53,
+      "claim": "A rehearing en banc in 1915 left the reversal standing.",
+      "source": "Topping v. Great Northern Railway Co., 87 Wash. 702, 151 Pac. 775 (Wash. 1915) (on rehearing en banc)",
+      "url": "https://hallapproved.com/wa/cases/supreme/1915/4927003/",
+      "tier": 1,
+      "evidence": "\"Upon a rehearing En Banc, a majority of the court adhere to the opinion heretofore filed herein as reported in 81 Wash. 166, 142 Pac. 425. For the reasons there stated, the judgment is reversed.\"",
+      "conflicts": null
+    },
+    {
+      "id": 54,
+      "claim": "Wellington was rebuilt under the name Tye, with buildings moved to safer positions.",
+      "source": "Stevens Pass Historic District, National Register of Historic Places Inventory-Nomination Form, National Park Service",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/ccbfa180-5efc-4616-aeb1-1d1668004a6d",
+      "tier": 2,
+      "evidence": "\"Wellington was rebuilt under the name of Tye with buildings relocated to safer positions and new buildings were erected to care for trainmen, laborers and equipment engaged in snow removal.\"",
+      "conflicts": "Krist (via Alpenglow notes) dates the rename to October 1910; no primary source for the month was found, so the page gives none. The old page said it was 'quietly renamed' in October 1910."
+    },
+    {
+      "id": 55,
+      "claim": "A double-track reinforced concrete snowshed 3,900 feet long was built on the site of Wellington.",
+      "source": "Stevens Pass Historic District, National Register of Historic Places Inventory-Nomination Form, National Park Service",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/ccbfa180-5efc-4616-aeb1-1d1668004a6d",
+      "tier": 2,
+      "evidence": "\"...an impressive double-track reinforced concrete snowshed 3,900 feet long was erected on the site of Wellington itself.\"",
+      "conflicts": null
+    },
+    {
+      "id": 56,
+      "claim": "The summer after the disaster the railroad spent about $1.5 million on a further mile of snowsheds.",
+      "source": "\"No. 10-1 Wellington, Washington, 23 February 1910,\" in Avalanche Accidents in the United States, 1910-1966, U.S. Forest Service (Alta Avalanche Study Center), January 1967",
+      "url": "https://archive.org/download/CAT76673126/CAT76673126.pdf",
+      "tier": 2,
+      "evidence": "\"The summer after the tragedy, the railroad spent 1½ million dollars building an additional mile of snowsheds.\"",
+      "conflicts": "Forest Service text reads '1^ million' (OCR of 1½). The National Register describes a larger 1913 program; the page uses only this figure."
+    },
+    {
+      "id": 57,
+      "claim": "On March 13, 1910 another slide just west of Windy Point swept a rotary train into the canyon and killed one man.",
+      "source": "\"No. 10-1 Wellington, Washington, 23 February 1910,\" in Avalanche Accidents in the United States, 1910-1966, U.S. Forest Service (Alta Avalanche Study Center), January 1967",
+      "url": "https://archive.org/download/CAT76673126/CAT76673126.pdf",
+      "tier": 2,
+      "evidence": "\"On the morning of the 13th another avalanche fell just west of Windy Point, sweeping a rotary train into the canyon below, killing one man.\"",
+      "conflicts": null
+    },
+    {
+      "id": 58,
+      "claim": "On Saturday, January 22, 1916 an avalanche hurled a dining car and day coach of Great Northern train No. 25 down the mountain near Corea; early reports counted at least six dead.",
+      "source": "The Brandon News (Brandon, Miss.), January 27, 1916, p. 1, via Chronicling America",
+      "url": "https://www.loc.gov/resource/sn86074053/1916-01-27/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "Brandon News, Jan. 27, 1916: \"Six persons were killed and 15 injured in the dining car and day coach of a westbound Great Northern train when the two cars were caught by a snow avalanche and hurled 300 feet down the mountain side near Corea Station\". Poplar Standard (https://www.loc.gov/resource/sn86075284/1916-01-27/ed-1/?sp=8), dateline Seattle, Jan. 24: \"carried over a 300-foot cliff near Scenic Saturday. Six persons are known to be dead.\"",
+      "conflicts": "HistoryLink says eight passengers were killed on January 22, 1916 (Tier 3). The page says 'at least six'. Papers also place it 'near Scenic'. This corrects the old page's claim that no passenger would die from an avalanche on this route again."
+    },
+    {
+      "id": 59,
+      "claim": "The second Cascade Tunnel, 7.79 miles long, opened on January 12, 1929, and the old line over the pass was abandoned.",
+      "source": "Stevens Pass Historic District, National Register of Historic Places Inventory-Nomination Form, National Park Service",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/ccbfa180-5efc-4616-aeb1-1d1668004a6d",
+      "tier": 2,
+      "evidence": "\"The second Cascade Tunnel, or New Cascade Tunnel, was 7.79 miles long\"; \"The western portal was at 2251 feet, some 870 feet below the western portal of the original tunnel\"; \"the tunnel officially opened on January 12, 1929.\" WTA: \"The new Cascade Tunnel was opened in 1929 and the old grade abandoned.\"",
+      "conflicts": "The old page said the depot closed in 1929 and the town 'eventually burned'; no source found for the burning; cut."
+    },
+    {
+      "id": 60,
+      "claim": "Three days after Wellington, avalanches at Rogers Pass, B.C., killed 58 railworkers.",
+      "source": "\"Avalanche control timeline,\" Glacier National Park of Canada, Parks Canada",
+      "url": "https://parks.canada.ca/pn-np/bc/glacier/nature/controle-avalanche-control/timeline",
+      "tier": 2,
+      "evidence": "\"On March 4, 58 railworkers are killed by an avalanche at the summit of Rogers Pass - this is Canada's worst avalanche accident.\"",
+      "conflicts": "See ledger/rogers-pass-twin-avalanche.json for the toll disagreements in early reports."
+    },
+    {
+      "id": 61,
+      "claim": "The old grade is now the Iron Goat Trail, with interpretive signs along it.",
+      "source": "\"Iron Goat Trail,\" Washington Trails Association",
+      "url": "https://www.wta.org/go-hiking/hikes/iron-goat-trail",
+      "tier": 2,
+      "evidence": "WTA: \"a gentle walk along the old Great Northern railroad grade built over the Cascades in 1893\"; \"Interpretive signs along the way also tell of the people that built the railway.\" Herald (2008): \"people can visit what once was Wellington... there are still remnants of the past, explained by interpretive signs.\"",
+      "conflicts": "The old page linked a Forest Service page (recid=17930) that now redirects to a general Mount Baker-Snoqualmie recreation page; replaced with WTA and the Herald. As-of: WTA page read December 2026."
+    },
+    {
+      "id": 62,
+      "claim": "The Everett Herald reported in 2008 that concrete snowsheds built after 1910 still stand along the trail, that switchbacks climb near Dead Men's Slide, where bodies were lowered down the hillside, and that the old tunnel portal could be seen though floods collapsed the tunnel in winter 2006-07.",
+      "source": "\"You can visit the scene of Stevens Pass avalanche,\" The Herald (Everett), March 1, 2008",
+      "url": "https://www.heraldnet.com/news/you-can-visit-the-scene-of-stevens-pass-avalanche/",
+      "tier": 2,
+      "evidence": "\"The remains of concrete avalanche sheds, built after the 1910 tragedy, still stand along the trail.\" \"Switchbacks climb a hill near the area known as Dead Men's Slide, where bodies of those killed in the 1910 tragedy were lowered down the hillside.\" \"The portal to the old train tunnel can be seen, but the tunnel itself is impassible... Floods collapsed the tunnel during the winter of 2006-07\".",
+      "conflicts": "As of March 2008; current trail conditions were not re-checked. WTA says many tunnels and snow bridges on the trail were built after the Wellington disaster and are unsafe to enter."
+    },
+    {
+      "id": 63,
+      "claim": "The National Register nomination (1970s) says concrete foundations from the later town of Tye remain at the site; the page says to check with the Forest Service.",
+      "source": "Stevens Pass Historic District, National Register of Historic Places Inventory-Nomination Form, National Park Service",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/ccbfa180-5efc-4616-aeb1-1d1668004a6d",
+      "tier": 2,
+      "evidence": "\"Concrete foundations remain today, but their position indicates that they were part of later construction at Tye.\"",
+      "conflicts": "National Register nomination dates from the 1970s; present condition not re-checked."
+    },
+    {
+      "id": 64,
+      "claim": "The trail is for spring, summer and fall; it is not recommended for winter use.",
+      "source": "\"You can visit the scene of Stevens Pass avalanche,\" The Herald (Everett), March 1, 2008",
+      "url": "https://www.heraldnet.com/news/you-can-visit-the-scene-of-stevens-pass-avalanche/",
+      "tier": 2,
+      "evidence": "\"It's a spring, summer and fall hiking trail,\" said Tom Davis, a trail specialist with the U.S. Forest Service. \"We do not recommend it for winter use.\"",
+      "conflicts": "As of March 2008. The old page's Forest Service link is dead; confirm current conditions with the Forest Service."
+    }
+  ],
+  "leads_not_used": [
+    {
+      "item": "'A ten-foot wall of snow, half a mile long and a quarter-mile wide' and 'ten-foot high mass of snow' (Wikipedia, Wellington, Washington).",
+      "status": "No primary source; the court and Forest Service give different, larger figures. Cut."
+    },
+    {
+      "item": "Pull quote: 'Just after 1 a.m. on March 1, during a freak thunderstorm, a bolt of lightning struck the mountainside above Wellington. The impact was catastrophic.' and 'The Wellington disaster stands as a stark reminder...' (old page).",
+      "status": "No source; invented. Cut."
+    },
+    {
+      "item": "Time of 1:42 a.m. (old page).",
+      "status": "Partly traced: the Seattle Star of March 3, 1910, p. 10 says a dead engineer's watch stopped at 1:43 (OCR garbled; headline reads 43) and calls that the accepted time. The page uses the court's 'about 1:30' and lists 1:20, 'a little after 1' and 1:43 as disagreeing times."
+    },
+    {
+      "item": "Bailets Hotel 'missed by the avalanche' and employees 'rushed from the hotel' (Wikipedia).",
+      "status": "Not confirmed by any source checked; MOHAI photo caption shows the hotel stood there. Cut."
+    },
+    {
+      "item": "'In the years following 1910, not a single passenger would die from an avalanche on this route again' and 'avalanche forecasting' (old page).",
+      "status": "False (Corea, January 1916) and unsourced. Cut."
+    },
+    {
+      "item": "Official toll rises to 100 when other deaths Feb 25 to Mar 13 are counted (Krist, via Alpenglow notes).",
+      "status": "Tier 3; page mentions only the Cascade cook shack (2) and March 13 (1) from the Forest Service."
+    },
+    {
+      "item": "Charles Andrews's 1960 recollection of 'White Death moving down the mountainside' (HistoryLink, from Roe, Stevens Pass).",
+      "status": "Tier 3, recollection 50 years later; not used."
+    },
+    {
+      "item": "Gary Krist, The White Cascade (2007); Ruby El Hult, Northwest Disaster (1960); Roe, Stevens Pass (1995).",
+      "status": "Books not read; to consult for the book. Hult is the Forest Service's 'most authentic account'. Victim roster is used only through the Queen Anne Historical Society's transcription."
+    },
+    {
+      "item": "King County Archives / Washington State Archives coroner's inquest transcript ('John Brockman and others').",
+      "status": "Not located online; the verdict text was found in the Wenatchee Daily World. TODO for book."
+    },
+    {
+      "item": "Alleged looting of bodies by a laborer (Seattle Star March 3, p. 10).",
+      "status": "Single wire story; not used."
+    },
+    {
+      "item": "Dozens of other Chronicling America reports (Spokane Daily Chronicle, Daily Missoulian, Chicago Tribune).",
+      "status": "Skimmed; Missoulian March 24, 1910 p. 6 (https://www.loc.gov/resource/sn83025316/1910-03-24/ed-1/?sp=6) prints the same verdict with garbled OCR and says the verdict 'does not fix responsibility' on the railroad."
+    }
+  ],
+  "period_photos": [
+    {
+      "item": "Great Northern Railway Company Wellington Disaster records, 12 March 1910 photographs (MOHAI 1995.51.1-.12), e.g. 'Bodies wrapped in blankets lined up on shelves' and 'View northeast towards Wellington, showing depot, Bailets hotel and wrecked cabin'.",
+      "url": "https://archiveswest.orbiscascade.org/ark:80444/xv09594",
+      "rights": "MOHAI collection; contact library@mohai.org before use."
+    },
+    {
+      "item": "Asahel Curtis photographs of the Wellington disaster, 1910 (UW Special Collections 17465, 17467, 17474, 17477), shown on HistoryLink Essay 5127.",
+      "url": "https://www.historylink.org/file/5127",
+      "rights": "Check University of Washington Libraries Special Collections reuse terms; not verified."
+    }
+  ],
+  "verification": {
+    "checker": "independent subagent",
+    "rounds": [
+      {
+        "round": 1,
+        "date": "2026-12-17",
+        "result": "FAIL",
+        "fails": [
+          "Rogers quote cited to p.3 instead of p.1",
+          "96/35/61 attributed to the railroad instead of the MOHAI catalog note",
+          "slide time inconsistent, 1:43 watch evidence missed",
+          "'August 1914' unsupported",
+          "small unsupported details (cabins, portal, rotary plow, kitten, shovelers, blankets and sled, Brockman, present-tense Tye/trail)"
+        ]
+      },
+      {
+        "round": 2,
+        "date": "2026-12-17",
+        "result": "FAIL",
+        "fails": [
+          "'her two children' contradicted by three named children"
+        ]
+      },
+      {
+        "round": "lead fix",
+        "date": "2026-12-17",
+        "result": "fixed by lead, not re-checked",
+        "fails": []
+      }
+    ],
+    "headline": "h1 unchanged; dek approved by checker (2026-12-17)"
+  }
+}

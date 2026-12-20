@@ -1,0 +1,349 @@
+{
+  "post": "stories/empire-builder-vs-railroad-king.html",
+  "question": "What happened in the May 1901 fight for the Northern Pacific, and how did it lead to the Northern Securities case?",
+  "researched": "2026-12-14",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "The Hill and Harriman roads later contested the Deschutes Canyon (1909-11), a fight waged mostly in courts and by land deals; the violence is largely legend.",
+      "source": "ledger/deschutes-canyon-railroad-war.json claims 18-19 (National Register of Historic Places Registration Form, \"Maupin Section Foreman's House of the Des Chutes Railroad Company,\" Wasco County, Oregon, National Park Service (NRHP ref. 06001082), Section 8.)",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/06001082_text",
+      "tier": 2,
+      "evidence": "Deschutes ledger claim 18: Martin: \"There was no violence, although for a time it was threatened\"; Cogswell: \"it is possible the violence has been over-emphasized in the interest of drama\"; Schwantes: \"In fact, more ink than blood was spilled during the contest.\" | claim 19: \"Every means available in the courts was used\"; \"the General Land Office rejected the map of the Des Chutes RR ... The Deschutes RR filed an appeal with Secretary of the Interior Ballinger\"",
+      "conflicts": "Old tale said Hill and Harriman fought there 'with dynamite and shotguns'; corrected. Harriman died Sept. 9, 1909, early in that contest."
+    },
+    {
+      "id": 2,
+      "claim": "Hill built the Great Northern west without a federal land grant and it came through the Panic of 1893 solvent.",
+      "source": "ledger/james-j-hill-empire-builder.json claims 12 and 22 (PBS; HistoryLink 8115)",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/streamliners-hill/",
+      "tier": 2,
+      "evidence": "PBS: \"even without the federal assistance other railroads had received\"; HistoryLink: \"leaving the Great Northern the only solvent transcontinental line.\"",
+      "conflicts": null
+    },
+    {
+      "id": 3,
+      "claim": "By 1901 Hill controlled the Great Northern and was the largest stockholder in the Northern Pacific, backed by J. P. Morgan & Co., which had reorganized the NP.",
+      "source": "\"Jacob Schiff and the Northern Pacific Corner,\" American Heritage; Joseph Gilpin Pyle, The Life of James J. Hill, vol. 2 (1917), 'A Battle of Giants' (authorized biography; quotes Hill's and Morgan's testimony)",
+      "url": "https://www.americanheritage.com/jacob-schiff-and-northern-pacific-corner",
+      "tier": 2,
+      "evidence": "American Heritage: \"Hill, who controlled the Great Northern Railroad and was the largest stockholder in the Northern Pacific\". Morgan (in Pyle): \"We had reorganized the Northern Pacific.\"",
+      "conflicts": null
+    },
+    {
+      "id": 4,
+      "claim": "Neither the GN nor the NP reached Chicago; their traffic east stopped at the Twin Cities, and Hill wanted access to Chicago for his lines from there, fearing being shut out of markets.",
+      "source": "Theodore Roosevelt Center (Dickinson State University), The Northern Securities Case; Joseph Gilpin Pyle, The Life of James J. Hill, vol. 2 (1917), 'A Battle of Giants' (authorized biography; quotes Hill's and Morgan's testimony)",
+      "url": "https://www.theodorerooseveltcenter.org/encyclopedia/capitalism-and-labor/northern-securities-case/",
+      "tier": 2,
+      "evidence": "TR Center: \"Hill, who controlled the Great Northern and the Northern Pacific railroads, wanted to gain access to Chicago for his lines from the Twin Cities.\" Hill (in Pyle): \"It was a question of physical inability to reach the market. We would be shut out from the markets.\"",
+      "conflicts": null
+    },
+    {
+      "id": 5,
+      "claim": "Early in 1901 the GN and NP jointly bought nearly all the Burlington stock ($107M of $112M); its lines aggregated about 8,000 miles and extended from St. Paul to Chicago.",
+      "source": "Northern Securities Co. v. United States, 193 U.S. 197 (1904)",
+      "url": "https://www.law.cornell.edu/supremecourt/text/193/197",
+      "tier": 1,
+      "evidence": "\"Early in 1901 the Great Northern and Northern Pacific Railway Companies ... united in the purchase of the capital stock of the Chicago, Burlington, & Quincy Railway Company ... $107,000,000 of the $112,000,000 ... whose lines aggregated about 8,000 miles, and extended from St. Paul to Chicago\"",
+      "conflicts": "Great Northern annual report for June 30, 1901, quoted in Pyle: \"The Burlington system includes 7,992.60 miles\"; the two companies \"jointly purchased 1,075,772 shares\"."
+    },
+    {
+      "id": 6,
+      "claim": "The Burlington in Hill's hands threatened Union Pacific territory; Harriman wanted a joint interest in it; Hill refused; Harriman then sought control of the Northern Pacific, with Jacob Schiff of Kuhn, Loeb.",
+      "source": "Joseph Gilpin Pyle, The Life of James J. Hill, vol. 2 (1917), 'A Battle of Giants' (authorized biography; quotes Hill's and Morgan's testimony); \"Jacob Schiff and the Northern Pacific Corner,\" American Heritage",
+      "url": "https://archive.org/details/lifeofjamesjhill02pylerich",
+      "tier": 2,
+      "evidence": "Hill (in Pyle): \"I remember one reason why they wanted to get a joint interest in the Burlington; they said we were getting too strong for them, we were going down into their country\". American Heritage: Hill \"used the latter to seize control of the Chicago, Burlington and Quincy, a smaller road that threatened the Union Pacific's territory\"; \"When Hill refused to address Harriman's concerns, Harriman determined to get control of the Burlington by seizing control of the Northern Pacific.\"",
+      "conflicts": "Old tale: Harriman asked 'for a third'; not found; reworded to 'a joint interest'. The tale's 'one of the two railroads that owned it' rests on claim 5 (joint purchase); 'half' was not used."
+    },
+    {
+      "id": 7,
+      "claim": "Through April 1901 the Union Pacific interests quietly bought all the NP stock they could reach, common and preferred.",
+      "source": "Joseph Gilpin Pyle, The Life of James J. Hill, vol. 2 (1917), 'A Battle of Giants' (authorized biography; quotes Hill's and Morgan's testimony)",
+      "url": "https://archive.org/details/lifeofjamesjhill02pylerich",
+      "tier": 2,
+      "evidence": "\"During the month of April the Union Pacific interests were quietly gathering in all the Northern Pacific stock they could reach\"; UP secured \"$41,000,000 of preferred and $37,000,000 of common\"",
+      "conflicts": null
+    },
+    {
+      "id": 8,
+      "claim": "Hill did not know of the Union Pacific buying; Morgan, whose health was poor, went abroad after the Burlington purchase; Hill reached New York only about May 1; the stock's rise from $110 to $120 alarmed him like a falling barometer; the UP side told him they had secured control.",
+      "source": "Joseph Gilpin Pyle, The Life of James J. Hill, vol. 2 (1917), 'A Battle of Giants' (authorized biography; quotes Hill's and Morgan's testimony)",
+      "url": "https://archive.org/details/lifeofjamesjhill02pylerich",
+      "tier": 2,
+      "evidence": "\"In March, 1901, Mr. Hill said that he had no knowledge of any Union Pacific parties holding stock in the Northern Pacific. Early in May they advised him that they had secured a substantial control.\"; \"After the Burlington purchase had been concluded, Mr. Morgan, whose health was poor, went abroad\"; \"On the second day of May ... Mr. Hill had reached New York only the day before. He lost no time. The steady rise in price to from $110 to $120 was to him like a steady fall of the barometer.\"",
+      "conflicts": "Old tale had Hill in Seattle racing east on a special train; not found; cut. Morgan's whereabouts: see claim 28 (Aix-les-Bains)."
+    },
+    {
+      "id": 9,
+      "claim": "Morgan, in Europe, was cabled for authority to buy 150,000 NP common shares at the market opening Monday, May 6, 1901; he decided to buy 150,000 shares.",
+      "source": "\"Jacob Schiff and the Northern Pacific Corner,\" American Heritage; Joseph Gilpin Pyle, The Life of James J. Hill, vol. 2 (1917), 'A Battle of Giants' (authorized biography; quotes Hill's and Morgan's testimony)",
+      "url": "https://www.americanheritage.com/jacob-schiff-and-northern-pacific-corner",
+      "tier": 2,
+      "evidence": "American Heritage: \"Morgan was in Europe and received a frantic cable asking for authority to buy 150,000 common shares of Northern Pacific at the opening of the market on Monday morning, May 6, 1901.\" Morgan (in Pyle): \"I made up my mind that it would be desirable to buy 150,000 shares of stock, which we proceeded to do\"",
+      "conflicts": null
+    },
+    {
+      "id": 10,
+      "claim": "The sensational movement in NP began Monday (May 6); both the Harriman and Morgan-Hill syndicates claimed control and both feared to lend stock to the shorts; the shorts learned on Wednesday they were cornered.",
+      "source": "The St. Louis Republic, May 10, 1901, p. 2 (New York dispatches of May 9)",
+      "url": "https://www.loc.gov/resource/sn84020274/1901-05-10/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"On Monday last there began a sensational movement in Northern Pacific ... Both the Harriman syndicate and the Morgan-Hill interests claimed control, and the predicament of the shorts was made worse by the fear of both the Harriman and Morgan syndicates to lend the stocks to the shorts. The shorts learned yesterday that they were severely cornered\"",
+      "conflicts": "OCR cleaned. The same article adds: 'Kuhn, Loeb & Co. this morning renewed their offer to loan the stock they hold, but it was stated that the Morgans did not care to enter the compact.' The tale says only that both were afraid to lend it out."
+    },
+    {
+      "id": 11,
+      "claim": "Harriman and Morgan between them held most of the NP common (630,000 of 800,000 shares); most of the shares then trading had been sold short.",
+      "source": "\"Jacob Schiff and the Northern Pacific Corner,\" American Heritage",
+      "url": "https://www.americanheritage.com/jacob-schiff-and-northern-pacific-corner",
+      "tier": 2,
+      "evidence": "\"On Monday morning Harriman and Morgan held between them 630,000 of the 800,000 shares of Northern Pacific common in existence. ... The vast majority of these, of course, had been sold 'short.'\"",
+      "conflicts": null
+    },
+    {
+      "id": 12,
+      "claim": "NP closed Wednesday, May 8, at $160; Thursday's first sales were at $170, ten points above Wednesday's close.",
+      "source": "The St. Louis Republic, May 10, 1901, p. 2 (New York dispatches of May 9)",
+      "url": "https://www.loc.gov/resource/sn84020274/1901-05-10/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"600 shares were sold at 170, just ten points above Wednesday's close\"",
+      "conflicts": "Old tale: $180 on May 8; corrected to the $160 close."
+    },
+    {
+      "id": 13,
+      "claim": "On May 9 cash sales ran to $200, $300, $400; just before 11 a.m. the stock sold 'regular' at $700, and just after that Street & Norton sold 300 shares for cash at $1,000 a share.",
+      "source": "The St. Louis Republic, May 10, 1901, p. 2 (New York dispatches of May 9)",
+      "url": "https://www.loc.gov/resource/sn84020274/1901-05-10/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"200 'cash' at 300, 100 'cash' at 400\"; \"Just before the clock struck 11, 100 shares changed hands 'regular' 550 and the next sale was the highest 'regular' sale of the record-breaking day, the highest that ever ran upon the tape, $700 a share. It was just after this that the stock sold 'cash' for $1,000 a share, Street & Norton letting 300 shares go at that figure to a desperate victim of the corner.\"",
+      "conflicts": "'Just before the clock struck 11' belongs to the $550 sale; the $700 and $1,000 sales followed it, so the record box says 'around 11 a.m.' The tale says $700 'just before eleven' (consecutive sales). American Heritage also: 'That morning the firm of Street and Norton sold 300 shares ... at one thousand dollars a share'. Old tale said $1,000 'in the afternoon'; corrected."
+    },
+    {
+      "id": 14,
+      "claim": "Shorts liquidated other holdings to buy NP and stocks plunged; other stocks were liquidated at any prices; US Steel common dropped from above 40 to 24; between 11 and 12 o'clock 1,000,000 shares were thrown overboard; 'the shortest and worst panic ... a rich man's panic' (pull quote).",
+      "source": "The St. Louis Republic, May 10, 1901, p. 2 (New York dispatches of May 9)",
+      "url": "https://www.loc.gov/resource/sn84020274/1901-05-10/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"united States Steel common dropped from above 40 to 24, and in all other stocks prices crashed headlong from 10 to 40 points ... Stocks were liquidated at any prices\"; \"between 11 and 12 o'clock 1,000,000 shares were thrown overboard\"; \"It was the shortest and worst panic that the street has ever known. It was a rich man's panic\" American Heritage: \"As they liquidated their other assets to buy Northern Pacific, stocks and bonds plunged.\"",
+      "conflicts": "OCR cleaned ('panlo', 'tho'). American Heritage gives Steel 'from 40 to 26'. Old tale's 'thousands of small investors wiped clean' is not supported; the paper describes ruin among speculators."
+    },
+    {
+      "id": 15,
+      "claim": "Many men were 'reduced to absolute ruin' in minutes; losses scattered from New York to Seattle, London and Berlin.",
+      "source": "The St. Louis Republic, May 10, 1901, p. 2 (New York dispatches of May 9)",
+      "url": "https://www.loc.gov/resource/sn84020274/1901-05-10/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"In the brokers' offices many men sat who were reduced to absolute ruin as a result of fifteen minutes' proceedings on the Stock Exchange\"; \"with the losers scattered from New York to Seattle, London and Berlin\"",
+      "conflicts": null
+    },
+    {
+      "id": 16,
+      "claim": "At 12:30 p.m. May 9 Schiff announced: 'An understanding has been made between this house and that of J. P. Morgan & Co., whereby no deliveries of Northern Pacific stock will be forced.'",
+      "source": "The St. Louis Republic, May 10, 1901, p. 2 (New York dispatches of May 9)",
+      "url": "https://www.loc.gov/resource/sn84020274/1901-05-10/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"The following announcement, made at 12:30 p.m. by Jacob Schiff of Kuhn, Loeb & Co., probably saved a far worse panic in Wall street than that which took place: An understanding has been made between this house and that of J. P. Morgan & Co., whereby no deliveries of Northern Pacific stock will be forced.\"",
+      "conflicts": "OCR cleaned. Old tale placed the truce 'that evening'; corrected."
+    },
+    {
+      "id": 17,
+      "claim": "A dozen banks agreed to raise $16,000,000 to bring call-money rates down to 6 percent.",
+      "source": "The St. Louis Republic, May 10, 1901, p. 2 (New York dispatches of May 9)",
+      "url": "https://www.loc.gov/resource/sn84020274/1901-05-10/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"the principal banks in the field agreed to form a pool and raise a fund to loan the money rate down to 6 per cent ... The dozen banks quickly came to an agreement to raise $16,000,000\"",
+      "conflicts": null
+    },
+    {
+      "id": 18,
+      "claim": "The shorts were allowed to settle at $150 a share.",
+      "source": "The Sun (New York), May 10, 1901, p. 10; \"Jacob Schiff and the Northern Pacific Corner,\" American Heritage",
+      "url": "https://www.loc.gov/resource/sn83030272/1901-05-10/ed-1/?sp=10",
+      "tier": 1,
+      "evidence": "The Sun (poor OCR): \"which the sellers are unable to deliver ... on the basis of $150 per share\". American Heritage: \"would allow the shorts to settle at $150 a share.\"",
+      "conflicts": "The old record box said $150 and $160 both appear; $150 is the settlement figure in the period report used."
+    },
+    {
+      "id": 19,
+      "claim": "Hill's side insisted it was not a corner: 'How could we sell at any price? ... we were investors.'",
+      "source": "Joseph Gilpin Pyle, The Life of James J. Hill, vol. 2 (1917), 'A Battle of Giants' (authorized biography; quotes Hill's and Morgan's testimony)",
+      "url": "https://archive.org/details/lifeofjamesjhill02pylerich",
+      "tier": 2,
+      "evidence": "\"'How could we sell at any price?' said Mr. Hill; 'we were investors. We were not speculators.'\"",
+      "conflicts": "Used only as background for 'neither man had won outright'; not quoted in the tale."
+    },
+    {
+      "id": 20,
+      "claim": "Afterward the UP side held a majority of total NP stock, but Hill and Morgan held over $42.5M of the common, a majority of about $3M, and the common carried control.",
+      "source": "Joseph Gilpin Pyle, The Life of James J. Hill, vol. 2 (1917), 'A Battle of Giants' (authorized biography; quotes Hill's and Morgan's testimony)",
+      "url": "https://archive.org/details/lifeofjamesjhill02pylerich",
+      "tier": 2,
+      "evidence": "\"the Union Pacific people were found with a majority of the total stock of the Northern Pacific. The Hill and Morgan interests had more than $42,500,000 of the common stock, a majority of about $3,000,000\"; \"upon the common stock alone rested the ultimate control\"",
+      "conflicts": null
+    },
+    {
+      "id": 21,
+      "claim": "The Northern Securities Company was a New Jersey corporation, organized (incorporated Nov. 13, 1901) with $400,000,000 capital to hold the stock of the GN and NP.",
+      "source": "Northern Securities Co. v. United States, 193 U.S. 197 (1904); Joseph Gilpin Pyle, The Life of James J. Hill, vol. 2 (1917), 'A Battle of Giants' (authorized biography; quotes Hill's and Morgan's testimony)",
+      "url": "https://www.law.cornell.edu/supremecourt/text/193/197",
+      "tier": 1,
+      "evidence": "Supreme Court: \"the Northern Securities Company, a corporation of New Jersey\"; \"a holding corporation, to be called the Northern Securities Company, with a capital stock of $400,000,000\". Pyle: \"The charter was taken out in New Jersey\"; \"Its authorized capital stock was $400,000,000\"",
+      "conflicts": "MNHS gives Nov. 1, 1901 as the announcement date; Pyle gives Nov. 13 for incorporation. TR Center says it held the majority of CB&Q shares as well; the Court says it held GN and NP stock, which in turn held the Burlington. Tale: 'and with them the Burlington'."
+    },
+    {
+      "id": 22,
+      "claim": "Hill was president of Northern Securities; of the first 15 directors, six represented NP interests, four GN, three UP.",
+      "source": "Joseph Gilpin Pyle, The Life of James J. Hill, vol. 2 (1917), 'A Battle of Giants' (authorized biography; quotes Hill's and Morgan's testimony)",
+      "url": "https://archive.org/details/lifeofjamesjhill02pylerich",
+      "tier": 2,
+      "evidence": "\"The first Board of Directors consisted of fifteen men. Six represented Northern Pacific interests, four Great Northern, three Union Pacific, and two were what might be called 'at large.' The presidency was unanimously conferred upon Mr. Hill.\"",
+      "conflicts": "Old tale: 'Hill ran it, Morgan and Harriman both sat inside it'; reworded."
+    },
+    {
+      "id": 23,
+      "claim": "Theodore Roosevelt took the oath of office at Buffalo on September 14, 1901 (two months before the holding company).",
+      "source": "The St. Louis Republic, Sept. 15, 1901, p. 1",
+      "url": "https://www.loc.gov/resource/sn84020274/1901-09-15/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"THEODORE ROOSEVELT HAS TAKEN OATH OF OFFICE\"",
+      "conflicts": null
+    },
+    {
+      "id": 24,
+      "claim": "On March 10, 1902, the United States, by Attorney General Philander C. Knox, filed suit at St. Paul against Northern Securities, the GN and the NP.",
+      "source": "The Billings Gazette, Mar. 11, 1902, p. 1",
+      "url": "https://www.loc.gov/resource/sn84036008/1902-03-11/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"St. Paul, March 10.-The papers in the suit of the United States against the railroad merger ... were filed in the federal court. Suit is against the Northern Securities company, the Great Northern Railway company, the Northern Pacific Railway company and others ... signed by ... Philander C. Knox, attorney general\"",
+      "conflicts": null
+    },
+    {
+      "id": 25,
+      "claim": "The suit was brought under the Sherman Anti-Trust Act as a combination in restraint of trade.",
+      "source": "Theodore Roosevelt Center (Dickinson State University), The Northern Securities Case",
+      "url": "https://www.theodorerooseveltcenter.org/encyclopedia/capitalism-and-labor/northern-securities-case/",
+      "tier": 2,
+      "evidence": "\"instructed his Justice Department to break up this holding company on the grounds that it was an illegal combination acting in restraint of trade. Using the Sherman Anti-Trust Act\"",
+      "conflicts": "TR Center dates the instruction '1901'; the suit was filed March 1902 (claim 24)."
+    },
+    {
+      "id": 26,
+      "claim": "On March 14, 1904, the Supreme Court affirmed the decree against Northern Securities, 5-4 (Holmes, Fuller, White and Peckham dissenting).",
+      "source": "Northern Securities Co. v. United States, 193 U.S. 197 (1904)",
+      "url": "https://www.law.cornell.edu/supremecourt/text/193/197",
+      "tier": 1,
+      "evidence": "\"Decided March 14, 1904\"; \"The judgment of the court is that the decree below be and hereby is affirmed\"; \"Mr. Justice Holmes, with whom concurred the Chief Justice, Mr. Justice White, and Mr. Justice Peckham, dissenting\"",
+      "conflicts": null
+    },
+    {
+      "id": 27,
+      "claim": "The Deschutes fight ended in a sharing agreement (joint operation, 1910).",
+      "source": "Ward Tonsfeldt and Paul G. Claeyssens, \"Railroads into Central Oregon,\" Oregon History Project, Oregon Historical Society, 2004, rev. 2014.",
+      "url": "https://www.oregonhistoryproject.org/articles/railroads-into-central-oregon/",
+      "tier": 2,
+      "evidence": "\"worked out an agreement for joint operation by May 1910. Both railroads would use the Oregon Trunk line from North Junction to South Junction (10.4 miles) and from Metolius to Bend (42.6 miles). Both railroads would also use the twenty-four miles of Des Chutes Railroad track from South Junction to Metolius.\"",
+      "conflicts": null
+    },
+    {
+      "claim": "As the panic broke, Morgan was reported hurrying from Aix-les-Bains, France, to London.",
+      "source": "The St. Louis Republic, May 10, 1901, p. 2 (news summary)",
+      "url": "https://www.loc.gov/resource/sn84020274/1901-05-10/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"J. Pierpont Morgan is hurrying from Aix les Bains, France, to London to be in position to aid in checking a panic on Wall street.\"",
+      "conflicts": "OCR cleaned ('Alx les Bains'). Aix-les-Bains is a spa town, so the old tale's 'taking the waters in France' was close; restored with this source.",
+      "id": 28
+    },
+    {
+      "claim": "By noon on May 9 the panic threatened to ruin not just the shorts but the Street itself; the Morgan bank and Kuhn, Loeb then called a truce.",
+      "source": "\"Jacob Schiff and the Northern Pacific Corner,\" American Heritage",
+      "url": "https://www.americanheritage.com/jacob-schiff-and-northern-pacific-corner",
+      "tier": 2,
+      "evidence": "\"By noon the panic was threatening to engulf in ruin not just the shorts but the Street itself. The Morgan bank and Kuhn, Loeb called a hasty truce.\"",
+      "conflicts": null,
+      "id": 29
+    },
+    {
+      "claim": "Hill was a one-eyed Canadian (born in Upper Canada; an arrow cost him the sight of one eye).",
+      "source": "ledger/james-j-hill-empire-builder.json claims 1-2 (Pyle, Life of James J. Hill, vol. 1)",
+      "url": "https://archive.org/details/lifeofjamesjhill01pyleuoft",
+      "tier": 2,
+      "evidence": "Pyle: \"James J. Hill, the second child of these parents, was born into this environment September 16, 1838\" (near Rockwood, township of Eramosa); \"the accidental stroke of an arrow in boyhood deprived him of the sight of one eye.\"",
+      "conflicts": null,
+      "id": 30
+    }
+  ],
+  "leads_not_used": [
+    {
+      "item": "Ticker 'running four hours late' on May 9, 1901.",
+      "status": "Not found in period reports read; St. Louis Republic says Chicago brokers were 'scarcely a minute behind'. Cut."
+    },
+    {
+      "item": "Hill 'out in Seattle looking at his docks' and his 'special train' east.",
+      "status": "Not found; Pyle says only that he reached New York about May 1. Cut."
+    },
+    {
+      "item": "Morgan 'taking the waters in France'.",
+      "status": "Supported after all: the St. Louis Republic, May 10, 1901, p. 2 has Morgan 'hurrying from Aix les Bains, France'. Restored in the tale as claim 28."
+    },
+    {
+      "item": "Harriman asked for 'a third' of the Burlington.",
+      "status": "Sources say a 'joint interest'; fraction cut."
+    },
+    {
+      "item": "'Ned' Harriman nickname.",
+      "status": "Not used in sources consulted; cut."
+    },
+    {
+      "item": "Prices of $130, $150 and $180 before May 9.",
+      "status": "Only the $110-120 rise (Pyle) and the $160 Wednesday close (St. Louis Republic) confirmed; others cut."
+    },
+    {
+      "item": "'Thousands of small investors wiped clean'.",
+      "status": "Not supported; period paper calls it 'a rich man's panic'. Cut."
+    },
+    {
+      "item": "Pyle's claim that the 'lurid tales' of May 9 are 'fairy stories'.",
+      "status": "Noted; tale uses only figures from period reports."
+    },
+    {
+      "item": "Wikipedia articles on the Panic of 1901 and Northern Securities (old sources).",
+      "status": "Tier 3; replaced with primary and tier 2 sources."
+    },
+    {
+      "item": "Britannica entry on Northern Securities (old source).",
+      "status": "Not needed; removed."
+    }
+  ],
+  "period_photos": [
+    {
+      "item": "Newspaper cartoons and photographs of the New York Stock Exchange crowd, May 9, 1901 (Chronicling America illustrated pages)",
+      "status": "Public domain by date; specific image not selected."
+    }
+  ],
+  "verification": {
+    "checker": "independent subagent (separate from the writer); opened every claim's source",
+    "rounds": [
+      {
+        "round": 1,
+        "date": "2026-12-14",
+        "result": "FAIL",
+        "fails": [
+          "Soften 'neither side would lend a share of it'. The same source says Kuhn, Loeb renewed an offer to lend.",
+          "Take 'Morgan was taking the waters in France' off the record box's correction list. The St. Louis Republic, May 10, 1901, p. 2 has Morgan 'hurrying from Aix les Bains, France'.",
+          "Record box: the $1,000 cash sale (and the $700 sale) came just after 11, not 'before 11 a.m.'; say 'around 11 a.m.'",
+          "Add ledger support for the UP-feared-the-Burlington line, for shorts liquidating other stocks to cover (American Heritage), and for 'owned half', or reword those lines.",
+          "Cut or source 'a general panic would have cost the winners more than the railroad was worth'.",
+          "Housekeeping: claim 2 should point to Hill ledger claim 12, not 11. Optionally add a cross-reference for 'one-eyed Canadian'."
+        ]
+      },
+      {
+        "round": 2,
+        "date": "2026-12-14",
+        "result": "PASS",
+        "fails": []
+      }
+    ]
+  }
+}

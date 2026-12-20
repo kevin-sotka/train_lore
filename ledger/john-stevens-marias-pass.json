@@ -1,0 +1,343 @@
+{
+  "post": "stories/john-stevens-marias-pass.html",
+  "question": "What did John F. Stevens actually do in Marias Pass in December 1889, and why did a low pass matter so much to Hill's railroad?",
+  "researched": "2026-12-14",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Critics called it 'Hill's Folly' because no one had built at that scale without government land grants or financial concessions; Hill wanted the straightest, shortest line.",
+      "source": "PBS American Experience, James J. Hill",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/streamliners-hill/",
+      "tier": 2,
+      "evidence": "\"Because no other company had tried building on such a massive scale without government land grants or financial concessions, critics derided the scheme as 'Hill's Folly.' But Hill was determined to find the straightest, shortest distance across the Northwest\"",
+      "conflicts": "St. Paul & Pacific (predecessor) received Minnesota land grants; noted in record box."
+    },
+    {
+      "id": 2,
+      "claim": "Stevens attended public schools and a state normal school at Farmington, Maine; began as ax wielder and rod-and-instrument man on Minneapolis surveys 1874-75.",
+      "source": "Hidy & Hidy, \"John Frank Stevens: Great Northern Engineer,\" Minnesota History 41:8 (1969) (cites GN records and Stevens' Recollections)",
+      "url": "https://storage.googleapis.com/mnhs-org-support/mn_history_articles/41/v41i08p345-361.pdf",
+      "tier": 2,
+      "evidence": "\"He attended public schools and completed his formal education at a state normal school in Farmington, Maine. While employed as ax wielder and rod-and-instrument man in surveys for the city of Minneapolis in 1874-75\"",
+      "conflicts": "Old version: 'virtually no formal education past high school'. Corrected."
+    },
+    {
+      "id": 3,
+      "claim": "Stevens located Canadian Pacific line in the Rocky Mountains and Gold Range in British Columbia.",
+      "source": "Hidy & Hidy, \"John Frank Stevens: Great Northern Engineer,\" Minnesota History 41:8 (1969) (cites GN records and Stevens' Recollections)",
+      "url": "https://storage.googleapis.com/mnhs-org-support/mn_history_articles/41/v41i08p345-361.pdf",
+      "tier": 2,
+      "evidence": "\"division engineer (1883-84) for the location of much of the main line in the Rocky Mountains and Gold Range in British Columbia\"",
+      "conflicts": null
+    },
+    {
+      "id": 4,
+      "claim": "Indians and other white men had known Marias Pass; Stevens was first to judge it practicable as a location engineer and make it public.",
+      "source": "Hidy & Hidy, \"John Frank Stevens: Great Northern Engineer,\" Minnesota History 41:8 (1969) (cites GN records and Stevens' Recollections)",
+      "url": "https://storage.googleapis.com/mnhs-org-support/mn_history_articles/41/v41i08p345-361.pdf",
+      "tier": 2,
+      "evidence": "\"Some writers point out that Indians and other white men had known Marias Pass ... He was the first, however, to explore the pass as a location engineer, to judge its practicability for a railroad, and to make the findings public.\"",
+      "conflicts": null
+    },
+    {
+      "id": 5,
+      "claim": "Lewis and Clark never found the pass.",
+      "source": "PBS American Experience, John Stevens",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/streamliners-stevens/",
+      "tier": 2,
+      "evidence": "\"What Lewis and Clark and countless others had tried, Stevens accomplished.\"",
+      "conflicts": "Old version: 'Lewis and Clark ... missed it entirely'. Kept in soft form."
+    },
+    {
+      "id": 6,
+      "claim": "Beckler (chief engineer of the GN Pacific Extension) sent Haskell east from Flathead Lake and Stevens west from Fort Assiniboine near Havre.",
+      "source": "Hidy & Hidy, \"John Frank Stevens: Great Northern Engineer,\" Minnesota History 41:8 (1969) (cites GN records and Stevens' Recollections)",
+      "url": "https://storage.googleapis.com/mnhs-org-support/mn_history_articles/41/v41i08p345-361.pdf",
+      "tier": 2,
+      "evidence": "\"Beckler sent engineer Charles Frederick Beals Haskell to travel east from Flathead Lake and directed John Frank Stevens to go from Fort Assiniboine, a military reservation not far from the present Havre, Montana, west toward the summit\"",
+      "conflicts": "Old version: 'Hill had a hunch. He sent Stevens'; 'left Havre in November with mule team'. Corrected."
+    },
+    {
+      "id": 7,
+      "claim": "At Fort Assiniboine given buckboard, driver, horse, supplies; early December report from Blackfoot Agency: 130 miles, nothing steeper than 1% grade.",
+      "source": "Hidy & Hidy, \"John Frank Stevens: Great Northern Engineer,\" Minnesota History 41:8 (1969) (cites GN records and Stevens' Recollections)",
+      "url": "https://storage.googleapis.com/mnhs-org-support/mn_history_articles/41/v41i08p345-361.pdf",
+      "tier": 2,
+      "evidence": "\"Stevens had been provided with a buckboard, driver, horse, and supplies. The message from the Piegan post office at the Blackfoot Agency read: 'Line from Assinniboine to this point will not exceed 15,000 cy. per mile: distance 130 miles: nothing steeper than 1% grade.'\"",
+      "conflicts": null
+    },
+    {
+      "id": 8,
+      "claim": "From the agency, mule team, snowshoes, reluctant Flathead guide; left animals, then settled exhausted guide by a fire; walked on alone.",
+      "source": "Hidy & Hidy, \"John Frank Stevens: Great Northern Engineer,\" Minnesota History 41:8 (1969) (cites GN records and Stevens' Recollections)",
+      "url": "https://storage.googleapis.com/mnhs-org-support/mn_history_articles/41/v41i08p345-361.pdf",
+      "tier": 2,
+      "evidence": "\"He had set out from the agency with a mule team, snowshoes, and a reluctant Flathead Indian. First he left the animals behind and then settled the exhausted Indian by a fire. Stevens walked alone on the deep snow\"",
+      "conflicts": "Old version: guide 'built a fire and stayed with the mules'; morning finding guide nearly dead, fire out; mules died. Not in Hidy; cut."
+    },
+    {
+      "id": 9,
+      "claim": "The guide was a reluctant Flathead (name not used in the tale).",
+      "source": "Hidy & Hidy (1969); PBS American Experience",
+      "url": "https://storage.googleapis.com/mnhs-org-support/mn_history_articles/41/v41i08p345-361.pdf",
+      "tier": 2,
+      "evidence": "Hidy: \"a reluctant Flathead Indian\"; PBS: \"aided by a Flathead Indian guide\"",
+      "conflicts": "Name 'Coonsah' from popular accounts; not in sources used. Cut from prose; mentioned only as unconfirmed in the record box."
+    },
+    {
+      "id": 10,
+      "claim": "December 11, 1889, reconnaissance through Marias Pass, far enough to see water flow west; tramped all night on summit at 40 below.",
+      "source": "Hidy & Hidy, \"John Frank Stevens: Great Northern Engineer,\" Minnesota History 41:8 (1969) (cites GN records and Stevens' Recollections)",
+      "url": "https://storage.googleapis.com/mnhs-org-support/mn_history_articles/41/v41i08p345-361.pdf",
+      "tier": 2,
+      "evidence": "\"He made a reconnaissance through Marias Pass on December 11, 1889, going far enough to observe that the course of water was west. On the summit he tramped all night to survive the 40-degree-below temperature.\"",
+      "conflicts": null
+    },
+    {
+      "id": 11,
+      "claim": "Beckler 1890: elevation 5,214 ft, 'lower than any pass I have heard of in the range crossed by a Railroad'.",
+      "source": "Hidy & Hidy, \"John Frank Stevens: Great Northern Engineer,\" Minnesota History 41:8 (1969) (cites GN records and Stevens' Recollections)",
+      "url": "https://storage.googleapis.com/mnhs-org-support/mn_history_articles/41/v41i08p345-361.pdf",
+      "tier": 2,
+      "evidence": "\"satisfied with this elevation of only '5,214 ft. which is lower than any pass I have heard of in the range crossed by a Railroad.'\"",
+      "conflicts": "Old version: 5,216 ft; 'lowest crossing between Canada and central New Mexico'. Replaced."
+    },
+    {
+      "id": 12,
+      "claim": "Pull quote: Hill's 1890 first annual report, 52.8 feet per mile eastern approach, no tunnel.",
+      "source": "Hidy & Hidy, \"John Frank Stevens: Great Northern Engineer,\" Minnesota History 41:8 (1969) (cites GN records and Stevens' Recollections)",
+      "url": "https://storage.googleapis.com/mnhs-org-support/mn_history_articles/41/v41i08p345-361.pdf",
+      "tier": 2,
+      "evidence": "\"Hill announced that 'An extremely favorable pass over the main range of the Rocky Mountains has been found for this line, permitting a maximum grade, on the eastern approach, of 52.8 feet per mile, no tunnel being necessary.'\"",
+      "conflicts": "Old version: 1.8% eastern approach; 52.8 ft/mi = 1.0%. Corrected. 'Shortened by 150 miles' unsourced; cut."
+    },
+    {
+      "id": 13,
+      "claim": "Tracks joined at Scenic, Washington, early January 1893.",
+      "source": "Hidy & Hidy, \"John Frank Stevens: Great Northern Engineer,\" Minnesota History 41:8 (1969) (cites GN records and Stevens' Recollections)",
+      "url": "https://storage.googleapis.com/mnhs-org-support/mn_history_articles/41/v41i08p345-361.pdf",
+      "tier": 2,
+      "evidence": "\"By early January, 1893, tracks were joined at Scenic, Washington, near the summit of the Cascades\"",
+      "conflicts": "Old version: 'completed January 6, 1893' (consistent with the-switchback-era ledger)."
+    },
+    {
+      "id": 14,
+      "claim": "1893: NP, UP and Santa Fe went bankrupt, leaving GN the only solvent transcontinental.",
+      "source": "HistoryLink.org Essay 8115",
+      "url": "https://www.historylink.org/file/8115",
+      "tier": 3,
+      "evidence": "\"During 1893 the Northern Pacific Railroad ..., the Union Pacific, and the Atchison, Topeka, & Santa Fe all went bankrupt, leaving the Great Northern the only solvent transcontinental line.\"",
+      "conflicts": "Tier 3. Old version: 'only transcontinental ... without a single dollar of government land grants or subsidies' (overstated)."
+    },
+    {
+      "id": 15,
+      "claim": "Stevens found Stevens Pass in 1890; planned the first Cascade Tunnel, finished 1900.",
+      "source": "Hidy & Hidy, \"John Frank Stevens: Great Northern Engineer,\" Minnesota History 41:8 (1969) (cites GN records and Stevens' Recollections)",
+      "url": "https://storage.googleapis.com/mnhs-org-support/mn_history_articles/41/v41i08p345-361.pdf",
+      "tier": 2,
+      "evidence": "\"The first Cascade Tunnel, completed in 1900, was one of Stevens' major projects ... As early as 1896 Stevens reviewed the surveys ... planned the work that started in 1897\"; PBS: \"The following year, Stevens conquered another pass - now called the Stevens Pass\"",
+      "conflicts": null
+    },
+    {
+      "id": 16,
+      "claim": "Chief engineer of the Panama Canal 1905-1907; rebuilt the Panama Railroad; pushed for a lock canal; Goethals said Stevens deserved the credit.",
+      "source": "PBS American Experience, Chief Engineers of the Panama Canal; and John Stevens (streamliners-stevens)",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/panama-canal-chief-engineers-panama-canal/",
+      "tier": 2,
+      "evidence": "\"oversaw ... restructuring of the Panama Railroad\" (PBS chief engineers page); \"Stevens' successful push to build a loch system instead of a sea-level canal\"; \"Goethals felt unworthy of this title, saying that his predecessor, John F. Stevens, truly deserved it\"",
+      "conflicts": "Hidy: chief engineer 1905-1907. Old 'digging is the least thing of all' quote (secondary only) and '30,000 workers', 'eliminating yellow fever' cut."
+    },
+    {
+      "id": 17,
+      "claim": "Statue unveiled July 21, 1925 at Summit, Montana, by the Great Northern; Stevens present; shows him in heavy winter clothes; site approximates where he walked.",
+      "source": "Hidy & Hidy, \"John Frank Stevens: Great Northern Engineer,\" Minnesota History 41:8 (1969) (cites GN records and Stevens' Recollections)",
+      "url": "https://storage.googleapis.com/mnhs-org-support/mn_history_articles/41/v41i08p345-361.pdf",
+      "tier": 2,
+      "evidence": "\"the unveiling on July 21, 1925, of a statue in Stevens' honor at Summit, Montana ... the famed engineer himself participated ... The sculptured figure shows Stevens dressed in heavy winter clothes, and the site approximates the place where he walked\"; Poplar Standard 1925: \"the Stevens statue, erected at Marias pass by the Great Northern railway\"; \"an heroic bronze statue\"",
+      "conflicts": null
+    },
+    {
+      "id": 18,
+      "claim": "Grandson in cadet uniform released the flag; Justice Pierce Butler presented a bouquet of wildflowers from the mountainside Stevens crossed Dec 11, 1889.",
+      "source": "The Poplar Standard, Aug. 7, 1925, p. 2",
+      "url": "https://www.loc.gov/resource/sn86075284/1925-08-07/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "\"The cadet was John Frank Stevens third, a grandson of the engineer\"; \"he presented Mr. Stevens with a bouquet of wild flowers picked from the mountain side, traversed by the veteran engineer on December 11, 1889\"",
+      "conflicts": null
+    },
+    {
+      "id": 19,
+      "claim": "Stevens born April 25, 1853; died 1943 at 90 (so 72 in July 1925).",
+      "source": "Hidy & Hidy, \"John Frank Stevens: Great Northern Engineer,\" Minnesota History 41:8 (1969) (cites GN records and Stevens' Recollections)",
+      "url": "https://storage.googleapis.com/mnhs-org-support/mn_history_articles/41/v41i08p345-361.pdf",
+      "tier": 2,
+      "evidence": "\"Born in West Gardiner, Maine, on April 25, 1853 ... during his ninety years\"; \"John F. Stevens, 1853-1943\"",
+      "conflicts": null
+    },
+    {
+      "id": 20,
+      "claim": "The 60-ft stone obelisk at Marias Pass is the Roosevelt Memorial (1930-31), not a Stevens monument.",
+      "source": "Forest History Society, Roosevelt Memorial Obelisk",
+      "url": "https://foresthistory.org/?p=7129",
+      "tier": 2,
+      "evidence": "Roosevelt Memorial Obelisk, dedicated October 1931 at Marias Pass",
+      "conflicts": "Old version attributed the obelisk to Stevens. Corrected."
+    },
+    {
+      "id": 21,
+      "claim": "Later that month Stevens completed his examination and reported to Beckler in Helena.",
+      "source": "Hidy & Hidy, Minnesota History 41:8 (1969)",
+      "url": "https://storage.googleapis.com/mnhs-org-support/mn_history_articles/41/v41i08p345-361.pdf",
+      "tier": 2,
+      "evidence": "\"Later that month Stevens completed his examination to the summit of the Rockies and reported to Beckler in Helena.\"",
+      "conflicts": null
+    },
+    {
+      "id": 22,
+      "claim": "Hill required a route with short mileage and low grades for economical operation to attract bulky freight.",
+      "source": "Hidy & Hidy, Minnesota History 41:8 (1969)",
+      "url": "https://storage.googleapis.com/mnhs-org-support/mn_history_articles/41/v41i08p345-361.pdf",
+      "tier": 2,
+      "evidence": "\"his requirement of a route that promised short mileage, low grades, and other characteristics which would facilitate economical railroad operation and thus attract bulky freight\"",
+      "conflicts": null
+    },
+    {
+      "id": 23,
+      "claim": "Statue stands at the Marias Pass wayside on US 2 beside the Roosevelt obelisk (erected 1930); pass long used by Blackfeet and other tribes.",
+      "source": "Center for Land Use Interpretation, Marias Pass Monuments",
+      "url": "https://clui.org/ludb/site/marias-pass-monuments",
+      "tier": 2,
+      "evidence": "\"A wayside at the pass has a number of monuments, the largest of which is a stone obelisk. It was erected by the federal highway bureau in 1930 ... On the other side of the obelisk is a figurative statue of John F. Stevens ... the pass, which had long been in use by Blackfeet and other tribes\"",
+      "conflicts": "Forest History Society: obelisk dedicated October 1931; cornerstone August 1930."
+    }
+  ],
+  "leads_not_used": [
+    {
+      "item": "Pass shortened the GN main line by more than 150 miles.",
+      "status": "Unsourced; cut."
+    },
+    {
+      "item": "Mules did not survive; guide found nearly dead with fire out.",
+      "status": "Not in Hidy; cut pending Stevens' Recollections."
+    },
+    {
+      "item": "'The digging is the least thing of all' (Panama).",
+      "status": "Secondary only (McCullough via Wikipedia); cut."
+    },
+    {
+      "item": "Highway 2 'northernmost US pass open year-round'.",
+      "status": "Unsourced; cut."
+    },
+    {
+      "item": "Other GN men (Haskell, Beckler, Ed Boyle) located the summit first.",
+      "status": "Reported in a search summary of Hidy but not found in the article text; not used."
+    },
+    {
+      "item": "Guide's name 'Coonsah'.",
+      "status": "Popular accounts only (Wikipedia etc.); cut pending Stevens' Recollections / Brimlow 1953."
+    }
+  ],
+  "period_photos": [
+    {
+      "item": "Stevens statue at Summit, Montana (1925); GN photographs reproduced in Hidy (1969) from the Great Northern collection",
+      "status": "Rights unchecked."
+    }
+  ],
+  "verification": {
+    "checker": "independent general-purpose subagent (did not write the tale)",
+    "rounds": [
+      {
+        "round": 1,
+        "date": "2026-12-14",
+        "overall": "FAIL",
+        "claim_verdicts": {
+          "1": "PASS",
+          "2": "PASS",
+          "3": "PASS",
+          "4": "PASS",
+          "5": "PASS",
+          "6": "PASS",
+          "7": "PASS",
+          "8": "PASS",
+          "9": "FAIL",
+          "10": "PASS",
+          "11": "PASS",
+          "12": "PASS",
+          "13": "PASS",
+          "14": "PASS",
+          "15": "PASS",
+          "16": "PASS",
+          "17": "PASS",
+          "18": "PASS",
+          "19": "PASS",
+          "20": "PASS"
+        },
+        "fails": [
+          "Claim 9 (guide named Coonsah): the cited PBS page gives no name and neither does Hidy. Cite the later account that names him or remove the name from the prose and the record box.",
+          "Cut or source 'In the morning he went back down to where he'd left his guide, and the two of them made their way out'. It brings back a lead the ledger explicitly cut.",
+          "Record box land-grant sentence (UP federal grants; St. Paul & Pacific Minnesota grants) needs a sourced ledger claim or trimming.",
+          "Source or soften the causal claim that the low Marias line was a large part of why the GN stayed solvent in 1893.",
+          "Source the statue's current location 'beside' the obelisk on US 2, or cut it.",
+          "Small fixes: 'wired back' should be 'sent' (Hidy says a post-office message); 'In December 1889 ... was handed' should be 'late 1889'; add 'bronze' (Poplar Standard) and the 'erected by the Great Northern' quote to the ledger; add the PBS chief-engineers URL to claim 16."
+        ],
+        "unledgered_facts": [
+          "'A good part of the reason was the cheap, low line Hill had built, and a good part of that line ran through the pass Stevens had walked.'",
+          "'a bronze statue' (said twice)",
+          "'The statue still stands at the pass on U.S. Highway 2, beside a tall stone obelisk'",
+          "'The Blackfeet and other peoples of the northern Rockies knew the country'",
+          "'Stevens was alone on the summit with no shelter ... He tramped back and forth all night long'",
+          "'Elbridge H. Beckler, the Great Northern's chief engineer'",
+          "'Hill wanted the straightest, shortest, lowest line'",
+          "'and the railroad still runs through'"
+        ],
+        "em_dashes": 0
+      },
+      {
+        "round": 2,
+        "date": "2026-12-14",
+        "overall": "FAIL",
+        "claim_verdicts": {
+          "1": "PASS",
+          "2": "PASS",
+          "3": "PASS",
+          "4": "PASS",
+          "5": "PASS",
+          "6": "PASS",
+          "7": "PASS",
+          "8": "PASS",
+          "9": "PASS",
+          "10": "PASS",
+          "11": "PASS",
+          "12": "PASS",
+          "13": "PASS",
+          "14": "PASS",
+          "15": "PASS",
+          "16": "PASS",
+          "17": "PASS",
+          "18": "PASS",
+          "19": "PASS",
+          "20": "PASS",
+          "21": "PASS",
+          "22": "PASS",
+          "23": "PASS"
+        },
+        "fails": [
+          "The obelisk date: 'raised in 1930' should be 'raised in 1931' (or 'a few years later') to match claim 20 and the FHS source."
+        ],
+        "unledgered_facts": [
+          "'When daylight came he went back down'",
+          "'Stevens was alone on the summit with no shelter ... He tramped back and forth all night long'",
+          "'the straightest, shortest, lowest line'",
+          "'and the railroad still runs through'"
+        ],
+        "em_dashes": 0
+      },
+      {
+        "round": "2-fix",
+        "date": "2026-12-14",
+        "overall": "FIXED",
+        "note": "Round 2's only failure (obelisk 'raised in 1930') changed to 'dedicated in 1931', matching claim 20 (Forest History Society). Not re-checked by a third round."
+      }
+    ]
+  }
+}

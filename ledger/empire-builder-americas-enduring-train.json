@@ -1,0 +1,398 @@
+{
+  "post": "stories/empire-builder-americas-enduring-train.html",
+  "question": "What did the Great Northern's Empire Builder actually run, how did it change, and how did it come to survive under Amtrak?",
+  "researched": "2026-12-16",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "The Great Northern put the Empire Builder into service June 10, 1929, named to perpetuate the memory of James J. Hill.",
+      "source": "\"Empire Builder New G. N. Train,\" The Wolf Point Herald, June 14, 1929, p. 1 (cited in ledger/james-j-hill-empire-builder.json claim 30)",
+      "url": "https://www.loc.gov/resource/sn86075272/1929-06-14/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"the Great Northern on June 10th put into service a new through train ... between Chicago and the Pacific coast to be known as the 'Empire Builder.' ... The name was chosen by way of perpetuating the memory of James J. Hill.\"",
+      "conflicts": "Same article as ledger/james-j-hill-empire-builder.json claim 30. 'In one form or another since 1929': the old opening said 'near enough every day'; the train ran three days a week 1979-82 and four a week west of St. Paul in 1995-97 (claim 'Builder was cut ...'), so the line is softened."
+    },
+    {
+      "claim": "Hill was born in 1838 in Upper Canada (Canadian-born) and lost the sight of one eye to an arrow in boyhood.",
+      "source": "Joseph Gilpin Pyle, The Life of James J. Hill, vol. 1 (1917), authorized biography (cross-referenced to ledger/james-j-hill-empire-builder.json claims 1 and 2)",
+      "url": "https://archive.org/details/lifeofjamesjhill01pyleuoft",
+      "tier": 2,
+      "evidence": "\"Rockwood ... It is in the township of Eramosa\" (Wellington County, Upper Canada); \"the accidental stroke of an arrow in boyhood deprived him of the sight of one eye.\"",
+      "conflicts": "The old page called him 'Scot-Canadian'; no ledger supports Scottish ancestry as a claim, so the tale says Canadian-born.",
+      "id": 2
+    },
+    {
+      "claim": "The Great Northern's push west to Puget Sound was made without the federal land grants other railroads had; the St. Paul line Hill bought, by contrast, came with a Minnesota land grant.",
+      "source": "PBS American Experience, James J. Hill; Pyle vol. 1 (ledger/james-j-hill-empire-builder.json claims 6, 10, 12)",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/streamliners-hill/",
+      "tier": 2,
+      "evidence": "PBS: \"Because no other company had tried building on such a massive scale without government land grants or financial concessions, critics derided the scheme as 'Hill's Folly.'\" Pyle on the St. Paul & Pacific property: \"1,584,104 acres of unsold lands.\"",
+      "conflicts": "The old tale said he built the road 'without a dime of government land grant'; that contradicted the Minnesota grant (Hill ledger claim 6) and the Tale 12 correction. Only the western extension went without federal grants.",
+      "id": 3
+    },
+    {
+      "id": 4,
+      "claim": "Hill died May 29, 1916, so he was thirteen years dead when the train was named (and never rode it).",
+      "source": "Evening Star (Washington, D.C.), May 29, 1916, p. 1, \"James J. Hill Dies at His Home\" (cited in ledger/james-j-hill-empire-builder.json claim 28)",
+      "url": "https://www.loc.gov/resource/sn83045462/1916-05-29/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"ST. PAUL, Minn., May 29.-James J. Hill, railroad builder, capitalist and most widely known figure of the northwest, died at his Summitt avenue residence at 9:30 o'clock this morning.\"",
+      "conflicts": "'Never rode it' follows from the dates (the train began 13 years after his death); no source says so directly."
+    },
+    {
+      "id": 5,
+      "claim": "The 1929 sendoff used an NBC radio chain from Chicago's new Union Station, with Commerce Secretary Robert P. Lamont signaling the departure from Washington; the first westbound trip left Chicago on the night of June 10.",
+      "source": "The Plentywood Herald (Plentywood, Mont.), June 13, 1929, p. 3, \"Empire Builder Starts Schedule\"; Evening Star (Washington, D.C.), June 10, 1929, p. 32",
+      "url": "https://www.loc.gov/resource/sn86075293/1929-06-13/ed-1/?sp=3",
+      "tier": 1,
+      "evidence": "\"Colonel Robert P. Lament [Lamont], secretary of commerce, signaled the departure of the Great Northern's new fast transcontinental train, The Empire Builder, on its initial trip from Chicago to the Pacific Coast on the night of June 10. With Chicago's new union passenger terminal as the key in a unique chain broadcast ...\" Second source for Lamont's office: Evening Star, June 10, 1929, p. 32 (https://www.loc.gov/resource/sn83045462/1929-06-10/ed-1/?sp=32): \"being Secretary of Commerce Lamont, Senator Smoot of Utah, Representative Elliott of Indiana, and George B. Cortelyou, the first Secretary of Commerce.\"",
+      "conflicts": "The Plentywood Herald OCR reads 'Lament'; the Evening Star of the same week names 'Secretary of Commerce Lamont' (OCR is clean there), confirming Robert P. Lamont held the office. Fixed OCR: 'w r as' to 'was'. Robert P.'s first name rests on the Plentywood Herald."
+    },
+    {
+      "id": 6,
+      "claim": "The Great Northern announced it would not be an extra-fare train; the new equipment and fast schedule led to the scrapping of virtually all train schedules west of the Mississippi.",
+      "source": "The Plentywood Herald (Plentywood, Mont.), June 13, 1929, p. 3, \"Empire Builder Starts Schedule\"",
+      "url": "https://www.loc.gov/resource/sn86075293/1929-06-13/ed-1/?sp=3",
+      "tier": 1,
+      "evidence": "\"The Empire Builder, with new equipment and fast schedule, coupled with the Great Northern's announcement that it would not be an extra fare train, resulted in the scrapping of virtually all train schedules west of the Mississippi, a general speeding up of train service, and withdrawal of some extra fare trains.\"",
+      "conflicts": "A promotional newspaper claim from 1929, not an independent survey; the tale says 'one paper claimed' and no longer says 'rival roads'."
+    },
+    {
+      "id": 7,
+      "claim": "A Great Northern advertisement called the train 'extra fast, extra fine, but no extra fare,' leaving Seattle June 11 on its first run to Chicago, 61 1/4 hours Seattle to Chicago.",
+      "source": "Great Northern \"Empire Builder\" advertisement, Seward Daily Gateway (Seward, Alaska), June 12, 1929, p. 3",
+      "url": "https://www.loc.gov/resource/sn87062169/1929-06-12/ed-1/?sp=3",
+      "tier": 1,
+      "evidence": "\"'Empire Builder' ... New Companion train to the Oriental Limited ... 61 1/4 hours Seattle to Chicago ... the Great Northern's luxurious new train ... extra fast, extra fine, but no extra fare ... leaves Tacoma-Seattle-Everett next Tuesday, June 11, on its first swift flight to Chicago\"",
+      "conflicts": "OCR cleaned: 'f«t' to 'fast'; '61%' read as 61 1/4. The ad ran in an Alaska paper under a Seattle passenger agent's name."
+    },
+    {
+      "id": 8,
+      "claim": "The schedule was 61 hours and 15 minutes from Chicago to the coast.",
+      "source": "The Poplar Standard (Poplar, Mont.), June 13, 1929, p. 1",
+      "url": "https://www.loc.gov/resource/sn86075284/1929-06-13/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"These fast trains ... will run from Chicago to the coast in 61 hours and 15 minutes. They will be known as 'Empire Builders'\"",
+      "conflicts": "GNRHS gives 63 hours westbound and 61 hours 15 minutes eastbound; the tale says only 'sixty-one and a quarter hours from Seattle to Chicago' (eastbound), matching the ad. OCR: 'will bo known'."
+    },
+    {
+      "id": 9,
+      "claim": "The route crossed the Continental Divide at Marias Pass.",
+      "source": "\"Empire Builder\" (Train), American-Rails.com",
+      "url": "https://www.american-rails.com/builder.html",
+      "tier": 3,
+      "evidence": "\"As it built westward, the Great Northern crossed the Continental Divide at Marias Pass (5,213 feet) in 1890.\" And a Great Northern publicity photo caption: \"train #2, the eastbound 'Empire Builder,' rolls downgrade over Marias Pass near Browning, Montana ... in late May of 1955.\"",
+      "conflicts": "Tier 3 hobbyist site; see ledger/john-stevens-marias-pass.json for Stevens's primary-source account of the pass."
+    },
+    {
+      "claim": "The 1929 Empire Builder ran through Spokane, where the train split with a section going to Seattle and another to Portland.",
+      "source": "Great Northern Railway Historical Society, Empire Builder 75th Anniversary timeline (June 11, 2004)",
+      "url": "https://www.gnrhs.org/75th_anniversary.htm",
+      "tier": 2,
+      "evidence": "\"On June 10, six new consists ... began service as Great Northern's premier passenger train, the Empire Builder ... Then, as now, the train split at Spokane with a section going to Seattle and Portland.\"",
+      "conflicts": "The 1929 Seward ad (cited for the tunnel and Glacier lines) does not mention Spokane, so Spokane is cited here to GNRHS. The Portland section was dropped 1971-81 (see later claim).",
+      "id": 10
+    },
+    {
+      "id": 11,
+      "claim": "In 1947 the Browning paper listed the Montana stops of the new streamliner as Glasgow, Havre, Shelby, Cut Bank and Whitefish (not Great Falls); the tale ties this list to 1947, not to the 1929 train.",
+      "source": "\"Streamliner Makes Five Stops Going Through Montana,\" Browning Chief (Browning, Mont.), February 28, 1947, p. 5",
+      "url": "https://www.loc.gov/resource/sn85053044/1947-02-28/ed-1/?sp=5",
+      "tier": 1,
+      "evidence": "\"The new Empire Builder makes five stops in Montana. ... it arrives at Glasgow for its first stop in the state ... at Havre ... at Shelby ... at Cut Bank ... and at Whitefish ..., the last stop in the state.\"",
+      "conflicts": "American-Rails (builder.html) lists the route as 'Chicago - Minneapolis/St. Paul - Great Falls - Spokane - Seattle/Tacoma'; that conflicts with the 1947 stop list and the 2026 Amtrak timetable (Wolf Point, Malta, Havre, Shelby, Cut Bank, Whitefish). I trust the primary source and the timetable. The old tale said 'through Great Falls'; removed."
+    },
+    {
+      "id": 12,
+      "claim": "The new 7.8-mile Cascade Tunnel opened in January 1929 (same year as the train), and the old line through Wellington was abandoned in 1929.",
+      "source": "ledger/conquering-the-cascade-tunnel.json claim 12 (Evening Star, Jan. 13, 1929, p. 2)",
+      "url": "https://www.loc.gov/resource/sn83045462/1929-01-13/ed-1/?sp=2",
+      "tier": 1,
+      "evidence": "Per ledger/conquering-the-cascade-tunnel.json: claim 12 'The tunnel opened January 12, 1929' (Evening Star, Jan. 13, 1929, p. 2); claim 18 'The original tunnel was abandoned in 1929'; claim 20 '7.8 miles long'.",
+      "conflicts": "Cross-reference only; the Wellington line was the one the 1929 tunnel bypassed. GNRHS says the 1929 train 'took advantage of significant route improvements in Cascade Mountains. These included the new 7.8 mile long Cascade Tunnel.'"
+    },
+    {
+      "claim": "A 1929 Great Northern advertisement promised the train would take riders 'past Glacier National Park by daylight' and through the new 8-mile electrified Cascade Tunnel, 'greatest in Western World.'",
+      "source": "Great Northern \"Empire Builder\" advertisement, Seward Daily Gateway (Seward, Alaska), June 12, 1929, p. 3",
+      "url": "https://www.loc.gov/resource/sn87062169/1929-06-12/ed-1/?sp=3",
+      "tier": 1,
+      "evidence": "\"a thrilling ride thru new 8-mile electrified Cascade Tunnel, greatest in Western World\" and \"taking you thru the Great Northern Rockies and past Glacier National Park by daylight.\"",
+      "conflicts": "The tunnel is 7.8 miles (ledger/conquering-the-cascade-tunnel.json claims 12 and 20); the ad rounds to 8. The ad promises daylight Glacier viewing only for 1929; no source shows the promise held for decades, and GNRHS shows the Builder skipped the Glacier Park summer stops from 1951 until 1968, so the tale says only that the ads leaned on the scenery. OCR cleaned: 'thru'.",
+      "id": 13
+    },
+    {
+      "id": 14,
+      "claim": "Libby, Montana, missed the stopping of the first Empire Builder; it stopped at 10:06 Wednesday morning (June 12, 1929) for water and to take on Mrs. V. W. Weller and daughters, enroute to St. Paul and Chicago; those who saw it called it a magnificent train.",
+      "source": "\"Empire Builder Goes Through,\" Western News and the Libby Times (Libby, Mont.), June 13, 1929, p. 7",
+      "url": "https://www.loc.gov/resource/sn85053376/1929-06-13/ed-1/?sp=7",
+      "tier": 1,
+      "evidence": "\"Many Libby citizens were disappointed and surprised to learn that they had missed the stopping of the first Empire builder ... The train stopped for water and to take on Mrs. V. W. Weller and daughters who are enroute to St. Paul and Chicago at 10:06 Wednesday morning. Those who saw the Empire builder report it a magnificient train.\"",
+      "conflicts": "Paper dated Thursday June 13, 1929, so 'Wednesday' is June 12. The tale no longer says 'eastbound' (an inference from the passengers' destination) or 'only for water'; it says the train stopped for water and to take on a party of passengers. Spelling 'magnificient' as printed."
+    },
+    {
+      "id": 15,
+      "claim": "The postwar streamlined Empire Builder began on Sunday, February 23, 1947: five trainsets of 12 Pullman-built cars each, in orange, green and gold, on a 45-hour Chicago-Seattle schedule.",
+      "source": "Great Northern Railway Historical Society, Empire Builder 75th Anniversary timeline (June 11, 2004)",
+      "url": "https://www.gnrhs.org/75th_anniversary.htm",
+      "tier": 2,
+      "evidence": "\"February 23 saw the inauguration of the postwar edition of the Empire Builder. These five consists of 12 streamlined cars each were built by Pullman. The trains were given a 45 hour schedule between Chicago and Seattle ... 'Omaha Orange, Pullman Green and gold stripe paint scheme.'\"",
+      "conflicts": "The Harlem News (Feb. 21, 1947, p. 1, headline 'G. N. Streamliner Begins Operation Sunday') confirms the Sunday start (Feb. 23, 1947 was a Sunday) but its column text is too garbled in OCR to quote."
+    },
+    {
+      "id": 16,
+      "claim": "The old Empire Builder, which GNRHS describes as heavyweight equipment, took the name Oriental Limited when the streamliner arrived in 1947.",
+      "source": "\"Streamliner Makes Five Stops Going Through Montana,\" Browning Chief (Browning, Mont.), February 28, 1947, p. 5",
+      "url": "https://www.loc.gov/resource/sn85053044/1947-02-28/ed-1/?sp=5",
+      "tier": 1,
+      "evidence": "\"The old Empire Builder assumes the name of Oriental Limited, a name used 15 years ago, and is numbered 3 and 4.\" GNRHS 1929: \"six new consists of luxurious, heavyweight equipment began service as Great Northern's premier passenger train.\"",
+      "conflicts": "OCR 'as sumes' read as 'assumes'."
+    },
+    {
+      "id": 17,
+      "claim": "In Columbia Falls the Great Northern agent H. J. Mustell said the new streamliner would reach Whitefish at 6:15 p.m. westbound and 6:30 a.m. eastbound.",
+      "source": "\"Train Schedules,\" Hungry Horse News and Columbian (Columbia Falls, Mont.), February 21, 1947, p. 1",
+      "url": "https://www.loc.gov/resource/sn85053053/1947-02-21/ed-1/?sp=1",
+      "tier": 1,
+      "evidence": "\"New Great Northern train schedules effective here on Monday will result in one big change, according to Agent H. J. Mustell. ... Westbound trains will arrive at 6:15 p. m. (Whitefish) for the new streamlined Empire Builder ... Eastbound trains will arrive at 6:30 a. m. (Whitefish) for the streamliner\"",
+      "conflicts": "Schedules effective 'Monday' (Feb. 24, 1947) per the article; OCR 'p. m' spacing normalised."
+    },
+    {
+      "claim": "Pairs of EMD E7A diesel passenger locomotives arrived between April and June 1945 as the initial power for the postwar Empire Builder.",
+      "source": "Great Northern Railway Historical Society, Empire Builder 75th Anniversary timeline (June 11, 2004)",
+      "url": "https://www.gnrhs.org/75th_anniversary.htm",
+      "tier": 2,
+      "evidence": "\"1945: Between April and June, pairs of E7A diesel passenger locomotives arrive from EMD. These would be initial power for the postwar Empire Builder.\"",
+      "conflicts": "GNRHS also notes E7s overheated in the mountains and were replaced by F-units in 1950; the tale says only 'diesel locomotives'.",
+      "id": 18
+    },
+    {
+      "id": 19,
+      "claim": "A new fifteen-car Mid-Century Empire Builder began on the 2,211-mile Chicago-Seattle run June 3, 1951; the 1947 cars became the Western Star.",
+      "source": "\"New Empire Builder Through Here June 5,\" Hungry Horse News (Columbia Falls, Mont.), May 25, 1951, p. 4",
+      "url": "https://www.loc.gov/resource/sn84027524/1951-05-25/ed-1/?sp=4",
+      "tier": 1,
+      "evidence": "\"Operation of the new 5-car [sic] trains are to start on the Chicago-Seattle 2,211-mile run June 3. ... Present Empire Builder equipment will make up the Western Star, new name for the Oriental Limited.\" June 1, 1951 follow-up: \"Through here Monday will be the new Mid-Century Empire Builders. The 15-car trains ...\"",
+      "conflicts": "'5-car' in the May 25 OCR is probably '15-car' (the June 1 paper says 15-car; GNRHS: '5 all new 15 car consists'). The May 25 headline says 'June 5' while its text says June 3 and June 4; the June 1 piece puts the trains through Whitefish on Monday (June 4). GNRHS also gives June 3, 1951."
+    },
+    {
+      "id": 20,
+      "claim": "Dome cars: the first of 20 new dome cars were displayed at Whitefish May 25, 1955, and went into service May 29; each Builder train was to get three dome coaches and one full-length dome; coach domes seat 24 upstairs; Philip Will Jr. developed the interior colors and chose a Northwest Indian art theme, with carvings by Pierre Bourdelle; the full-length domes arrived in October 1955 (GNRHS); westbound time cut 55 minutes.",
+      "source": "\"To Display Dome Cars in Whitefish,\" Hungry Horse News, May 20, 1955, p. 7",
+      "url": "https://www.loc.gov/resource/sn84027524/1955-05-20/ed-1/?sp=7",
+      "tier": 1,
+      "evidence": "\"First of 20 completely new dome cars ... will be publicly displayed at the station in Whitefish May 25 ... Starting May 29 each of the five Empire Builder trains will have one dome car in operation. ... until each of these streamliners has three dome cars for coach passengers and one with full-length dome for use of Pullman car occupants. ... a 55-minute reduction in running time of the westbound Empire Builder ... Seating for 24 travelers is provided in the upper glass-enclosed area ... Car interior decorative and color arrangements were developed by Philip Will, Jr.\" GNRHS: \"Also from Budd comes full-length dome lounges for first-class passengers which arrive in October.\" HHN 1955: \"Mr. Will chose art forms of the Pacific North Coast Indians as the basic theme. ... Indian art forms also appear in linoleum carvings on interior panels. These were done by Pierre Bourdelle, New York artist.\"",
+      "conflicts": "GNRHS: 'May 29 sees the introduction of Budd-built short domes ... Also from Budd comes full-length dome lounges for first-class passengers which arrive in October.' The tale does not name Budd. The old tale said Will 'chose the colors and the art'; the source says he developed the decorative and color arrangements and chose the art theme, with the carvings by Bourdelle."
+    },
+    {
+      "claim": "On July 31, 1956, with the end of the Cascade electrification, the Empire Builder first ran Chicago to Seattle straight through under diesel power.",
+      "source": "Great Northern Railway Historical Society, Empire Builder 75th Anniversary timeline (June 11, 2004)",
+      "url": "https://www.gnrhs.org/75th_anniversary.htm",
+      "tier": 2,
+      "evidence": "\"1956 ... July 31 sees the end of the Cascade electrification and for the first time, the Empire Builder operates Chicago to Seattle straight through under diesel power.\"",
+      "conflicts": null,
+      "id": 21
+    },
+    {
+      "claim": "From 1951 until 1968 the Empire Builder skipped the Glacier Park summer stops (East Glacier and Belton), which the Western Star made; the Builder began making them in 1968.",
+      "source": "Great Northern Railway Historical Society, Empire Builder 75th Anniversary timeline (June 11, 2004)",
+      "url": "https://www.gnrhs.org/75th_anniversary.htm",
+      "tier": 2,
+      "evidence": "\"1951 ... The Western Star makes all the summer season stops in Glacier Park that the Empire Builder skips.\" \"1968 The Empire Builder begins stopping at the summer season stops in Glacier Park (East Glacier and Belton).\"",
+      "conflicts": "GNRHS supports this only for 1951 to 1968; the tale does not claim anything about 1929 to 1950. Summer-season stops only; the 2026 timetable shows the Builder now stopping at East Glacier Park, West Glacier and Essex.",
+      "id": 22
+    },
+    {
+      "id": 23,
+      "claim": "Glacier National Park was established in 1910, and the Great Northern built lodges there: Glacier Park Lodge (1912-13) and Many Glacier Hotel (1914-15); from East Glacier a visitor can walk from the train platform across the street to the lodge.",
+      "source": "\"Historic Lodges and Chalets,\" Glacier National Park, National Park Service",
+      "url": "https://www.nps.gov/glac/learn/historyculture/lodges-and-chalets.htm",
+      "tier": 2,
+      "evidence": "\"Glacier National Park was established in 1910 ... Many were built by the Great Northern Railway (GNR).\" \"Glacier Park Lodge: Built in 1912-13 ... Visitors can step off the train platform in East Glacier and immediately walk across the street to the lodge grounds.\" \"Many Glacier Hotel: Built in 1914-15 ... built by the Great Northern Railway.\" (NPS page read 2026-12-16.)",
+      "conflicts": "The old page said the GN 'had been busy for years promoting' the park; the NPS page confirms building, not promotion. The old record also floated that James J. Hill lobbied Congress; only Tier 3 sources for Louis W. Hill; not used."
+    },
+    {
+      "id": 24,
+      "claim": "In 1970 the Great Northern merged with the Northern Pacific, SP&S and Burlington into the Burlington Northern (March 2, 1970).",
+      "source": "Great Northern Railway Historical Society, Empire Builder 75th Anniversary timeline (June 11, 2004)",
+      "url": "https://www.gnrhs.org/75th_anniversary.htm",
+      "tier": 2,
+      "evidence": "\"On March 2, four railroads merge into the Burlington Northern: Great Northern, Northern Pacific, SP&S and Burlington. BN takes over operation of the Empire Builder.\"",
+      "conflicts": "Matches ledger/james-j-hill-empire-builder.json claim 23 (1970 merger)."
+    },
+    {
+      "id": 25,
+      "claim": "The Rail Passenger Service Act took effect May 1, 1971, creating the National Railroad Passenger Corporation (Amtrak); railroads could opt in, and Amtrak began operating most, not all, U.S. passenger train service.",
+      "source": "National Railroad Passenger Corporation v. Atchison, Topeka & Santa Fe Railway Co., 470 U.S. 451 (1985)",
+      "url": "https://law.resource.org/pub/us/case/reporter/US/470/470.US.451.83-1633.83-1492.html",
+      "tier": 1,
+      "evidence": "\"The Rail Passenger Service Act of 1970 ... which took effect on May 1, 1971 ... Congress established the National Railroad Passenger Corporation ... that has come to be known as Amtrak.\" \"The Act outlined a procedure under which private railroads could obtain relief from their passenger-service obligations by transferring those responsibilities to Amtrak.\" GNRHS 1971: \"May 1 is the start of Amtrak which begins to operate most U.S. passenger train service.\"",
+      "conflicts": " The old tale said Amtrak took over 'the nation's intercity trains'; corrected to 'most'."
+    },
+    {
+      "id": 26,
+      "claim": "In 1971 Amtrak ran the Empire Builder Chicago-St. Paul on the Milwaukee Road and Sandpoint-Seattle over the former Northern Pacific via Pasco and Yakima; the Portland section was dropped.",
+      "source": "Great Northern Railway Historical Society, Empire Builder 75th Anniversary timeline (June 11, 2004)",
+      "url": "https://www.gnrhs.org/75th_anniversary.htm",
+      "tier": 2,
+      "evidence": "\"May 1 is the start of Amtrak ... The lone Chicago-Seattle passenger train is the Empire Builder, but it is routed between Chicago and St. Paul via the Milwaukee Road. ... Between Sandpoint and Seattle, the former Northern Pacific line via Pasco and Yakima is used. The Portland-Spokane section of the Builder is terminated.\"",
+      "conflicts": "The old tale said Amtrak kept the Builder 'because it had a faster line than the rival route through the old Northern Pacific country.' No source found for why the Builder was retained, and the 1971 routing partly used the NP line; the claim is cut."
+    },
+    {
+      "id": 27,
+      "claim": "The Builder returned to its pre-Amtrak GN route between Spokane and Seattle in 1981 and gained a Portland section.",
+      "source": "Great Northern Railway Historical Society, Empire Builder 75th Anniversary timeline (June 11, 2004)",
+      "url": "https://www.gnrhs.org/75th_anniversary.htm",
+      "tier": 2,
+      "evidence": "\"1981 ... the Empire Builder resumes its pre-Amtrak and ex-GN routing between Spokane and Seattle via Wenatchee, and for the first time as an Amtrak train, receives a Portland section from Spokane via Pasco and Wishram.\"",
+      "conflicts": null
+    },
+    {
+      "claim": "On Amtrak's first day, May 1, 1971, the Empire Builder was the lone Chicago-Seattle passenger train; since fall 1966 it had been combined with the North Coast Limited, and Amtrak retained the Builder.",
+      "source": "Great Northern Railway Historical Society, Empire Builder 75th Anniversary timeline (June 11, 2004)",
+      "url": "https://www.gnrhs.org/75th_anniversary.htm",
+      "tier": 2,
+      "evidence": "\"1966 ... the fall of 1966 sees the Empire Builder combined with the North Coast Limited on a regular basis until Amtrak day 1971.\" \"1971 May 1 is the start of Amtrak ... The lone Chicago-Seattle passenger train is the Empire Builder.\" American-Rails: \"The national carrier retained the train.\" (https://www.american-rails.com/builder.html)",
+      "conflicts": "No source found for why Amtrak chose the Builder over the North Coast Limited; the tale says so.",
+      "id": 28
+    },
+    {
+      "id": 29,
+      "claim": "The North Coast Hiawatha, a companion train to the Empire Builder, ran over the former Northern Pacific main line from 1971 until 1979.",
+      "source": "\"The North Coast Hiawatha: Chicago-Seattle (1971-1979),\" American-Rails.com",
+      "url": "https://www.american-rails.com/north.html",
+      "tier": 3,
+      "evidence": "\"The North Coast Hiawatha was an early Amtrak service inaugurated in 1971 to complement the very popular Empire Builder between Chicago and Seattle. ... operated via the ex-Northern Pacific main line ... discontinued in 1979.\"",
+      "conflicts": "Sources differ on its start (American-Rails: 1971; other accounts: June 14, 1971). The tale says only '1971'. American-Rails: 'to complement the very popular Empire Builder'. The old draft called it a 'lesser train'; that opinion is cut."
+    },
+    {
+      "id": 30,
+      "claim": "The Builder was cut to three trips a week in 1979, made daily again by 1982, cut to four per week west of St. Paul in 1995, and restored to daily in 1997.",
+      "source": "Great Northern Railway Historical Society, Empire Builder 75th Anniversary timeline (June 11, 2004)",
+      "url": "https://www.gnrhs.org/75th_anniversary.htm",
+      "tier": 2,
+      "evidence": "\"The Empire Builder (operating tri-weekly since 1979) ... will remain daily.\" \"1995 ... reduces the frequency of the Empire Builder on February 1 from daily to four times per week west of St. Paul.\" \"1997 ... Amtrak restores the Empire Builder to a daily operation over the entire route.\"",
+      "conflicts": null
+    },
+    {
+      "id": 31,
+      "claim": "Today the Empire Builder runs daily; the timetable gives 45 h 50 m (train 8, Seattle-Chicago) and 46 h 0 m (train 28, Portland-Chicago); stops include East Glacier Park, West Glacier and Essex; it divides at Spokane for Seattle and Portland.",
+      "source": "Amtrak, Empire Builder timetable",
+      "url": "https://content.amtrak.com/content/timetable/Empire%20Builder.pdf",
+      "tier": 1,
+      "evidence": "Timetable generated Wednesday, December 16, 2026: \"8 Empire Builder Daily 45h 50m\"; \"28 Empire Builder Daily 46h 0m\"; \"Spokane, WA - Amtrak Station (SPK)\"; \"West Glacier, MT (WGL)\"; \"Essex, MT (ESM)\"; \"East Glacier Park, MT (GPK)\"; Seattle and Portland both listed.",
+      "conflicts": "Schedule can change. GNRHS: 'Then, as now, the train split at Spokane with a section going to Seattle and Portland.' (2004)."
+    },
+    {
+      "id": 32,
+      "claim": "The Empire Builder carried 387,960 passengers in 2024 on a daily service of 46 cities in 8 states; Chicago-Portland is the longest trip at 2,256 miles (Chicago-Seattle 2,205).",
+      "source": "Amtrak fact sheet: Empire Builder service, Rail Passengers Association (2025)",
+      "url": "https://www.railpassengers.org/site/assets/files/3441/25.pdf",
+      "tier": 2,
+      "evidence": "\"Daily service: 46 cities in 8 states\"; \"Passengers 313,046 Sleeper 74,914 Total 387,960\"; \"Longest segment traveled: 2,256 miles Chicago, IL - Portland, OR\"; top city pair Chicago-Seattle 2,205 mi.",
+      "conflicts": "The old page said 'about 360,000 in a good year' and the old record said 364,495 in FY2025. A ridership blog (wisarp.wordpress.com) reports about 364,500 for FY2025; Amtrak's own FY2025 monthly report PDF returned an error to automated fetch, so the 364,495 figure could not be confirmed. The RPA sheet's year basis (calendar versus fiscal) is not stated on the page. Figures change yearly."
+    }
+  ],
+  "leads_not_used": [
+    {
+      "item": "Old claim: 'through Great Falls'",
+      "status": "Wrong per 1947 stops and 2026 timetable; removed."
+    },
+    {
+      "item": "Old claim: Amtrak kept the Builder because it had a faster line than the Northern Pacific route",
+      "status": "No source; 1971 routing partly used the NP line; removed."
+    },
+    {
+      "item": "Old claim: about 360,000 riders in a good year; record 364,495 in FY2025",
+      "status": "Replaced with 387,960 (2024, RPA); FY2025 figure unconfirmed from Amtrak."
+    },
+    {
+      "item": "Old claim: 'some thirteen hours quicker' than the heavy old consist",
+      "status": "Not sourced as stated (GNRHS 1931 schedule 58h45m vs 45h in 1947 is ~13h45m); cut."
+    },
+    {
+      "item": "Old claim: 'near enough every day since 1929'",
+      "status": "Softened: schedule was tri-weekly 1979-82 and four per week west of St. Paul in 1995-97."
+    },
+    {
+      "item": "Old claim: Hill lobbied Congress for Glacier National Park",
+      "status": "Only Tier 3 sources point to Louis W. Hill; NPS page does not; not used."
+    },
+    {
+      "item": "Old claim: Great Northern 'promoted' Glacier for years",
+      "status": "NPS confirms lodge building 1912-15; promotion ('See America First') seen only in Tier 3; not used."
+    },
+    {
+      "item": "Amtrak.com route page and FY2025 monthly performance report PDF",
+      "status": "Blocked or returned an error to automated fetch; not circumvented."
+    },
+    {
+      "item": "Glacier Park Lodge NPS historical handbook (npshistory.com) and Glacier Park Foundation handbook",
+      "status": "403 Forbidden; not used."
+    },
+    {
+      "item": "Speed and dome details from GNRHS 'more detailed look at this version' page",
+      "status": "Not read."
+    },
+    {
+      "item": "Trains.com and Wikipedia Empire Builder article",
+      "status": "Tier 3 leads only; not used."
+    },
+    {
+      "item": "Old claim: Hill built the road 'without a dime of government land grant'; 'Scot-Canadian'",
+      "status": "Contradicted by the Minnesota land grant (Hill ledger claim 6); replaced."
+    },
+    {
+      "item": "Old claim: the Builder 'kept that promise' of daylight Glacier viewing for decades",
+      "status": "No source; GNRHS shows the Builder skipped the Glacier Park summer stops from 1951 until 1968; cut."
+    },
+    {
+      "item": "Old claim: a 'lesser train', the North Coast Hiawatha",
+      "status": "Opinion; replaced with 'a companion train'."
+    }
+  ],
+  "period_photos": [
+    {
+      "item": "Great Northern publicity photographs, Empire Builder (American-Rails collection; Minnesota Historical Society; Montana Historical Society)",
+      "status": "Rights unchecked; none selected."
+    }
+  ],
+  "verification": {
+    "checker": "independent subagent (separate from the writer); opened every claim's source",
+    "rounds": [
+      {
+        "round": 1,
+        "date": "2026-12-16",
+        "result": "FAIL",
+        "fails": [
+          "claim 9 FAILS: cited ad does not mention Spokane. Re-cite 'Spokane' to GNRHS (1929: 'the train split at Spokane') or a 1929 period source; keep the ad for the Cascade Tunnel/Glacier lines.",
+          "Prose error: 'without a dime of government land grant' contradicts ledger/james-j-hill-empire-builder.json claim 6 and tale 12; also change 'Scot-Canadian' (unledgered) to 'Canadian-born'.",
+          "Prose error: opening line 'near enough every day since the tenth of June, 1929' (ledger says it was softened; tale itself later says it was not always daily). Reword.",
+          "Prose error: 1929 route sentence uses the 1947 Montana stop list and omits Cut Bank; fix or tie to 1947.",
+          "Prose: 'made some rival roads tear up their own timetables' is not in the source; attribute to the paper or soften.",
+          "Replace stories.json dek ('has never stopped running' unsupported) and h1/title tag ('How One Man's Vision Created', 'Most Enduring' unsupported). Proposed dek is acceptable if 'diesels' is ledgered; proposed h1 should say 'Nickname'.",
+          "Add ledger claims for: 'diesels', 'heavyweight', North Coast Limited not retained, Lamont as Commerce Secretary, full-length domes in October 1955; cut or source 'kept that promise for decades'.",
+          "Soften 'Amtrak took over the nation's intercity trains' to 'most'; correct 'chose the colors and the art' (Will chose the Northwest Indian art theme; Bourdelle did the carvings)."
+        ]
+      },
+      {
+        "round": 2,
+        "date": "2026-12-16",
+        "result": "FAIL",
+        "fails": [
+          "Fix 'That same year the road finished a new ... Cascade Tunnel': after the reorder it points at 1947; the tunnel opened January 1929.",
+          "Narrow 'did not stop at the Glacier Park stations until 1968' to 'from 1951 until 1968' (GNRHS covers only that span), in both the tale and claim 22 and the record box.",
+          "Apply the final h1, change the <title> tag (still says 'America's Most Enduring Train'), and write the final dek into stories.json. As the page stands, the h1 is unsupported and contradicts claim 4."
+        ]
+      },
+      {
+        "round": 3,
+        "date": "2026-12-16",
+        "result": "PASS",
+        "fails": [
+          "No new text fix. PASS is conditional on applying the already-decided changes: the page h1 and <title> are still the old unsupported ones ('How One Man's Vision Created America's Most Enduring Train'), and stories.json still has the old dek ('has never stopped running')."
+        ]
+      }
+    ],
+    "headline": "approved by Kevin 2026-12-17, applied: The Empire Builder: The Train That Carried a Dead Man's Nickname into the Amtrak Age"
+  }
+}
