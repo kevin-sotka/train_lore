@@ -1,0 +1,535 @@
+{
+  "show": "Train Lore",
+  "episode": {
+    "number": 4,
+    "title": "Massacre at Deep Creek",
+    "subtitle": "The Slaughter the Canyon Hid for a Century",
+    "next": "Next: Tale No. 5 · Conquering the Cascades: The Eight-Mile Tunnel That Answered Wellington"
+  },
+  "fps": 24,
+  "end_card_seconds": 12,
+  "sources_text": "Well, that's about it for this week's rail tale. Today's sources include... The historian R. Gregory Nokes, in the Oregon Historical Quarterly, and in his book, Massacred for Gold. And newspapers of 1887, including The Sun in New York and The Dillon Tribune in Montana, from the Library of Congress.",
+  "credits": [
+    "Canyon photographs: Bureau of Land Management and U.S. Forest Service, via Wikimedia Commons, public domain",
+    "Chinese miners in California, 1857 and 1866, and The Sun, July 8, 1887: Library of Congress",
+    "Memorial photograph: kesterallen, CC BY 4.0, via Wikimedia Commons",
+    "Opening image: model-railroad-style illustration, not a period photograph",
+    "Theme music written and performed by The Deluxxe",
+    "A Meatbag Made production · meatbagmade.com"
+  ],
+  "scenes": [
+    {
+      "type": "showopen",
+      "at": 0,
+      "src": "hero.png",
+      "tagline": "True stories from the Pacific Northwest's railroad history"
+    },
+    {
+      "type": "lower",
+      "layer": "over",
+      "at": "While the stories are selected",
+      "until": "artificial intelligence.",
+      "name": "Picked by a human meatbag",
+      "role": "Research, writing & voice by AI"
+    },
+    {
+      "type": "title",
+      "at": "Now for this week's tale",
+      "src": "hero.png"
+    },
+    {
+      "type": "photo",
+      "at": "Most of the tales I set down",
+      "src": "cloudy.jpg",
+      "credit": "Hells Canyon · Bureau of Land Management",
+      "kb": [
+        [
+          1.0,
+          50,
+          50
+        ],
+        [
+          1.09,
+          50,
+          45
+        ]
+      ]
+    },
+    {
+      "type": "photo",
+      "at": "Hells Canyon is the deepest gorge",
+      "src": "river-a.jpg",
+      "credit": "Hells Canyon · Bureau of Land Management",
+      "kb": [
+        [
+          1.0,
+          50,
+          60
+        ],
+        [
+          1.12,
+          55,
+          45
+        ]
+      ]
+    },
+    {
+      "type": "photo",
+      "at": "In October of 1886",
+      "src": "river-b.jpg",
+      "credit": "Hells Canyon · Bureau of Land Management",
+      "kb": [
+        [
+          1.1,
+          40,
+          50
+        ],
+        [
+          1.0,
+          50,
+          50
+        ]
+      ]
+    },
+    {
+      "type": "lower",
+      "layer": "over",
+      "at": "out of Lewiston",
+      "until": "into the rock",
+      "name": "Deep Creek, Oregon side",
+      "role": "65 miles up the Snake from Lewiston"
+    },
+    {
+      "type": "photo",
+      "at": "and made a camp",
+      "src": "bar.jpg",
+      "credit": "Cougar Bar on the Snake River, Hells Canyon · U.S. Forest Service",
+      "kb": [
+        [
+          1.0,
+          50,
+          50
+        ],
+        [
+          1.09,
+          50,
+          45
+        ]
+      ]
+    },
+    {
+      "type": "photo",
+      "at": "They worked the gravel bars",
+      "src": "harpers-1857.jpg",
+      "credit": "Chinese miners in California · Harper's Weekly, 1857 · Library of Congress",
+      "kb": [
+        [
+          1.0,
+          50,
+          50
+        ],
+        [
+          1.12,
+          50,
+          60
+        ]
+      ],
+      "frame": "card"
+    },
+    {
+      "type": "photo",
+      "at": "They had something like",
+      "src": "tuolumne-1866.jpg",
+      "credit": "Chinese miners, Columbia, California, 1866 · Library of Congress",
+      "kb": [
+        [
+          1.0,
+          50,
+          50
+        ],
+        [
+          1.09,
+          50,
+          45
+        ]
+      ],
+      "frame": "card"
+    },
+    {
+      "type": "chapter",
+      "min": 4,
+      "at": "The Men Who Came Down the Canyon",
+      "num": "I",
+      "title": "The Men Who Came Down the Canyon",
+      "src": "canyon-a.jpg"
+    },
+    {
+      "type": "photo",
+      "at": "In the spring of 1887",
+      "src": "evening.jpg",
+      "credit": "Hells Canyon · Bureau of Land Management",
+      "kb": [
+        [
+          1.0,
+          50,
+          50
+        ],
+        [
+          1.09,
+          50,
+          45
+        ]
+      ]
+    },
+    {
+      "type": "lower",
+      "layer": "over",
+      "at": "Their leader was",
+      "until": "The youngest",
+      "name": "Bruce Evans, 31",
+      "role": "leader of the gang"
+    },
+    {
+      "type": "photo",
+      "at": "They had worked out",
+      "src": "canyon-a.jpg",
+      "credit": "Hells Canyon · Bureau of Land Management",
+      "kb": [
+        [
+          1.1,
+          50,
+          50
+        ],
+        [
+          1.0,
+          50,
+          50
+        ]
+      ]
+    },
+    {
+      "type": "photo",
+      "at": "Beginning about the twenty-fifth",
+      "src": "cloudy.jpg",
+      "credit": "Hells Canyon · Bureau of Land Management",
+      "kb": [
+        [
+          1.12,
+          60,
+          40
+        ],
+        [
+          1.0,
+          50,
+          50
+        ]
+      ]
+    },
+    {
+      "type": "photo",
+      "at": "When it was over",
+      "src": "river-b.jpg",
+      "credit": "Hells Canyon · Bureau of Land Management",
+      "kb": [
+        [
+          1.0,
+          50,
+          55
+        ],
+        [
+          1.12,
+          40,
+          60
+        ]
+      ]
+    },
+    {
+      "type": "photo",
+      "at": "It was the river that told",
+      "src": "river-a.jpg",
+      "credit": "Hells Canyon · Bureau of Land Management",
+      "kb": [
+        [
+          1.12,
+          55,
+          70
+        ],
+        [
+          1.0,
+          50,
+          55
+        ]
+      ]
+    },
+    {
+      "type": "photo",
+      "at": "A boatload of Chinese miners",
+      "src": "sun-1887.jpg",
+      "credit": "The Sun (New York), July 8, 1887 · Library of Congress",
+      "kb": [
+        [
+          1.0,
+          50,
+          30
+        ],
+        [
+          1.1,
+          50,
+          15
+        ]
+      ],
+      "frame": "card"
+    },
+    {
+      "type": "chapter",
+      "min": 4,
+      "at": "A Jury That Looked Away",
+      "num": "II",
+      "title": "A Jury That Looked Away",
+      "src": "evening.jpg"
+    },
+    {
+      "type": "photo",
+      "at": "Here is the part",
+      "src": "sun-1887.jpg",
+      "credit": "The Sun (New York), July 8, 1887 · Library of Congress",
+      "kb": [
+        [
+          1.08,
+          50,
+          60
+        ],
+        [
+          1.0,
+          50,
+          50
+        ]
+      ],
+      "frame": "card"
+    },
+    {
+      "type": "datecard",
+      "at": "On the first of September",
+      "src": "bar.jpg",
+      "eyebrow": "Wallowa County, Oregon",
+      "date": "September 1, 1888",
+      "line": "Maynard, Hughes and McMillan: not guilty."
+    },
+    {
+      "type": "photo",
+      "at": "A rancher who sat through",
+      "src": "canyon-a.jpg",
+      "credit": "Hells Canyon · Bureau of Land Management",
+      "kb": [
+        [
+          1.0,
+          50,
+          50
+        ],
+        [
+          1.09,
+          50,
+          45
+        ]
+      ]
+    },
+    {
+      "type": "quote",
+      "at": "I guess if they had killed",
+      "src": "cloudy.jpg",
+      "text": "I guess if they had killed 31 white men, something would have been done about it, but none of the jury knew the Chinamen or cared much about it, so they turned the men loose."
+    },
+    {
+      "type": "photo",
+      "at": "So the canyon closed back",
+      "src": "river-b.jpg",
+      "credit": "Hells Canyon · Bureau of Land Management",
+      "kb": [
+        [
+          1.0,
+          50,
+          50
+        ],
+        [
+          1.09,
+          50,
+          45
+        ]
+      ]
+    },
+    {
+      "type": "datecard",
+      "at": "until a county clerk",
+      "src": "evening.jpg",
+      "eyebrow": "An old courthouse safe",
+      "date": "1995",
+      "line": "Copies of the indictment and depositions turn up."
+    },
+    {
+      "type": "photo",
+      "at": "The Chinese government had done",
+      "src": "harpers-1857.jpg",
+      "credit": "Chinese miners in California · Harper's Weekly, 1857 · Library of Congress",
+      "kb": [
+        [
+          1.1,
+          50,
+          55
+        ],
+        [
+          1.0,
+          50,
+          50
+        ]
+      ],
+      "frame": "card"
+    },
+    {
+      "type": "datecard",
+      "at": "its minister in Washington",
+      "src": "river-a.jpg",
+      "eyebrow": "Washington, D.C. · February 1888",
+      "date": "Ten names",
+      "line": "Chea-po, Chea-Sun, Chea-Yow and seven more, all from the Punju district."
+    },
+    {
+      "type": "chapter",
+      "min": 4,
+      "at": "Why I Tell It Here",
+      "num": "III",
+      "title": "Why I Tell It Here",
+      "src": "river-a.jpg"
+    },
+    {
+      "type": "photo",
+      "at": "You'll ask what a horror",
+      "src": "hero.png",
+      "credit": "Illustration",
+      "kb": [
+        [
+          1.0,
+          50,
+          50
+        ],
+        [
+          1.09,
+          50,
+          45
+        ]
+      ]
+    },
+    {
+      "type": "photo",
+      "at": "Chinese and Japanese crews",
+      "src": "tuolumne-1866.jpg",
+      "credit": "Chinese miners, Columbia, California, 1866 · Library of Congress",
+      "kb": [
+        [
+          1.1,
+          50,
+          55
+        ],
+        [
+          1.0,
+          50,
+          50
+        ]
+      ],
+      "frame": "card"
+    },
+    {
+      "type": "photo",
+      "at": "At Deep Creek a gang",
+      "src": "cloudy.jpg",
+      "credit": "Hells Canyon · Bureau of Land Management",
+      "kb": [
+        [
+          1.0,
+          50,
+          50
+        ],
+        [
+          1.09,
+          50,
+          45
+        ]
+      ]
+    },
+    {
+      "type": "stations",
+      "at": "In 2005",
+      "title": "THE LONG SILENCE",
+      "stops": [
+        {
+          "at": "In 2005",
+          "year": "2005",
+          "label": "Chinese Massacre Cove",
+          "label2": "named on federal maps"
+        },
+        {
+          "at": "In 2012",
+          "year": "2012",
+          "label": "A granite marker",
+          "label2": "set at the cove"
+        }
+      ]
+    },
+    {
+      "type": "photo",
+      "at": "and set it on a native rock",
+      "src": "cove.jpg",
+      "credit": "Memorial at Chinese Massacre Cove · kesterallen, CC BY 4.0",
+      "kb": [
+        [
+          1.0,
+          50,
+          50
+        ],
+        [
+          1.1,
+          35,
+          45
+        ]
+      ],
+      "frame": "card"
+    },
+    {
+      "type": "finale",
+      "at": "That is the whole of the justice",
+      "src": "river-a.jpg",
+      "line": {
+        "at": "So I tell it.",
+        "t": "So I tell it.",
+        "size": 80
+      }
+    },
+    {
+      "type": "sources",
+      "at": "Well, that's about it",
+      "src": "canyon-a.jpg",
+      "items": [
+        {
+          "at": "The historian R. Gregory Nokes",
+          "t": "“A Most Daring Outrage”",
+          "by": "R. Gregory Nokes · Oregon Historical Quarterly, 2006"
+        },
+        {
+          "at": "and in his book",
+          "t": "Massacred for Gold",
+          "by": "R. Gregory Nokes · Oregon State University Press, 2009"
+        },
+        {
+          "at": "And newspapers of 1887",
+          "t": "The Sun and The Dillon Tribune, 1887",
+          "by": "Chronicling America · Library of Congress"
+        }
+      ],
+      "more": "Full source list with the tale at meatbagmade.com"
+    },
+    {
+      "type": "endcard",
+      "at": "Train Lore is a production",
+      "src": "hero.png"
+    }
+  ]
+}

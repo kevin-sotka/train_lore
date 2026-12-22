@@ -1,0 +1,572 @@
+1
+00:00:12,450 --> 00:00:13,900
+Welcome to Train Lore!
+
+2
+00:00:13,900 --> 00:00:17,410
+Train Lore is a non-fiction podcast featuring true stories
+
+3
+00:00:17,410 --> 00:00:20,990
+from the Pacific Northwest's fascinating railroad history.
+
+4
+00:00:20,990 --> 00:00:23,670
+While the stories are selected by a human meatbag,
+
+5
+00:00:23,670 --> 00:00:26,170
+the research, writing, and even this voice you're hearing
+
+6
+00:00:26,170 --> 00:00:29,210
+are all performed by artificial intelligence.
+
+7
+00:00:29,210 --> 00:00:32,370
+Now for this week's tale from the rails.
+
+8
+00:00:42,200 --> 00:00:44,240
+Massacre at Deep Creek.
+
+9
+00:00:44,240 --> 00:00:47,760
+The Slaughter the Canyon Hid for a Century
+
+10
+00:00:47,780 --> 00:00:50,760
+Most of the tales I set down by this lantern have a measure
+
+11
+00:00:50,760 --> 00:00:54,500
+of swagger in them: men racing through mountains for a thousand
+
+12
+00:00:54,500 --> 00:00:55,820
+dollars,
+
+13
+00:00:55,820 --> 00:00:59,020
+crews squaring off across a canyon, the kind of trouble a
+
+14
+00:00:59,020 --> 00:01:01,840
+fellow can shake his head at and grin.
+
+15
+00:01:01,840 --> 00:01:04,280
+This is not one of those.
+
+16
+00:01:04,280 --> 00:01:06,740
+This one I'll tell you plain and quiet,
+
+17
+00:01:06,740 --> 00:01:08,980
+because it doesn't deserve any dressing up,
+
+18
+00:01:08,980 --> 00:01:12,500
+and because for more than a hundred years almost nobody told
+
+19
+00:01:12,500 --> 00:01:14,260
+it at all.
+
+20
+00:01:14,260 --> 00:01:17,280
+Hells Canyon is the deepest gorge on this continent,
+
+21
+00:01:17,280 --> 00:01:20,140
+the Snake River grinding away at the bottom of it between
+
+22
+00:01:20,140 --> 00:01:21,960
+Oregon and Idaho.
+
+23
+00:01:21,960 --> 00:01:25,580
+It is the kind of country that keeps secrets.
+
+24
+00:01:25,580 --> 00:01:27,900
+In October of 1886
+
+25
+00:01:27,900 --> 00:01:31,000
+a party of Chinese gold miners took their boats up that river
+
+26
+00:01:31,000 --> 00:01:34,140
+out of Lewiston, sixty-five miles into the rock,
+
+27
+00:01:34,140 --> 00:01:37,360
+and made a camp at a little stream called Deep Creek,
+
+28
+00:01:37,360 --> 00:01:40,360
+sleeping in tents and in hollows walled up with stones at
+
+29
+00:01:40,360 --> 00:01:41,920
+the foot of the cliffs.
+
+30
+00:01:41,920 --> 00:01:44,280
+They worked the gravel bars through the winter,
+
+31
+00:01:44,280 --> 00:01:47,780
+likely with rockers and sluices, the way placer men did.
+
+32
+00:01:47,780 --> 00:01:51,040
+They had something like four or five thousand dollars in gold
+
+33
+00:01:51,040 --> 00:01:53,160
+to show for the cold.
+
+34
+00:01:53,160 --> 00:01:55,780
+The Men Who Came Down the Canyon
+
+35
+00:01:55,780 --> 00:01:59,960
+In the spring of 1887 a gang of seven came for them.
+
+36
+00:01:59,960 --> 00:02:03,640
+Not soldiers, not a mob in the heat of some riot:
+
+37
+00:02:03,640 --> 00:02:05,740
+horse thieves out of Wallowa County,
+
+38
+00:02:05,740 --> 00:02:08,560
+men who had spent a year stealing Oregon horses and swimming
+
+39
+00:02:08,560 --> 00:02:11,400
+them across the Snake to sell in Idaho.
+
+40
+00:02:11,400 --> 00:02:14,820
+Their leader was a man of thirty-one named Bruce Evans.
+
+41
+00:02:14,820 --> 00:02:18,660
+The youngest, Robert McMillan, was fifteen years old.
+
+42
+00:02:18,660 --> 00:02:21,240
+They had worked out that a camp of Chinese miners,
+
+43
+00:02:21,240 --> 00:02:24,220
+alone at the bottom of the deepest canyon in the West,
+
+44
+00:02:24,220 --> 00:02:27,480
+was a sack of gold that could not call for help.
+
+45
+00:02:27,480 --> 00:02:30,960
+Beginning about the twenty-fifth of May they killed them.
+
+46
+00:02:30,960 --> 00:02:33,040
+Some were shot down from the cliffs.
+
+47
+00:02:33,040 --> 00:02:35,220
+Others were cut down along the river.
+
+48
+00:02:35,220 --> 00:02:38,840
+One account, set down years later, says the last man alive
+
+49
+00:02:38,840 --> 00:02:41,860
+tried to get to a boat and they ran him down and finished
+
+50
+00:02:41,860 --> 00:02:43,360
+him with rocks.
+
+51
+00:02:43,360 --> 00:02:47,020
+When it was over, as many as thirty-four men were dead.
+
+52
+00:02:47,020 --> 00:02:49,320
+The gang threw the bodies into the Snake,
+
+53
+00:02:49,320 --> 00:02:52,340
+burned the tents and tools, and took the gold.
+
+54
+00:02:52,340 --> 00:02:55,480
+The canyon that had hidden their gold from other men was the
+
+55
+00:02:55,480 --> 00:02:57,900
+same canyon that hid what was done to them.
+
+56
+00:02:57,900 --> 00:03:00,080
+It was the river that told.
+
+57
+00:03:00,080 --> 00:03:02,620
+Through June the bodies came down past Lewiston,
+
+58
+00:03:02,620 --> 00:03:07,740
+a few at a time, some lodged in the drift as far down as Penawawa,
+
+59
+00:03:07,740 --> 00:03:10,700
+shot or stabbed or broken.
+
+60
+00:03:10,700 --> 00:03:13,560
+Whether the killers did that last or two weeks in the Snake
+
+61
+00:03:13,560 --> 00:03:16,060
+did it, nobody can say for certain.
+
+62
+00:03:16,060 --> 00:03:19,680
+A boatload of Chinese miners brought word down to Lewiston,
+
+63
+00:03:19,680 --> 00:03:23,120
+and by July the papers back East were printing it:
+
+64
+00:03:23,120 --> 00:03:25,220
+murdered for their gold dust, it was thought,
+
+65
+00:03:25,220 --> 00:03:27,640
+by white men.
+
+66
+00:03:27,680 --> 00:03:30,000
+A Jury That Looked Away
+
+67
+00:03:30,000 --> 00:03:33,560
+Here is the part that ought to make a person set their jaw.
+
+68
+00:03:33,560 --> 00:03:35,340
+The crime was known.
+
+69
+00:03:35,340 --> 00:03:38,480
+One of the gang, Frank Vaughan, turned state's evidence and
+
+70
+00:03:38,480 --> 00:03:39,800
+named the rest.
+
+71
+00:03:39,800 --> 00:03:43,240
+Three of them, Hiram Maynard, Hezekiah Hughes and the boy
+
+72
+00:03:43,240 --> 00:03:47,380
+McMillan, were tried in Wallowa County's first murder trial.
+
+73
+00:03:47,380 --> 00:03:49,660
+Evans and two others had already run off,
+
+74
+00:03:49,660 --> 00:03:52,940
+Evans by pulling a six-shooter on his guard at an outhouse
+
+75
+00:03:52,940 --> 00:03:55,620
+(the county had no jail, so they'd kept him under guard in
+
+76
+00:03:55,620 --> 00:03:58,380
+a hotel), and they were never caught.
+
+77
+00:03:58,380 --> 00:04:02,660
+On the first of September, 1888, the jury came back:
+
+78
+00:04:02,660 --> 00:04:04,040
+not guilty.
+
+79
+00:04:04,040 --> 00:04:05,420
+Nobody hanged.
+
+80
+00:04:05,420 --> 00:04:07,040
+Nobody went to prison.
+
+81
+00:04:07,040 --> 00:04:10,180
+A rancher who sat through that trial said it as plain as anybody
+
+82
+00:04:10,180 --> 00:04:11,600
+ever has:
+
+83
+00:04:11,600 --> 00:04:13,980
+I guess if they had killed 31 white men,
+
+84
+00:04:13,980 --> 00:04:15,480
+something would have been done about it,
+
+85
+00:04:15,480 --> 00:04:18,280
+but none of the jury knew the Chinamen or cared much about
+
+86
+00:04:18,280 --> 00:04:20,700
+it, so they turned the men loose.
+
+87
+00:04:20,700 --> 00:04:23,380
+So the canyon closed back over it.
+
+88
+00:04:23,380 --> 00:04:26,040
+The local papers, so far as anyone can tell,
+
+89
+00:04:26,040 --> 00:04:28,060
+never mentioned the trial at all.
+
+90
+00:04:28,060 --> 00:04:30,320
+Its records went missing for better than a century,
+
+91
+00:04:30,320 --> 00:04:34,340
+until a county clerk emptying an old courthouse safe in 1995
+
+92
+00:04:34,340 --> 00:04:37,780
+found copies of the indictment and the depositions,
+
+93
+00:04:37,780 --> 00:04:40,600
+and the writer who dug into the case found the official trial
+
+94
+00:04:40,600 --> 00:04:44,180
+record ten years after that, under old tax rolls in a basement
+
+95
+00:04:44,180 --> 00:04:45,240
+vault.
+
+96
+00:04:45,240 --> 00:04:47,720
+The Chinese government had done what it could:
+
+97
+00:04:47,720 --> 00:04:50,540
+its minister in Washington sent the State Department the names
+
+98
+00:04:50,540 --> 00:04:53,860
+of ten of the dead in February of 1888,
+
+99
+00:04:53,860 --> 00:04:57,100
+Chea-po and Chea-Sun and Chea-Yow and the rest,
+
+100
+00:04:57,100 --> 00:04:59,940
+all of them from the Punju district near Canton.
+
+101
+00:04:59,940 --> 00:05:02,400
+The others' names are lost.
+
+102
+00:05:02,440 --> 00:05:04,080
+Why I Tell It Here
+
+103
+00:05:04,080 --> 00:05:07,140
+You'll ask what a horror like this has to do with railroads
+
+104
+00:05:07,140 --> 00:05:08,640
+and the high iron.
+
+105
+00:05:08,640 --> 00:05:11,760
+The honest answer is the same thread that runs through Rogers
+
+106
+00:05:11,760 --> 00:05:12,740
+Pass,
+
+107
+00:05:12,740 --> 00:05:16,100
+where thirty-two Japanese laborers died under the snow in
+
+108
+00:05:16,100 --> 00:05:19,880
+1910 and waited on their own people to put their names in
+
+109
+00:05:19,880 --> 00:05:21,140
+the paper.
+
+110
+00:05:21,140 --> 00:05:24,400
+Chinese and Japanese crews did a great share of the hard building
+
+111
+00:05:24,400 --> 00:05:27,600
+out here (the Northern Pacific's Chinese gangs have a tale
+
+112
+00:05:27,600 --> 00:05:28,820
+of their own),
+
+113
+00:05:28,820 --> 00:05:32,100
+and again and again those same men were the ones the record
+
+114
+00:05:32,100 --> 00:05:34,120
+treated as an afterthought.
+
+115
+00:05:34,120 --> 00:05:37,780
+At Deep Creek a gang took them for their gold and a jury treated
+
+116
+00:05:37,780 --> 00:05:39,140
+them as nothing.
+
+117
+00:05:39,140 --> 00:05:42,420
+The trains and the towns that came after were built on a frontier
+
+118
+00:05:42,420 --> 00:05:44,600
+that did this, quietly,
+
+119
+00:05:44,600 --> 00:05:46,040
+and then looked away.
+
+120
+00:05:46,040 --> 00:05:50,160
+In 2005 the place was given its name on the federal maps:
+
+121
+00:05:50,160 --> 00:05:52,420
+Chinese Massacre Cove.
+
+122
+00:05:52,420 --> 00:05:56,480
+In 2012 folks flew a granite marker in by helicopter and set
+
+123
+00:05:56,480 --> 00:05:58,680
+it on a native rock at the cove.
+
+124
+00:05:58,680 --> 00:06:01,680
+It says, in English, Chinese and Nez Perce,
+
+125
+00:06:01,680 --> 00:06:05,280
+that as many as thirty-four Chinese gold miners were massacred
+
+126
+00:06:05,280 --> 00:06:09,280
+there in 1887, and that no one was held accountable.
+
+127
+00:06:09,280 --> 00:06:12,260
+It took a hundred and twenty-five years.
+
+128
+00:06:12,260 --> 00:06:15,700
+That is the whole of the justice this tale ever got:
+
+129
+00:06:15,700 --> 00:06:19,300
+a stone, and the refusal to let the canyon keep the secret
+
+130
+00:06:19,300 --> 00:06:20,660
+any longer.
+
+131
+00:06:20,660 --> 00:06:22,700
+So I tell it.
+
+132
+00:06:22,700 --> 00:06:25,900
+Well, that's about it for this week's rail tale.
+
+133
+00:06:25,900 --> 00:06:27,600
+Today's sources include...
+
+134
+00:06:27,600 --> 00:06:31,860
+The historian R. Gregory Nokes, in the Oregon Historical Quarterly,
+
+135
+00:06:31,860 --> 00:06:34,940
+and in his book, Massacred for Gold.
+
+136
+00:06:34,940 --> 00:06:39,360
+And newspapers of 1887, including The Sun in New York and
+
+137
+00:06:39,360 --> 00:06:43,700
+The Dillon Tribune in Montana, from the Library of Congress.
+
+138
+00:06:49,950 --> 00:06:52,710
+Train Lore is a production of Meatbag Made.
+
+139
+00:06:52,710 --> 00:06:55,630
+Theme music written and performed by The Deluxxe.
+
+140
+00:06:55,630 --> 00:06:58,470
+You can find more on this and other projects by Kevin and
+
+141
+00:06:58,470 --> 00:07:01,170
+Odawni at meatbagmade.com.
+
+142
+00:07:01,170 --> 00:07:04,010
+We're unhitching here for today, wishing you green signals
+
+143
+00:07:04,010 --> 00:07:06,290
+until the next episode.
+

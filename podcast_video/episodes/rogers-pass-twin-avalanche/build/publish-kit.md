@@ -35,7 +35,7 @@ Read the full tale, with sources and the "What Really Happened" notes: https://k
 
 Sources: The Spokane Press and other newspapers of March 1910 (Library of Congress); "Overwhelmed," Revelstoke Museum & Archives; Japanese Canadian Citizens Association Bulletin; Parks Canada.
 
-Train Lore is a production of Meatbag Made. Theme music by The Deluxe. meatbagmade.com
+Train Lore is a production of Meatbag Made. Theme music by The Deluxxe. meatbagmade.com
 
 **Season/type:** Full episode. **Explicit:** No.
 
@@ -76,7 +76,7 @@ Snow shed 14, March 5, 1910: Revelstoke Museum & Archives, via Wikimedia Commons
 Connaught Tunnel and C.P.R. rotary plow: via Wikimedia Commons, public domain.
 Wellington photographs, 1910: Asahel Curtis and Library of Congress, via Wikimedia Commons, public domain.
 
-Theme music written and performed by The Deluxe.
+Theme music written and performed by The Deluxxe.
 Train Lore is a Meatbag Made production. meatbagmade.com
 
 #TrainLore #RailroadHistory #RogersPass #Avalanche1910 #PacificNorthwest
