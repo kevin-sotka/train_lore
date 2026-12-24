@@ -1,0 +1,898 @@
+{
+ "show": "Train Lore",
+ "episode": {
+  "number": 5,
+  "title": "Conquering the Cascades",
+  "subtitle": "The Eight-Mile Tunnel That Answered Wellington",
+  "next": "Next: Tale No. 6 · The Switchback Era: When Trains Traveled 13 Miles to Move 3"
+ },
+ "fps": 24,
+ "end_card_seconds": 12,
+ "sources_text": "Well, that's about it for this week's rail tale. Today's sources include... The Associated Press report on the opening, with Herbert Hoover's radio address, in the Evening Star of January 13th, 1929, from the Library of Congress. The Cascade Tunnel, from the 1935 magazine Railway Wonders of the World. And the story of the tunnel's dedication, from HistoryLink.",
+ "credits": [
+  "Cascade Tunnel construction and first-train photographs, 1926 to 1930: Lee Pickett, via Wikimedia Commons, public domain",
+  "Wellington photographs, 1910: Asahel Curtis and Library of Congress, via Wikimedia Commons, public domain",
+  "Snowplow, snow shed and old tunnel photographs: Museum of History & Industry (MOHAI), via Wikimedia Commons, public domain",
+  "Hoover, McNamee, Schumann-Heink and last-train photographs: Library of Congress",
+  "Rogers Pass, 1887: William McFarlane Notman, public domain. Iron Goat Trail: National Archives, public domain",
+  "Theme music written and performed by The Deluxxe",
+  "A Meatbag Made production · meatbagmade.com"
+ ],
+ "scenes": [
+  {
+   "type": "showopen",
+   "at": 0,
+   "src": "hero.png",
+   "tagline": "True stories from the Pacific Northwest's railroad history"
+  },
+  {
+   "type": "lower",
+   "layer": "over",
+   "at": "While the stories are selected",
+   "until": "artificial intelligence.",
+   "name": "Picked by a human meatbag",
+   "role": "Research, writing & voice by AI"
+  },
+  {
+   "type": "title",
+   "at": "Now for this week's tale",
+   "src": "hero.png"
+  },
+  {
+   "type": "photo",
+   "at": "You'll remember Wellington",
+   "src": "town-1734.jpg",
+   "credit": "Wellington, Washington, March 10, 1910 · Asahel Curtis",
+   "kb": [
+    [
+     1,
+     50,
+     55
+    ],
+    [
+     1.08,
+     40,
+     45
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "at": "and the ninety-six souls it kept",
+   "src": "wreckage-loc.jpg",
+   "credit": "Train wreckage at Wellington, 1910 · Library of Congress",
+   "kb": [
+    [
+     1,
+     50,
+     50
+    ],
+    [
+     1.1,
+     55,
+     60
+    ]
+   ]
+  },
+  {
+   "type": "stat",
+   "layer": "over",
+   "at": "and the ninety-six souls it kept",
+   "until": "That tale ended with the snow",
+   "big": "96",
+   "small": "killed at Wellington, Washington, March 1, 1910"
+  },
+  {
+   "type": "photo",
+   "at": "for a railroad that has lost",
+   "src": "snowplow-1910.jpg",
+   "credit": "Great Northern rotary snowplow in the Cascades, c. 1910 · MOHAI",
+   "kb": [
+    [
+     1,
+     30,
+     55
+    ],
+    [
+     1.1,
+     25,
+     55
+    ]
+   ]
+  },
+  {
+   "type": "bore",
+   "at": "And the answer the Great Northern came to",
+   "title": "UNDER THE CASCADES",
+   "under": {
+    "at": "Go under it."
+   },
+   "lower": {
+    "at": "Go five hundred feet lower"
+   },
+   "miles": {
+    "at": "for nearly eight miles",
+    "t": "nearly eight miles in the dark"
+   }
+  },
+  {
+   "type": "photo",
+   "at": "There had been a tunnel before",
+   "src": "gn-tunnel-1898.jpg",
+   "credit": "Great Northern Railway near Stevens Pass, c. 1898 · MOHAI",
+   "kb": [
+    [
+     1,
+     50,
+     60
+    ],
+    [
+     1.1,
+     35,
+     65
+    ]
+   ]
+  },
+  {
+   "type": "lower",
+   "layer": "over",
+   "at": "The first Cascade Tunnel opened",
+   "until": "for its day.",
+   "name": "The first Cascade Tunnel",
+   "role": "Opened 1900 · a touch over two and a half miles"
+  },
+  {
+   "type": "photo",
+   "at": "But it sat up high",
+   "src": "town-ledge.jpg",
+   "credit": "Wellington beneath Windy Mountain, March 1910 · Asahel Curtis",
+   "kb": [
+    [
+     1,
+     50,
+     70
+    ],
+    [
+     1.1,
+     45,
+     30
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "at": "Six years later a slide",
+   "src": "high-line.jpg",
+   "credit": "The Great Northern's \"High Line\" above Scenic, Washington · postcard, undated",
+   "kb": [
+    [
+     1.08,
+     50,
+     50
+    ],
+    [
+     1,
+     50,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "lower",
+   "layer": "over",
+   "at": "near Corea",
+   "until": "six more.",
+   "name": "Near Corea, Washington",
+   "role": "January 22, 1916 · at least six killed"
+  },
+  {
+   "type": "photo",
+   "at": "By 1918 the Great Northern",
+   "src": "snowshed-1898.jpg",
+   "credit": "Great Northern snow shed, c. 1898 · MOHAI",
+   "kb": [
+    [
+     1,
+     50,
+     50
+    ],
+    [
+     1.08,
+     30,
+     45
+    ]
+   ]
+  },
+  {
+   "type": "stat",
+   "layer": "over",
+   "at": "six of the nine miles",
+   "until": "snowsheds and tunnels.",
+   "big": "6 of 9 miles",
+   "small": "from Wellington to Scenic, under snowsheds and tunnels by 1918"
+  },
+  {
+   "type": "photo",
+   "at": "A short tunnel high on the mountain",
+   "src": "oriental-snowshed.jpg",
+   "credit": "The Oriental Limited entering a snowshed, 1928 · Lee Pickett",
+   "kb": [
+    [
+     1,
+     50,
+     45
+    ],
+    [
+     1.12,
+     50,
+     35
+    ]
+   ]
+  },
+  {
+   "type": "chapter",
+   "min": 4,
+   "at": "Three Years in the Rock",
+   "num": "I",
+   "title": "Three Years in the Rock",
+   "src": "winter.jpg"
+  },
+  {
+   "type": "datecard",
+   "at": "The Great Northern gave the word",
+   "src": "west-1926.jpg",
+   "eyebrow": "Great Northern Railway · Stevens Pass",
+   "date": "November 26, 1925",
+   "line": "Thanksgiving Day. The railroad gives the word: a new tunnel, under the whole summit."
+  },
+  {
+   "type": "photo",
+   "at": "A St. Paul outfit",
+   "src": "engineers.jpg",
+   "credit": "Engineers and supervisors at the east portal, Berne, September 1926 · Lee Pickett",
+   "kb": [
+    [
+     1,
+     50,
+     45
+    ],
+    [
+     1.08,
+     50,
+     40
+    ]
+   ]
+  },
+  {
+   "type": "lower",
+   "layer": "over",
+   "at": "A St. Paul outfit",
+   "until": "three years to do it.",
+   "name": "A. Guthrie & Company",
+   "role": "Contractors, St. Paul · three years to do it"
+  },
+  {
+   "type": "bore",
+   "at": "Now, to bore near eight miles",
+   "title": "HOW THEY DUG IT",
+   "shaft": {
+    "at": "They sank a shaft"
+   },
+   "ways": {
+    "at": "so crews could start digging both ways"
+   },
+   "pioneer": {
+    "at": "And they drove a pioneer bore"
+   },
+   "cuts": {
+    "at": "they cut crosswise"
+   }
+  },
+  {
+   "type": "photo",
+   "at": "A mountain is patient",
+   "src": "west-1926.jpg",
+   "credit": "The west portal works, Scenic, June 15, 1926 · Lee Pickett",
+   "kb": [
+    [
+     1,
+     50,
+     50
+    ],
+    [
+     1.08,
+     50,
+     55
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "at": "and that's what the side gallery let them do",
+   "src": "shovel.jpg",
+   "credit": "Marion excavator inside the tunnel, Berne, November 20, 1927 · Lee Pickett",
+   "kb": [
+    [
+     1,
+     50,
+     50
+    ],
+    [
+     1.1,
+     50,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "at": "It was hard, wet, dangerous work",
+   "src": "drilling.jpg",
+   "credit": "Drilling in the tunnel, Berne, April 27, 1928 · Lee Pickett",
+   "kb": [
+    [
+     1,
+     50,
+     50
+    ],
+    [
+     1.12,
+     50,
+     40
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "at": "the muck cars hauling out",
+   "src": "horse-muck.jpg",
+   "credit": "Men and a horse hauling a muck car, Berne, March 17, 1926 · Lee Pickett",
+   "kb": [
+    [
+     1,
+     50,
+     50
+    ],
+    [
+     1.1,
+     45,
+     60
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "at": "A round of drilling and blasting",
+   "src": "crew.jpg",
+   "credit": "Tunnel crew at the east portal, Berne, August 1927 · Lee Pickett",
+   "kb": [
+    [
+     1,
+     50,
+     45
+    ],
+    [
+     1.08,
+     50,
+     40
+    ]
+   ]
+  },
+  {
+   "type": "stat",
+   "layer": "over",
+   "at": "gained eight feet",
+   "until": "good going.",
+   "big": "8 feet",
+   "small": "gained in each five-hour round. Five rounds in a day was good going."
+  },
+  {
+   "type": "photo",
+   "at": "Men died in there",
+   "src": "camp.jpg",
+   "credit": "The work camp at Berne, February 17, 1927 · Lee Pickett",
+   "kb": [
+    [
+     1.08,
+     50,
+     40
+    ],
+    [
+     1,
+     50,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "datecard",
+   "at": "Just two months before the opening",
+   "src": "winter.jpg",
+   "eyebrow": "Inside the Cascade Tunnel",
+   "date": "November 8, 1928",
+   "line": "Two rockfalls inside the tunnel on one day.",
+   "price": {
+    "at": "killed four men.",
+    "big": "4",
+    "small": "men killed"
+   }
+  },
+  {
+   "type": "photo",
+   "at": "The rock does not give up",
+   "src": "swing-shift.jpg",
+   "credit": "The swing shift at Berne, August 1927 · Lee Pickett",
+   "kb": [
+    [
+     1,
+     50,
+     45
+    ],
+    [
+     1.08,
+     50,
+     38
+    ]
+   ]
+  },
+  {
+   "type": "chapter",
+   "min": 4,
+   "at": "The Day the Headings Met",
+   "num": "II",
+   "title": "The Day the Headings Met",
+   "src": "breakthrough.jpg"
+  },
+  {
+   "type": "photo",
+   "at": "Here is the thing that ought",
+   "src": "engineers.jpg",
+   "credit": "Engineers and supervisors at the east portal, Berne, September 1926 · Lee Pickett",
+   "kb": [
+    [
+     1.12,
+     40,
+     35
+    ],
+    [
+     1,
+     50,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "at": "were steered by surveys",
+   "src": "winter.jpg",
+   "credit": "The east portal in winter, Berne, February 18, 1927 · Lee Pickett",
+   "kb": [
+    [
+     1.1,
+     50,
+     60
+    ],
+    [
+     1,
+     50,
+     40
+    ]
+   ]
+  },
+  {
+   "type": "bore",
+   "at": "When the last of them broke through",
+   "title": "OCTOBER 20, 1928",
+   "meet": {
+    "at": "broke through to each other",
+    "t": "the headings meet"
+   }
+  },
+  {
+   "type": "photo",
+   "at": "A writer looking back",
+   "src": "concrete.jpg",
+   "credit": "Concrete work in the tunnel, Berne, November 9, 1928 · Lee Pickett",
+   "kb": [
+    [
+     1,
+     50,
+     50
+    ],
+    [
+     1.1,
+     50,
+     45
+    ]
+   ]
+  },
+  {
+   "type": "lower",
+   "layer": "over",
+   "at": "A writer looking back",
+   "until": "\"extremely accurate.\"",
+   "name": "\"Extremely accurate\"",
+   "role": "The surveys, as judged by Railway Wonders of the World, 1935"
+  },
+  {
+   "type": "photo",
+   "at": "To drive tunnels miles into a mountain",
+   "src": "breakthrough.jpg",
+   "credit": "Shooting the breakthrough between Berne and Mill Creek, 1927 · Lee Pickett",
+   "kb": [
+    [
+     1,
+     50,
+     50
+    ],
+    [
+     1.12,
+     50,
+     45
+    ]
+   ]
+  },
+  {
+   "type": "stations",
+   "at": "And when it was finished",
+   "title": "THE LONGEST RAILROAD TUNNEL ON THE CONTINENT",
+   "stops": [
+    {
+     "at": "And when it was finished",
+     "year": "1929",
+     "label": "Cascade Tunnel, 7.8 miles",
+     "label2": "Stevens Pass, Washington"
+    },
+    {
+     "at": "until the Canadians opened",
+     "year": "1989",
+     "label": "Mount Macdonald Tunnel, 9 miles",
+     "label2": "Rogers Pass, British Columbia"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "at": "Funny thing, that",
+   "src": "pass-carroll-1887.jpg",
+   "credit": "Rogers Pass and Mount Carroll on the C.P.R., 1887 · William McFarlane Notman",
+   "kb": [
+    [
+     1,
+     50,
+     50
+    ],
+    [
+     1.1,
+     62,
+     40
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "at": "The mountains of the Northwest gave up",
+   "src": "tunnel-west-portal.jpg",
+   "credit": "West portal of the new Cascade Tunnel, c. 1930 · Lee Pickett",
+   "kb": [
+    [
+     1,
+     50,
+     50
+    ],
+    [
+     1.08,
+     50,
+     45
+    ]
+   ]
+  },
+  {
+   "type": "chapter",
+   "min": 4,
+   "at": "A President-Elect on the Wire",
+   "num": "III",
+   "title": "A President-Elect on the Wire",
+   "src": "first-train.jpg"
+  },
+  {
+   "type": "datecard",
+   "at": "They opened her on the twelfth",
+   "src": "first-train-west.jpg",
+   "eyebrow": "Cascade Tunnel · Great Northern Railway",
+   "date": "January 12, 1929",
+   "line": "The new tunnel opens, with a coast-to-coast radio program to go with it."
+  },
+  {
+   "type": "photo",
+   "at": "As the first train",
+   "src": "first-train.jpg",
+   "credit": "The first train breaking through, January 12, 1929 · Lee Pickett",
+   "kb": [
+    [
+     1,
+     50,
+     50
+    ],
+    [
+     1.12,
+     50,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "at": "a program was picked up",
+   "src": "first-train-west.jpg",
+   "credit": "The first train at the west portal, Scenic, 1929 · Lee Pickett",
+   "kb": [
+    [
+     1,
+     50,
+     50
+    ],
+    [
+     1.08,
+     45,
+     45
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "at": "Graham McNamee",
+   "src": "mcnamee.jpg",
+   "credit": "Graham McNamee · Bain News Service, Library of Congress",
+   "kb": [
+    [
+     1,
+     50,
+     30
+    ],
+    [
+     1.06,
+     50,
+     30
+    ]
+   ]
+  },
+  {
+   "type": "lower",
+   "layer": "over",
+   "at": "Graham McNamee",
+   "until": "famous announcer;",
+   "name": "Graham McNamee",
+   "role": "Radio announcer"
+  },
+  {
+   "type": "photo",
+   "at": "the great singer",
+   "src": "schumann-heink.jpg",
+   "credit": "Ernestine Schumann-Heink · Bain News Service, Library of Congress",
+   "kb": [
+    [
+     1,
+     50,
+     30
+    ],
+    [
+     1.06,
+     50,
+     30
+    ]
+   ]
+  },
+  {
+   "type": "lower",
+   "layer": "over",
+   "at": "the great singer",
+   "until": "Schumann-Heink;",
+   "name": "Ernestine Schumann-Heink",
+   "role": "Opera singer"
+  },
+  {
+   "type": "photo",
+   "at": "and Herbert Hoover himself",
+   "src": "hoover-radio.jpg",
+   "credit": "Herbert Hoover listening to a radio · National Photo Company, Library of Congress",
+   "kb": [
+    [
+     1,
+     50,
+     35
+    ],
+    [
+     1.08,
+     50,
+     30
+    ]
+   ]
+  },
+  {
+   "type": "lower",
+   "layer": "over",
+   "at": "and Herbert Hoover himself",
+   "until": "won the election.",
+   "name": "Herbert Hoover",
+   "role": "President-elect · speaking from his study in Washington"
+  },
+  {
+   "type": "quote",
+   "at": "Perhaps only engineers can appreciate",
+   "until": "Think on that",
+   "src": "hoover-radio.jpg",
+   "text": "Perhaps only engineers can appreciate the technical skill, the labor, the courage required for such an undertaking."
+  },
+  {
+   "type": "photo",
+   "at": "Think on that",
+   "src": "first-train.jpg",
+   "credit": "The first train breaking through, January 12, 1929 · Lee Pickett",
+   "kb": [
+    [
+     1.14,
+     50,
+     50
+    ],
+    [
+     1,
+     50,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "at": "It cost some fourteen million",
+   "src": "oriental-electric.jpg",
+   "credit": "The Oriental Limited behind an electric locomotive, December 4, 1928 · Lee Pickett",
+   "kb": [
+    [
+     1,
+     50,
+     50
+    ],
+    [
+     1.08,
+     45,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "stat",
+   "layer": "over",
+   "at": "fourteen million dollars",
+   "until": "for good.",
+   "big": "$14 million",
+   "small": "and better than three years, and more than a few lives"
+  },
+  {
+   "type": "photo",
+   "at": "Amtrak's Empire Builder still runs",
+   "src": "tunnel-west-portal.jpg",
+   "credit": "West portal of the new Cascade Tunnel, c. 1930 · Lee Pickett",
+   "kb": [
+    [
+     1,
+     50,
+     50
+    ],
+    [
+     1.08,
+     50,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "bore",
+   "at": "sliding eight quiet miles",
+   "title": "UNDER STEVENS PASS TODAY",
+   "under": {
+    "at": "sliding eight quiet miles"
+   }
+  },
+  {
+   "type": "photo",
+   "at": "The old line over the top",
+   "src": "last-train.jpg",
+   "credit": "Louie Hill Jr. on the last regular train over the snowshed route, 1929 · Pickett, Library of Congress",
+   "kb": [
+    [
+     1,
+     50,
+     50
+    ],
+    [
+     1.08,
+     50,
+     45
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "at": "past Wellington, on the Forest",
+   "src": "iron-goat.jpg",
+   "credit": "Iron Goat Trail at the old Cascade Tunnel · National Archives",
+   "kb": [
+    [
+     1,
+     50,
+     50
+    ],
+    [
+     1.08,
+     50,
+     40
+    ]
+   ]
+  },
+  {
+   "type": "lower",
+   "layer": "over",
+   "at": "on the Forest Service's Iron Goat Trail",
+   "until": "inside the answer",
+   "name": "Iron Goat Trail",
+   "role": "The old Great Northern grade · Stevens Pass, Washington"
+  },
+  {
+   "type": "photo",
+   "at": "But you do now.",
+   "src": "tunnel-west-portal.jpg",
+   "credit": "West portal of the new Cascade Tunnel, c. 1930 · Lee Pickett",
+   "kb": [
+    [
+     1.1,
+     50,
+     50
+    ],
+    [
+     1,
+     50,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "finale",
+   "at": "Next time you tell the tale",
+   "src": "hero.png",
+   "line": {
+    "at": "not in the snow, but in the granite",
+    "t": "Not in the snow, but in the granite.",
+    "size": 84
+   }
+  },
+  {
+   "type": "sources",
+   "at": "Well, that's about it",
+   "src": "west-1926.jpg",
+   "items": [
+    {
+     "at": "The Associated Press report",
+     "t": "Associated Press report, with Hoover's radio address",
+     "by": "Evening Star, January 13, 1929 · Library of Congress"
+    },
+    {
+     "at": "The Cascade Tunnel, from",
+     "t": "The Cascade Tunnel",
+     "by": "Railway Wonders of the World, 1935"
+    },
+    {
+     "at": "And the story of the tunnel's dedication",
+     "t": "The Eight-Mile Tunnel is dedicated",
+     "by": "HistoryLink.org, Essay 10705"
+    }
+   ],
+   "more": "Full source list with the tale at meatbagmade.com"
+  },
+  {
+   "type": "endcard",
+   "at": "Train Lore is a production",
+   "src": "hero.png"
+  }
+ ]
+}

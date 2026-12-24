@@ -9,28 +9,28 @@ Change `[ ]` to `[x]` once an episode is posted. If a week slips, move every lat
 
 | Posted | Tuesday | Tale | Title | Narration |
 |:---:|---|:---:|---|---|
-| [ ] | Dec 8, 2026 | 1 | White Death at Wellington | Ready |
-| [ ] | Dec 15, 2026 | 2 | Three Days Apart: The Twin Railroad Avalanches of 1910 | Ready |
-| [ ] | Dec 22, 2026 | 3 | The Deschutes Canyon Railroad War | Ready |
+| [x] | Dec 8, 2026 | 1 | White Death at Wellington | Ready |
+| [x] | Dec 15, 2026 | 2 | Three Days Apart: The Twin Railroad Avalanches of 1910 | Ready |
+| [x] | Dec 22, 2026 | 3 | The Deschutes Canyon Railroad War | Ready |
 | [ ] | Dec 29, 2026 | 4 | Massacre at Deep Creek: The Slaughter the Canyon Hid for a Century | Ready |
 | [ ] | Jan 5, 2027 | 5 | Conquering the Cascades: The Eight-Mile Tunnel That Answered Wellington | Ready |
 | [ ] | Jan 12, 2027 | 6 | The Switchback Era: When Trains Traveled 13 Miles to Move 3 | Ready |
 | [ ] | Jan 19, 2027 | 7 | Stampede Pass: The $1,000 Race Through the Mountain | Ready |
-| [ ] | Jan 26, 2027 | 8 | The Columbia River Gorge: One River, Two Railroads, Two Titans | **Needs audio** |
+| [ ] | Jan 26, 2027 | 8 | The Columbia River Gorge: One River, Two Railroads, Two Titans | Ready |
 | [ ] | Feb 2, 2027 | 9 | The Night He Walked Alone: John F. Stevens' Discovery of Marias Pass | Ready |
-| [ ] | Feb 9, 2027 | 10 | The One-Eyed Empire Builder: James J. Hill and the Railroad That Rode Out 1893 | **Needs audio** |
-| [ ] | Feb 16, 2027 | 11 | The Blind Pool: The Rise and Fall of Henry Villard | **Needs audio** |
-| [ ] | Feb 23, 2027 | 12 | Empire Builder vs. Railroad King: The Battle That Nearly Crashed Wall Street | **Needs audio** |
-| [ ] | Mar 2, 2027 | 13 | When Labor Beat the Empire Builder: The Great Northern Strike of 1894 | **Needs audio** |
-| [ ] | Mar 9, 2027 | 14 | The Builders the Guest List Left Out | **Needs audio** |
-| [ ] | Mar 16, 2027 | 15 | The Week Seattle Drove Out Its Chinese Neighbors | **Needs audio** |
+| [ ] | Feb 9, 2027 | 10 | The One-Eyed Empire Builder: James J. Hill and the Railroad That Rode Out 1893 | Ready |
+| [ ] | Feb 16, 2027 | 11 | The Blind Pool: The Rise and Fall of Henry Villard | Ready |
+| [ ] | Feb 23, 2027 | 12 | Empire Builder vs. Railroad King: The Battle That Nearly Crashed Wall Street | Ready |
+| [ ] | Mar 2, 2027 | 13 | When Labor Beat the Empire Builder: The Great Northern Strike of 1894 | Ready |
+| [ ] | Mar 9, 2027 | 14 | The Builders the Guest List Left Out | Ready |
+| [ ] | Mar 16, 2027 | 15 | The Week Seattle Drove Out Its Chinese Neighbors | Ready |
 | [ ] | Mar 23, 2027 | 16 | Yakama Land, Yakima City, and the Depot Four Miles North | Ready |
 | [ ] | Mar 30, 2027 | 17 | Seattle, Tacoma, and the 1873 Wire That Named Commencement Bay | Ready |
 | [ ] | Apr 6, 2027 | 18 | Hillyard: The Railroad Town That Wore Jim Hill's Name | Ready |
 | [ ] | Apr 13, 2027 | 19 | Cathedral of Steam: King Street Station and the Ceiling That Came Back | Ready |
 | [ ] | Apr 20, 2027 | 20 | Go By Train: Portland Union Station's 130 Years as Gateway to the Northwest | Ready |
 | [ ] | Apr 27, 2027 | 21 | The Empire Builder: The Train That Carried a Dead Man's Nickname into the Amtrak Age | Ready |
-| [ ] | May 4, 2027 | 23 | The Million-Dollar View: Who Killed the Shasta Daylight? | **Needs audio** |
+| [ ] | May 4, 2027 | 23 | The Million-Dollar View: Who Killed the Shasta Daylight? | Ready |
 | [ ] | May 11, 2027 | 24 | Catching the Mail on the Fly: How Railway Post Offices Connected Remote Communities | Not written |
 | [ ] | May 18, 2027 | 25 | The Milwaukee Road's Doomed Pacific Extension: America's Greatest Railroad Tragedy | Not written |
 | [ ] | May 25, 2027 | 26 | The Railroad Named for a City It Never Reached | Not written |
@@ -38,13 +38,13 @@ Change `[ ]` to `[x]` once an episode is posted. If a week slips, move every lat
 | [ ] | Jun 8, 2027 | 28 | The Railroad Built the Pacific Northwest: The Land Deal That Changed Everything | Not written |
 | [ ] | Jun 15, 2027 | 29 | The Locomotive That Pulled America: Southern Pacific 4449's Journey from Portland Park to Bicentennial Icon | Not written |
 | [ ] | Jun 22, 2027 | 30 | The World's Largest Collection of Logging Locomotives | Not written |
-| [ ] | Jun 29, 2027 | 31 | Two Trains, One Track: The Wreck Some Call the Birth of Modern Management | **Needs audio** |
+| [ ] | Jun 29, 2027 | 31 | Two Trains, One Track: The Wreck Some Call the Birth of Modern Management | Ready |
 | [ ] | Jul 6, 2027 | 31 | All Aboard the Future: Amtrak Cascades and the Dream of One-Hour Seattle-Portland Service | Not written |
 | [ ] | Jul 13, 2027 | 32 | From Mosquito Fleet to Modern Ferries: When Puget Sound Was a Highway | Not written |
 
 **Two stories share No. 31:** Two Trains, One Track is on the site as No. 31, and the topic list gives No. 31 to Amtrak Cascades. One needs a new number.
 
-**Narration** is as of Dec 2, 2026. "Ready" means `audio/<slug>.mp3` exists. `python3 make_narration.py` voices written tales that have none.
+**Narration** is as of Dec 23, 2026. "Ready" means `audio/<slug>.mp3` exists. `python3 make_narration.py` voices written tales that have none.
 
 ## Before the next episode
 

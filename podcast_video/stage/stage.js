@@ -994,6 +994,95 @@ const TYPES = {
     },
   },
 
+  /* ---- Added for Tale No. 5 (Cascade Tunnel): the mountain in cross-section, the 1900 tunnel up in the snow and
+     the 1929 one far below. Give it only the beats a scene needs, each {at}: under (the new line appears), lower
+     (the height bracket), miles (its length); shaft, ways, pioneer, cuts (how it was dug); meet (the last headings
+     break through). West is left. Illustration, not to scale. ---- */
+  bore: {
+    build(s) {
+      const r = rng(23), WX = 240, EX = 1680, SX = 1219;
+      const Y = x => lerp(748, 704, (x - WX) / (EX - WX));   // the new tunnel climbs gently to the east
+      s._Y = Y; s._g = { WX, EX, SX };
+      s._flakes = [...Array(90)].map(() => ({ x: r() * 1920, y: r() * 620, v: 26 + r() * 50, w: 1.4 + r() * 2.4, d: r() * 6 }));
+      const west = [[WX, 742], [330, 706], [420, 650], [505, 622], [560, 578], [640, 545]], east = [[1125, 545], [SX, 562], [1310, 590], [1430, 606], [1540, 660], [EX, 698]];
+      const peak = [[640, 545], [686, 474], [722, 458], [772, 366], [806, 350], [858, 238], [884, 222], [916, 284], [948, 298], [996, 392], [1036, 414], [1086, 508], [1125, 545]];
+      const surf = [[0, 812], ...west, ...peak.slice(1, -1), ...east, [1920, 742]];
+      const cap = [...peak.slice(2, 11), [1012, 446], [984, 420], [962, 462], [930, 402], [902, 440], [872, 384], [840, 452], [812, 418], [782, 486], [756, 462]];
+      s._surf = x => { for (let i = 0; i < surf.length - 1; i++) if (x <= surf[i + 1][0]) return lerp(surf[i][1], surf[i + 1][1], (x - surf[i][0]) / (surf[i + 1][0] - surf[i][0])); return 742; };
+      const line = a => a.map((p, i) => `${i ? 'L' : 'M'}${p[0]},${p[1]}`).join(' ');
+      const dig = !!(s.shaft || s.meet);
+      const cuts = [430, 560, 1400, 1540];
+      s._cuts = cuts;
+      return el(`<div class="scene bore"><div class="paper"></div>${svg(`
+        <defs><filter id="boreglow"><feGaussianBlur stdDeviation="9"/></filter></defs>
+        <text x="960" y="150" fill="#c2a14d" font-size="26" letter-spacing="9" text-anchor="middle">${esc(s.title)}</text>
+        <path d="M0,640 L130,560 L250,590 L390,430 L470,470 L600,330 L700,420 L860,300 L1010,400 L1180,350 L1290,440 L1420,390 L1560,510 L1700,470 L1920,600 L1920,850 L0,850 Z" fill="#17150f"/>
+        <path d="${line(surf)} L1920,850 L0,850 Z" fill="#2a251c"/>
+        <path d="${line(surf)}" fill="none" stroke="#6d6658" stroke-width="4"/>
+        <path d="${line(cap)} Z" fill="#ece8df"/><path d="M884,222 L916,284 L948,298 L996,392 L1036,414 L1012,446 L984,420 L962,462 L930,402 L902,440 Z" fill="#b9b3a7" opacity=".75"/>
+        <path d="${line(peak)}" fill="none" stroke="#f4f1ea" stroke-width="5" stroke-linejoin="round" opacity=".8"/>
+        <g class="old" opacity="${dig ? 0.35 : 1}"><path d="${line(west)}" transform="translate(0,-9)" fill="none" stroke="#b9b3a7" stroke-width="4" stroke-dasharray="10 7"/>
+          <path d="${line(east)}" transform="translate(0,-9)" fill="none" stroke="#b9b3a7" stroke-width="4" stroke-dasharray="10 7"/>
+          <line x1="640" y1="545" x2="1125" y2="545" stroke="#b9b3a7" stroke-width="9"/>
+          <text x="882" y="522" fill="#d9d3c6" font-size="30" text-anchor="middle" font-style="italic">the 1900 tunnel, 2.6 miles</text>
+          ${dig ? '' : `<text x="612" y="506" fill="#f4f1ea" font-size="30" text-anchor="end">Wellington</text>`}</g>
+        <line class="plan" x1="${WX}" y1="${Y(WX)}" x2="${EX}" y2="${Y(EX)}" stroke="#8c7634" stroke-width="3" stroke-dasharray="4 10"/>
+        <g class="pio"></g><g class="dug"></g><g class="faces"></g>
+        <g class="ends"><text x="${WX - 22}" y="${Y(WX) + 62}" fill="#f4f1ea" font-size="30" text-anchor="middle">Scenic</text><text x="${EX + 22}" y="${Y(EX) + 62}" fill="#f4f1ea" font-size="30" text-anchor="middle">Berne</text>
+          <text x="${WX - 22}" y="${Y(WX) + 92}" fill="#c2a14d" font-size="20" letter-spacing="4" text-anchor="middle">WEST</text><text x="${EX + 22}" y="${Y(EX) + 92}" fill="#c2a14d" font-size="20" letter-spacing="4" text-anchor="middle">EAST</text></g>
+        <g class="brk" opacity="0"><path d="M700,552 V${Y(700) - 12} M688,552 H712 M688,${Y(700) - 12} H712" stroke="#e3c470" stroke-width="3" fill="none"/>
+          <text x="724" y="652" fill="#e3c470" font-size="38">500 feet lower</text></g>
+        <text class="mi" x="960" y="820" fill="#e3c470" font-size="46" text-anchor="middle" opacity="0">${esc((s.miles && s.miles.t) || '')}</text>
+        <g class="sh" opacity="0"><text x="${SX + 26}" y="520" fill="#f4f1ea" font-size="34">Mill Creek shaft</text><text x="${SX + 26}" y="482" fill="#e3c470" font-size="44">622 feet</text></g>
+        <text class="pl" x="960" y="824" fill="#8fb4c9" font-size="30" font-style="italic" text-anchor="middle" opacity="0">pioneer tunnel, 8 by 9 feet, running alongside the main bore</text>
+        <g class="mt" opacity="0"><text x="960" y="824" fill="#e3c470" font-size="50" text-anchor="middle">${esc((s.meet && s.meet.t) || '')}</text></g>
+        <g class="flakes"></g>`)}<div class="illus">Illustration &middot; not to scale</div></div>`);
+    },
+    update(s, t, lt, node) {
+      const { WX, EX, SX } = s._g, Y = s._Y, on = b => !!b && t >= b.at;
+      const end = s.until - 0.5, seg = [], faces = [];
+      let shaft = 0;
+      const run = (x0, x1, live) => { seg.push([Math.min(x0, x1), Math.max(x0, x1)]); if (live) faces.push(x1); };
+      if (s.under) {   // the finished line, drawn through in one stroke
+        if (on(s.under)) run(WX, lerp(WX, EX, ss((t - s.under.at) / 4)), t < s.under.at + 4);
+      } else if (s.shaft) {
+        const slow = ss(lt / (s.until - s.at));
+        run(WX, WX + 150 * slow, true); run(EX, EX - 110 * slow, true);
+        shaft = ss((t - s.shaft.at) / 2.6);
+        if (on(s.ways)) { const w = 120 * eOut((t - s.ways.at) / Math.max(3, end - s.ways.at)); run(SX, SX - w, true); run(SX, SX + w, true); }
+        if (on(s.cuts)) s._cuts.forEach((x, i) => { const g = 46 * eOut((t - s.cuts.at - i * 0.45) / 3); if (g > 0) { run(x, x - g, true); run(x, x + g, true); } });
+      } else if (s.meet) {
+        shaft = 1; const p = clamp(lt / Math.max(0.8, s.meet.at + 1.4 - s.at)), M = 740;
+        run(WX, lerp(600, M, p), p < 1); run(EX, lerp(880, M, p), p < 1);
+      }
+      const bar = (a, b) => `<line x1="${a}" y1="${Y(a)}" x2="${b}" y2="${Y(b)}"`;
+      $(node, '.dug').innerHTML = (shaft ? `<line x1="${SX}" y1="${s._surf(SX)}" x2="${SX}" y2="${lerp(s._surf(SX), Y(SX), shaft)}" stroke="#e3c470" stroke-width="11"/>` : '')
+        + seg.map(([a, b]) => bar(a, b) + ' stroke="#e3c470" stroke-width="17" stroke-linecap="butt"/>').join('');
+      $(node, '.faces').innerHTML = faces.map((x, i) => { const f = 0.55 + 0.45 * Math.sin(lt * 11 + i * 2.1) * Math.sin(lt * 7.3 + i);
+        return `<circle cx="${x}" cy="${Y(x)}" r="24" fill="#ffd98a" opacity="${0.6 * f}" filter="url(#boreglow)"/><circle cx="${x}" cy="${Y(x)}" r="6" fill="#fff4d6" opacity="${0.5 + 0.5 * f}"/>`; }).join('');
+      // the pioneer gallery ran beside the main bore; drawn just below it so both can be seen
+      if (s.pioneer) {
+        const p = ss((t - s.pioneer.at) / 3.2), c = s.cuts ? ss((t - s.cuts.at) / 1.2) : 0, dy = 30;
+        const pl = (a, b) => `<line x1="${a}" y1="${Y(a) + dy}" x2="${b}" y2="${Y(b) + dy}" stroke="#8fb4c9" stroke-width="6"/>`;
+        $(node, '.pio').innerHTML = p > 0 ? pl(WX, lerp(WX, 640, p)) + pl(EX, lerp(EX, 1330, p))
+          + s._cuts.map(x => `<line x1="${x}" y1="${Y(x) + dy}" x2="${x}" y2="${Y(x) + lerp(dy, 0, c)}" stroke="#8fb4c9" stroke-width="6" opacity="${c > 0 ? 1 : 0}"/>`).join('') : '';
+        $(node, '.pl').setAttribute('opacity', ramp(t, s.pioneer.at + 0.4, 0.7));
+      }
+      $(node, '.plan').setAttribute('opacity', s.under ? 0 : 0.8);
+      $(node, '.ends').setAttribute('opacity', s.under ? ramp(t, s.under.at, 0.8) : 1);
+      $(node, '.brk').setAttribute('opacity', s.lower ? ramp(t, s.lower.at, 0.7) : 0);
+      $(node, '.mi').setAttribute('opacity', s.miles ? ramp(t, s.miles.at, 0.7) : 0);
+      $(node, '.sh').setAttribute('opacity', s.shaft ? ramp(t, s.shaft.at + 0.6, 0.7) : 0);
+      if (s.meet) {
+        const k = t - s.meet.at - 1.4, fl = k > 0 ? Math.max(0, 1 - k / 1.4) : 0;
+        $(node, '.mt').setAttribute('opacity', ramp(k, 0.1, 0.8));
+        if (fl) $(node, '.faces').innerHTML = `<circle cx="740" cy="${Y(740)}" r="${40 + 130 * (1 - fl)}" fill="#fff1c9" opacity="${0.85 * fl}" filter="url(#boreglow)"/>`;
+      }
+      $(node, '.flakes').innerHTML = s._flakes.map(f => { const y = (f.y + lt * f.v) % 620, x = f.x + Math.sin(lt * 0.7 + f.d) * 22;
+        return y > s._surf(clamp(x, 0, 1919)) - 6 ? '' : `<circle cx="${x}" cy="${y}" r="${f.w}" fill="#fffaf0" opacity=".45"/>`; }).join('');
+    },
+  },
+
   finale: {
     build(s) {
       const r = rng(11);

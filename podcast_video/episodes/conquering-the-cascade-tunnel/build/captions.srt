@@ -1,0 +1,620 @@
+1
+00:00:12,450 --> 00:00:13,900
+Welcome to Train Lore!
+
+2
+00:00:13,900 --> 00:00:17,410
+Train Lore is a non-fiction podcast featuring true stories
+
+3
+00:00:17,410 --> 00:00:20,990
+from the Pacific Northwest's fascinating railroad history.
+
+4
+00:00:20,990 --> 00:00:23,670
+While the stories are selected by a human meatbag,
+
+5
+00:00:23,670 --> 00:00:26,170
+the research, writing, and even this voice you're hearing
+
+6
+00:00:26,170 --> 00:00:29,210
+are all performed by artificial intelligence.
+
+7
+00:00:29,210 --> 00:00:32,370
+Now for this week's tale from the rails.
+
+8
+00:00:42,200 --> 00:00:44,200
+Conquering the Cascades.
+
+9
+00:00:44,200 --> 00:00:47,500
+The Eight-Mile Tunnel That Answered Wellington
+
+10
+00:00:47,660 --> 00:00:50,800
+You'll remember Wellington, the two trains the mountain shrugged
+
+11
+00:00:50,800 --> 00:00:52,700
+into the canyon on the first of March,
+
+12
+00:00:52,700 --> 00:00:56,580
+1910, and the ninety-six souls it kept.
+
+13
+00:00:56,580 --> 00:01:01,360
+That tale ended with the snow, but it didn't really end there,
+
+14
+00:01:01,360 --> 00:01:04,600
+for a railroad that has lost ninety-six people to a slope
+
+15
+00:01:04,600 --> 00:01:07,240
+does not simply mourn and carry on.
+
+16
+00:01:07,240 --> 00:01:10,800
+It goes looking for a way to never stand in that snow again.
+
+17
+00:01:10,800 --> 00:01:13,580
+And the answer the Great Northern came to,
+
+18
+00:01:13,580 --> 00:01:15,840
+after fifteen years of thinking on it,
+
+19
+00:01:15,840 --> 00:01:19,060
+was about as bold a thing as iron and powder had tried in
+
+20
+00:01:19,060 --> 00:01:20,400
+this country:
+
+21
+00:01:20,400 --> 00:01:23,400
+don't fight the mountain at the top where the snow falls.
+
+22
+00:01:23,400 --> 00:01:24,660
+Go under it.
+
+23
+00:01:24,660 --> 00:01:28,120
+Go five hundred feet lower, and bore clean through the granite
+
+24
+00:01:28,120 --> 00:01:32,340
+heart of the Cascades for nearly eight miles in the dark.
+
+25
+00:01:32,340 --> 00:01:34,760
+There had been a tunnel before, mind.
+
+26
+00:01:34,760 --> 00:01:37,760
+The first Cascade Tunnel opened back in 1900,
+
+27
+00:01:37,760 --> 00:01:40,720
+a touch over two and a half miles, and it was a fine piece
+
+28
+00:01:40,720 --> 00:01:42,460
+of work for its day.
+
+29
+00:01:42,460 --> 00:01:44,940
+But it sat up high where the slides ran,
+
+30
+00:01:44,940 --> 00:01:48,440
+and its west portal opened out at a little place called Wellington,
+
+31
+00:01:48,440 --> 00:01:51,120
+and you know what the snow did there.
+
+32
+00:01:51,120 --> 00:01:54,660
+Six years later a slide caught a passenger train near Corea,
+
+33
+00:01:54,660 --> 00:01:58,300
+down the same line, and killed at least six more.
+
+34
+00:01:58,300 --> 00:02:02,200
+By 1918 the Great Northern had six of the nine miles between
+
+35
+00:02:02,200 --> 00:02:05,540
+Wellington and Scenic under snowsheds and tunnels.
+
+36
+00:02:05,540 --> 00:02:08,320
+A short tunnel high on the mountain was never going to be
+
+37
+00:02:08,320 --> 00:02:08,660
+enough.
+
+38
+00:02:08,660 --> 00:02:12,220
+The new one would have to be long enough to swallow the whole
+
+39
+00:02:12,220 --> 00:02:13,940
+summit.
+
+40
+00:02:14,060 --> 00:02:16,300
+Three Years in the Rock
+
+41
+00:02:16,300 --> 00:02:18,960
+The Great Northern gave the word on Thanksgiving Day,
+
+42
+00:02:18,960 --> 00:02:20,360
+1925,
+
+43
+00:02:20,360 --> 00:02:22,900
+and the first crews went at it about a month later,
+
+44
+00:02:22,900 --> 00:02:24,520
+at the end of December.
+
+45
+00:02:24,520 --> 00:02:27,820
+A St. Paul outfit by the name of A. Guthrie and Company took
+
+46
+00:02:27,820 --> 00:02:30,880
+the contract, with three years to do it.
+
+47
+00:02:30,880 --> 00:02:34,380
+Now, to bore near eight miles of tunnel from two portals alone
+
+48
+00:02:34,380 --> 00:02:37,560
+would take far longer than that, so they didn't.
+
+49
+00:02:37,560 --> 00:02:41,120
+They sank a shaft six hundred and twenty-two feet straight
+
+50
+00:02:41,120 --> 00:02:44,240
+down at Mill Creek, two and a half miles in from the east
+
+51
+00:02:44,240 --> 00:02:47,440
+end, so crews could start digging both ways from the middle
+
+52
+00:02:47,440 --> 00:02:48,640
+of the mountain.
+
+53
+00:02:48,640 --> 00:02:51,820
+And they drove a pioneer bore alongside the main one,
+
+54
+00:02:51,820 --> 00:02:54,220
+a smaller gallery eight feet by nine,
+
+55
+00:02:54,220 --> 00:02:57,960
+and from it they cut crosswise into the main line at intervals,
+
+56
+00:02:57,960 --> 00:03:01,040
+opening up fresh faces all along the route.
+
+57
+00:03:01,040 --> 00:03:04,180
+A mountain is patient, and a mountain is large.
+
+58
+00:03:04,180 --> 00:03:07,980
+The only way to beat it in three years is to stop fighting
+
+59
+00:03:07,980 --> 00:03:11,100
+it in one place and fight it everywhere at once,
+
+60
+00:03:11,100 --> 00:03:14,420
+and that's what the side gallery let them do:
+
+61
+00:03:14,420 --> 00:03:17,700
+the muck and the men and the air could move where they were
+
+62
+00:03:17,700 --> 00:03:18,340
+needed.
+
+63
+00:03:18,340 --> 00:03:20,720
+It was hard, wet,
+
+64
+00:03:20,720 --> 00:03:23,260
+dangerous work, and it never stopped:
+
+65
+00:03:23,260 --> 00:03:26,920
+three shifts, around the clock, seven days a week,
+
+66
+00:03:26,920 --> 00:03:30,460
+the drills hammering granite, the powder going off,
+
+67
+00:03:30,460 --> 00:03:34,180
+the muck cars hauling out the broken rock by the ton.
+
+68
+00:03:34,180 --> 00:03:37,620
+A round of drilling and blasting took about five hours and
+
+69
+00:03:37,620 --> 00:03:41,200
+gained eight feet, and five rounds in a day was counted good
+
+70
+00:03:41,200 --> 00:03:42,400
+going.
+
+71
+00:03:42,400 --> 00:03:45,880
+Men died in there, as men did in every great bore of that
+
+72
+00:03:45,880 --> 00:03:46,940
+age.
+
+73
+00:03:46,940 --> 00:03:50,520
+Just two months before the opening, two rockfalls inside the
+
+74
+00:03:50,520 --> 00:03:55,080
+tunnel on one November day in 1928 killed four men.
+
+75
+00:03:55,080 --> 00:03:59,560
+The rock does not give up eight miles of itself for nothing.
+
+76
+00:03:59,560 --> 00:04:01,720
+The Day the Headings Met
+
+77
+00:04:01,720 --> 00:04:04,180
+Here is the thing that ought to stagger you.
+
+78
+00:04:04,180 --> 00:04:07,620
+All those headings, driven from the portals and from the bottom
+
+79
+00:04:07,620 --> 00:04:11,220
+of that shaft, were steered by surveys run across the top
+
+80
+00:04:11,220 --> 00:04:13,380
+of the mountain in the dead of winter,
+
+81
+00:04:13,380 --> 00:04:17,560
+through blizzards, with the instruments of the 1920s.
+
+82
+00:04:17,560 --> 00:04:19,860
+When the last of them broke through to each other under the
+
+83
+00:04:19,860 --> 00:04:22,240
+mountain in the fall of 1928,
+
+84
+00:04:22,240 --> 00:04:23,920
+the arithmetic held.
+
+85
+00:04:23,920 --> 00:04:27,160
+A writer looking back a few years later said simply that the
+
+86
+00:04:27,160 --> 00:04:30,690
+calculations had proved "extremely accurate."
+
+87
+00:04:30,690 --> 00:04:34,320
+To drive tunnels miles into a mountain from different directions
+
+88
+00:04:34,320 --> 00:04:37,680
+and have them shake hands in the middle is a feat I'd call
+
+89
+00:04:37,680 --> 00:04:40,740
+near to a miracle if I didn't know how much cold,
+
+90
+00:04:40,740 --> 00:04:42,940
+careful science went into it.
+
+91
+00:04:42,940 --> 00:04:45,980
+And when it was finished it was the longest railroad tunnel
+
+92
+00:04:45,980 --> 00:04:47,520
+on the continent,
+
+93
+00:04:47,520 --> 00:04:52,300
+7.8 miles of it, and it would hold that crown for sixty years,
+
+94
+00:04:52,300 --> 00:04:55,180
+until the Canadians opened the Mount Macdonald Tunnel,
+
+95
+00:04:55,180 --> 00:04:59,480
+nine miles of it, under Rogers Pass in the Selkirks in 1989.
+
+96
+00:04:59,480 --> 00:05:03,380
+Funny thing, that: the same pass that had buried fifty-eight
+
+97
+00:05:03,380 --> 00:05:06,040
+men three days after Wellington.
+
+98
+00:05:06,040 --> 00:05:09,520
+The mountains of the Northwest gave up their two longest tunnels
+
+99
+00:05:09,520 --> 00:05:12,860
+in answer to the same kind of grief.
+
+100
+00:05:12,860 --> 00:05:15,680
+A President-Elect on the Wire
+
+101
+00:05:15,680 --> 00:05:18,000
+They opened her on the twelfth of January,
+
+102
+00:05:18,000 --> 00:05:19,340
+1929,
+
+103
+00:05:19,340 --> 00:05:21,960
+and the papers called the radio show that went with it an
+
+104
+00:05:21,960 --> 00:05:24,120
+unprecedented arrangement.
+
+105
+00:05:24,120 --> 00:05:26,620
+As the first train, the Oriental Limited,
+
+106
+00:05:26,620 --> 00:05:29,880
+rolled through, a program was picked up from scattered points
+
+107
+00:05:29,880 --> 00:05:33,260
+across the country and sent out over the air:
+
+108
+00:05:33,260 --> 00:05:35,520
+Graham McNamee, the famous announcer;
+
+109
+00:05:35,520 --> 00:05:38,020
+the great singer Ernestine Schumann-Heink;
+
+110
+00:05:38,020 --> 00:05:40,300
+and Herbert Hoover himself,
+
+111
+00:05:40,300 --> 00:05:42,360
+speaking from his study in Washington,
+
+112
+00:05:42,360 --> 00:05:44,500
+not yet sworn in as President.
+
+113
+00:05:44,500 --> 00:05:47,200
+It was the first time the country had heard his voice on the
+
+114
+00:05:47,200 --> 00:05:49,300
+radio since he'd won the election.
+
+115
+00:05:49,300 --> 00:05:50,920
+Here's some of what he said:
+
+116
+00:05:50,920 --> 00:05:55,100
+Perhaps only engineers can appreciate the technical skill,
+
+117
+00:05:55,100 --> 00:05:58,980
+the labor, the courage required for such an undertaking.
+
+118
+00:05:58,980 --> 00:06:03,780
+Think on that: a hole in a mountain in the Washington Cascades,
+
+119
+00:06:03,780 --> 00:06:07,060
+and the man about to be President of the United States talking
+
+120
+00:06:07,060 --> 00:06:09,740
+about it into the ears of the nation.
+
+121
+00:06:09,740 --> 00:06:11,620
+That's how much it meant.
+
+122
+00:06:11,620 --> 00:06:15,400
+It cost some fourteen million dollars and better than three
+
+123
+00:06:15,400 --> 00:06:19,320
+years and more than a few lives, but it took the trains down
+
+124
+00:06:19,320 --> 00:06:22,520
+off the killing slopes at the summit for good.
+
+125
+00:06:22,520 --> 00:06:25,540
+Amtrak's Empire Builder still runs between Leavenworth and
+
+126
+00:06:25,540 --> 00:06:29,640
+Everett over that line today, same as the BNSF freight does,
+
+127
+00:06:29,640 --> 00:06:33,240
+sliding eight quiet miles through the dark under Stevens Pass
+
+128
+00:06:33,240 --> 00:06:36,460
+while the snow does whatever it likes up above.
+
+129
+00:06:36,460 --> 00:06:38,860
+The old line over the top was abandoned,
+
+130
+00:06:38,860 --> 00:06:41,500
+and you can walk part of it now, past Wellington,
+
+131
+00:06:41,500 --> 00:06:44,440
+on the Forest Service's Iron Goat Trail.
+
+132
+00:06:44,440 --> 00:06:47,700
+The passengers down below mostly never know they're inside
+
+133
+00:06:47,700 --> 00:06:49,740
+the answer to Wellington.
+
+134
+00:06:49,740 --> 00:06:51,500
+But you do now.
+
+135
+00:06:51,500 --> 00:06:54,060
+Next time you tell the tale of the white death,
+
+136
+00:06:54,060 --> 00:06:55,540
+tell them how it ended:
+
+137
+00:06:55,540 --> 00:06:58,000
+not in the snow, but in the granite,
+
+138
+00:06:58,000 --> 00:07:01,280
+with a hole bored clean through the mountain so the snow at
+
+139
+00:07:01,280 --> 00:07:04,780
+the summit could never reach the rails again.
+
+140
+00:07:04,800 --> 00:07:07,980
+Well, that's about it for this week's rail tale.
+
+141
+00:07:07,980 --> 00:07:09,660
+Today's sources include...
+
+142
+00:07:09,660 --> 00:07:12,040
+The Associated Press report on the opening,
+
+143
+00:07:12,040 --> 00:07:14,080
+with Herbert Hoover's radio address,
+
+144
+00:07:14,080 --> 00:07:17,080
+in the Evening Star of January 13th,
+
+145
+00:07:17,080 --> 00:07:20,560
+1929, from the Library of Congress.
+
+146
+00:07:20,560 --> 00:07:24,660
+The Cascade Tunnel, from the 1935 magazine Railway Wonders
+
+147
+00:07:24,660 --> 00:07:25,840
+of the World.
+
+148
+00:07:25,840 --> 00:07:27,860
+And the story of the tunnel's dedication,
+
+149
+00:07:27,860 --> 00:07:30,240
+from HistoryLink.
+
+150
+00:07:36,350 --> 00:07:39,110
+Train Lore is a production of Meatbag Made.
+
+151
+00:07:39,110 --> 00:07:42,030
+Theme music written and performed by The Deluxxe.
+
+152
+00:07:42,030 --> 00:07:44,870
+You can find more on this and other projects by Kevin and
+
+153
+00:07:44,870 --> 00:07:47,570
+Odawni at meatbagmade.com.
+
+154
+00:07:47,570 --> 00:07:50,410
+We're unhitching here for today, wishing you green signals
+
+155
+00:07:50,410 --> 00:07:52,690
+until the next episode.
+
